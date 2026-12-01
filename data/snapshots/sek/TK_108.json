@@ -1,5 +1,20 @@
 [
  {
+  "id": "4112701",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Amendment",
+  "status": "remiss",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 108",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4112701"
+ },
+ {
   "id": "4102901",
   "name": null,
   "title": "",
@@ -129,7 +144,7 @@
   "committee_sek": "TK 108",
   "committee_intl": "TC 108",
   "determination_date": "2016-06-28",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2016,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1696901"
@@ -579,10 +594,40 @@
   "committee_sek": "TK 108",
   "committee_intl": "TC 108",
   "determination_date": "2016-06-28",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2016,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1633201"
+ },
+ {
+  "id": "1702101",
+  "name": "IEC 60950-22:2016 RLV",
+  "title": "Information technology equipment - Safety - Part 22: Equipment to be installed outdoors",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 108",
+  "determination_date": "2017-05-16",
+  "annulment_date": "2023-01-05",
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1702101"
+ },
+ {
+  "id": "1631801",
+  "name": "IEC 60950-22:2016",
+  "title": "Information technology equipment - Safety - Part 22: Equipment to be installed outdoors",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 108",
+  "determination_date": "2017-05-16",
+  "annulment_date": "2023-01-05",
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1631801"
  },
  {
   "id": "1564801",
@@ -645,6 +690,21 @@
   "url": "https://elstandard.se/standard/1482401"
  },
  {
+  "id": "1414101",
+  "name": "IEC 60065:2014",
+  "title": "Audio, video and similar electronic apparatus - Safety requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 108",
+  "determination_date": "2015-01-27",
+  "annulment_date": "2020-12-19",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1414101"
+ },
+ {
   "id": "1368201",
   "name": "IEC 62368-1:2014",
   "title": "Audio/video, information and communication technology equipment - Part 1: Safety requirements",
@@ -660,6 +720,21 @@
   "url": "https://elstandard.se/standard/1368201"
  },
  {
+  "id": "1765501",
+  "name": "IEC 60065:2014/C2:2016",
+  "title": "Audio, video and similar electronic apparatus - Safety requirements",
+  "prefix": "IEC",
+  "doc_type": "Corrigendum",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 108",
+  "determination_date": "2017-02-14",
+  "annulment_date": "2020-12-19",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1765501"
+ },
+ {
   "id": "1614401",
   "name": "IEC 62368-1:2014/C1:2015",
   "title": "Audio/video, information and communication technology equipment - Part 1: Safety requirements",
@@ -673,6 +748,36 @@
   "pub_year": 2014,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1614401"
+ },
+ {
+  "id": "1626801",
+  "name": "IEC 60065:2014/C1:2015",
+  "title": "Audio, video and similar electronic apparatus - Safety requirements",
+  "prefix": "IEC",
+  "doc_type": "Corrigendum",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 108",
+  "determination_date": "2016-04-12",
+  "annulment_date": "2020-12-19",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1626801"
+ },
+ {
+  "id": "2037701",
+  "name": "IEC 60065:2014/C3:2018",
+  "title": "Audio, video and similar electronic apparatus - Safety requirements",
+  "prefix": "IEC",
+  "doc_type": "Corrigendum",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 108",
+  "determination_date": "2019-02-19",
+  "annulment_date": "2020-12-19",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2037701"
  },
  {
   "id": "1323101",
@@ -735,6 +840,21 @@
   "url": "https://elstandard.se/standard/2887901"
  },
  {
+  "id": "1278101",
+  "name": "IEC 60950-1:2005/A2:2013",
+  "title": "Information technology equipment - Safety - Part 1: General requirements",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 108",
+  "determination_date": "2013-10-08",
+  "annulment_date": "2020-12-19",
+  "pub_year": 2006,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1278101"
+ },
+ {
   "id": "1482301",
   "name": "SS-EN 50514, utg 2:2014",
   "title": "Audio- och videoutrustning och utrustning för informationsbehandling - Rutinprovning i produktion med avseende på elsäkerhet",
@@ -748,6 +868,21 @@
   "pub_year": 2014,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1482301"
+ },
+ {
+  "id": "1278201",
+  "name": "IEC 60950-1:2005+AMD1:2009+AMD2:2013 CSV",
+  "title": "Information technology equipment - Safety - Part 1: General requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 74",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2005,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1278201"
  },
  {
   "id": "1028801",
@@ -885,6 +1020,21 @@
   "url": "https://elstandard.se/standard/336401"
  },
  {
+  "id": "162601",
+  "name": "SS-EN 60950-22, utg 1:2006/C1:2008",
+  "title": "Utrustning för informationsbehandling - Säkerhet - Del 22: Utrustning för installation utomhus",
+  "prefix": "SS-EN",
+  "doc_type": "Corrigendum",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": null,
+  "determination_date": "2008-12-14",
+  "annulment_date": "2020-04-13",
+  "pub_year": 2006,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/162601"
+ },
+ {
   "id": "347301",
   "name": "SS-EN 60065, utg 3:2002/A11:2008",
   "title": "Audio-, video- och liknande elektronisk utrustning - Säkerhet",
@@ -913,21 +1063,6 @@
   "pub_year": 2006,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/347401"
- },
- {
-  "id": "162601",
-  "name": "SS-EN 60950-22, utg 1:2006/C1:2008",
-  "title": "Utrustning för informationsbehandling - Säkerhet - Del 22: Utrustning för installation utomhus",
-  "prefix": "SS-EN",
-  "doc_type": "Corrigendum",
-  "status": "upphavd",
-  "committee_sek": "TK 108",
-  "committee_intl": null,
-  "determination_date": "2008-12-14",
-  "annulment_date": "2020-04-13",
-  "pub_year": 2006,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/162601"
  },
  {
   "id": "162301",
@@ -1110,19 +1245,19 @@
   "url": "https://elstandard.se/standard/611701"
  },
  {
-  "id": "611601",
-  "name": "IEC 62040-2:2005",
-  "title": "Uninterruptible power systems (UPS) - Part 2: Electromagnetic compatibility (EMC) requirements",
+  "id": "155501",
+  "name": "IEC 60950-1:2005",
+  "title": "Information technology equipment - Safety - Part 1: General requirements",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 108",
-  "committee_intl": "TC 22",
-  "determination_date": "2006-04-23",
-  "annulment_date": "2021-07-08",
+  "committee_intl": "TC 74",
+  "determination_date": "2006-05-28",
+  "annulment_date": "2020-12-19",
   "pub_year": 2006,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/611601"
+  "url": "https://elstandard.se/standard/155501"
  },
  {
   "id": "157401",
@@ -1138,6 +1273,51 @@
   "pub_year": 2006,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/157401"
+ },
+ {
+  "id": "157901",
+  "name": "IEC 60950-23:2005",
+  "title": "Information technology equipment - Safety - Part 23: Large data storage equipment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 74",
+  "determination_date": "2006-06-18",
+  "annulment_date": "2023-01-05",
+  "pub_year": 2006,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/157901"
+ },
+ {
+  "id": "611601",
+  "name": "IEC 62040-2:2005",
+  "title": "Uninterruptible power systems (UPS) - Part 2: Electromagnetic compatibility (EMC) requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 22",
+  "determination_date": "2006-04-23",
+  "annulment_date": "2021-07-08",
+  "pub_year": 2006,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/611601"
+ },
+ {
+  "id": "219101",
+  "name": "IEC 60950-1:2005/A1:2009",
+  "title": "Information technology equipment - Safety - Part 1: General requirements",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 74",
+  "determination_date": "2010-04-25",
+  "annulment_date": "2020-12-19",
+  "pub_year": 2006,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/219101"
  },
  {
   "id": "161201",
@@ -1260,6 +1440,21 @@
   "url": "https://elstandard.se/standard/155101"
  },
  {
+  "id": "156901",
+  "name": "IEC 60950-21:2002",
+  "title": "Information technology equipment - Safety - Part 21: Remote power feeding",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 74",
+  "determination_date": "2003-05-25",
+  "annulment_date": "2020-12-19",
+  "pub_year": 2003,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/156901"
+ },
+ {
   "id": "159101",
   "name": "IEC 62040-1-1:2002",
   "title": "Uninterruptible power systems (UPS) - Part 1-1: General and safety requirements for UPS used in operator access areas",
@@ -1305,21 +1500,6 @@
   "url": "https://elstandard.se/standard/179001"
  },
  {
-  "id": "346801",
-  "name": "IEC 60065:2001",
-  "title": "Audio, video and similar electronic apparatus - Safety requirements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 108",
-  "committee_intl": "TC 92",
-  "determination_date": "2002-08-13",
-  "annulment_date": "2017-11-16",
-  "pub_year": 2002,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/346801"
- },
- {
   "id": "155001",
   "name": "IEC 60950-1:2001",
   "title": "Information technology equipment - Safety - Part 1: General requirements",
@@ -1333,6 +1513,21 @@
   "pub_year": 2002,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/155001"
+ },
+ {
+  "id": "346801",
+  "name": "IEC 60065:2001",
+  "title": "Audio, video and similar electronic apparatus - Safety requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 92",
+  "determination_date": "2002-08-13",
+  "annulment_date": "2017-11-16",
+  "pub_year": 2002,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/346801"
  },
  {
   "id": "347101",

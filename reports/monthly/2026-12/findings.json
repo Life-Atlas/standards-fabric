@@ -1,0 +1,640 @@
+{
+ "period": "2026-12",
+ "cadence": "monthly",
+ "generated": "2026-12-01",
+ "agents": [
+  {
+   "name": "standards_watch",
+   "activity": "Standardisation",
+   "stats": {
+    "watchlist": 19,
+    "docs_tracked": 4705,
+    "baseline_run": false,
+    "pipeline_open": 17
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "standards_watch",
+     "kind": "remiss",
+     "title": "(draft)  — remiss",
+     "source": "https://elstandard.se/standard/4124001",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 13",
+      "TC 13"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "remiss",
+     "title": "(draft)  — remiss",
+     "source": "https://elstandard.se/standard/4124301",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 13",
+      "TC 13"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "nwp",
+     "title": "(draft)  — new_work_proposal",
+     "source": "https://elstandard.se/standard/4122601",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 8",
+      "TC 8/SC 8A"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "SS-EN IEC 61784-2-19, utg 1:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "SS-EN IEC 61784-1-22, utg 1:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "SS-EN IEC 61784-1-5, utg 1:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "SS-EN IEC 61784-1-6, utg 1:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "SS-EN IEC 61784-1-8, utg 1:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "SS-EN IEC 61784-1-1, utg 1:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "SS-EN IEC 61784-1-2, utg 1:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "SS-EN IEC 61784-1-3, utg 1:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61918:2018+AMD1:2022 CSV — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 62714-5:2022 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC/TR 62453-51-90:2017 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "platforms_overview",
+   "activity": "Standards & Platforms working group",
+   "stats": {
+    "repos": 20
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "openremote/openremote — 1.35.1",
+     "source": "https://github.com/openremote/core/releases/tag/1.35.1",
+     "date": "2026-12-01T12:38:30Z",
+     "detail": "Open IoT platform",
+     "tags": [
+      "platform"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "eu_monitor",
+   "activity": "EU engagement and monitoring",
+   "stats": {
+    "queries": 6
+   },
+   "errors": [],
+   "findings": []
+  },
+  {
+   "name": "county_iot",
+   "activity": "County-wide IoT",
+   "stats": {
+    "ted_total": 0
+   },
+   "errors": [],
+   "findings": []
+  },
+  {
+   "name": "municipal_iot",
+   "activity": "Municipal IoT",
+   "stats": {},
+   "errors": [],
+   "findings": [
+    {
+     "agent": "municipal_iot",
+     "kind": "note",
+     "title": "Playbook link not answering: https://www.iso.org/standard/88800.html",
+     "source": "https://www.iso.org/standard/88800.html",
+     "date": "2026-12-01",
+     "detail": "",
+     "tags": [
+      "playbook",
+      "dead-link"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "procurement_catalog",
+   "activity": "Framework agreement procurement",
+   "stats": {
+    "requirements": 25,
+    "references_checked": 37
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "INT-01: ETSI GS CIM 009 (NGSI-LD) not found in SEK catalogue snapshot (non-electrotechnical or check number)",
+     "source": "/home/runner/work/standards-fabric/standards-fabric/catalog/requirements.json",
+     "date": "2026-12-01",
+     "detail": "Kontextinformation ska exponeras via ett öppet API för kontexthantering (MIM1) med länkade datamodeller (MIM2).",
+     "tags": [
+      "catalog",
+      "unresolved"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "INT-02: ETSI TS 103 264 (SAREF) not found in SEK catalogue snapshot (non-electrotechnical or check number)",
+     "source": "/home/runner/work/standards-fabric/standards-fabric/catalog/requirements.json",
+     "date": "2026-12-01",
+     "detail": "Semantisk interoperabilitet: datamodeller ska publiceras med ontologi/URI:er och kunna mappas mot SAREF eller motsvarande.",
+     "tags": [
+      "catalog",
+      "unresolved"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "INT-03: W3C WoT TD 1.1 not found in SEK catalogue snapshot (non-electrotechnical or check number)",
+     "source": "/home/runner/work/standards-fabric/standards-fabric/catalog/requirements.json",
+     "date": "2026-12-01",
+     "detail": "Enheter ska kunna beskrivas med W3C Web of Things Thing Description.",
+     "tags": [
+      "catalog",
+      "unresolved"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "SEC-01: ETSI EN 303 645 not found in SEK catalogue snapshot (non-electrotechnical or check number)",
+     "source": "/home/runner/work/standards-fabric/standards-fabric/catalog/requirements.json",
+     "date": "2026-12-01",
+     "detail": "Anslutna produkter ska uppfylla grundläggande säkerhetskrav för konsument-/kommun-IoT (inga standardlösenord, säkra uppdateringar, sårbarhetshantering).",
+     "tags": [
+      "catalog",
+      "unresolved"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "NET-01: LoRaWAN L2 1.0.4 not found in SEK catalogue snapshot (non-electrotechnical or check number)",
+     "source": "/home/runner/work/standards-fabric/standards-fabric/catalog/requirements.json",
+     "date": "2026-12-01",
+     "detail": "LPWAN-anslutning ska stödja LoRaWAN och/eller NB-IoT/LTE-M utan leverantörsinlåsning i nätservern.",
+     "tags": [
+      "catalog",
+      "unresolved"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "NET-01: 3GPP Rel-13+ not found in SEK catalogue snapshot (non-electrotechnical or check number)",
+     "source": "/home/runner/work/standards-fabric/standards-fabric/catalog/requirements.json",
+     "date": "2026-12-01",
+     "detail": "LPWAN-anslutning ska stödja LoRaWAN och/eller NB-IoT/LTE-M utan leverantörsinlåsning i nätservern.",
+     "tags": [
+      "catalog",
+      "unresolved"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "BLD-01: ISO 16739-1:2024 not found in SEK catalogue snapshot (non-electrotechnical or check number)",
+     "source": "/home/runner/work/standards-fabric/standards-fabric/catalog/requirements.json",
+     "date": "2026-12-01",
+     "detail": "Fastighetsdata ska kunna uttryckas i RealEstateCore/Brick och kopplas till BIM (IFC).",
+     "tags": [
+      "catalog",
+      "unresolved"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "BLD-01: RealEstateCore 4 not found in SEK catalogue snapshot (non-electrotechnical or check number)",
+     "source": "/home/runner/work/standards-fabric/standards-fabric/catalog/requirements.json",
+     "date": "2026-12-01",
+     "detail": "Fastighetsdata ska kunna uttryckas i RealEstateCore/Brick och kopplas till BIM (IFC).",
+     "tags": [
+      "catalog",
+      "unresolved"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "BLD-02: SS-EN ISO 52120-1 not found in SEK catalogue snapshot (non-electrotechnical or check number)",
+     "source": "/home/runner/work/standards-fabric/standards-fabric/catalog/requirements.json",
+     "date": "2026-12-01",
+     "detail": "Fastighetsautomation ska bedömas enligt BACS-klass.",
+     "tags": [
+      "catalog",
+      "unresolved"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "ENE-01: SS-EN IEC 62056-7-6 — latest edition 2014, older than 10 years",
+     "source": "https://elstandard.se/standard/1346401",
+     "date": "2026-12-01",
+     "detail": "Elmätardata ska läsas via öppna gränssnitt (HAN/P1, DLMS/COSEM).",
+     "tags": [
+      "catalog",
+      "aging"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "ENV-01: SS-EN 60529 — latest edition 2014, older than 10 years",
+     "source": "https://elstandard.se/standard/2085601",
+     "date": "2026-12-01",
+     "detail": "Utomhusenheter ska ha angiven kapslingsklass och miljötålighet.",
+     "tags": [
+      "catalog",
+      "aging"
+     ]
+    },
+    {
+     "agent": "procurement_catalog",
+     "kind": "note",
+     "title": "CTY-01: ISO 37120:2018 not found in SEK catalogue snapshot (non-electrotechnical or check number)",
+     "source": "/home/runner/work/standards-fabric/standards-fabric/catalog/requirements.json",
+     "date": "2026-12-01",
+     "detail": "Indikatorer som plattformen levererar till kommunledning ska kunna mappas mot ISO 37120-serien.",
+     "tags": [
+      "catalog",
+      "unresolved"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "options_radar",
+   "activity": "Options radar (8 optional efforts)",
+   "stats": {
+    "options": 8,
+    "feeds": 5
+   },
+   "errors": [
+    "feed sek-news failed: https://nyheter.elstandard.se/rss returned HTML, not a feed"
+   ],
+   "findings": [
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
+     "source": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
+     "date": "Mon, 30 Nov 2026 08:11:00 +0000",
+     "detail": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission secured commitments from Meta to empower E",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "eu-digital-strategy",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
+     "source": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+     "date": "Wed, 25 Nov 2026 07:52:00 +0000",
+     "detail": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security Anonymous (not verified) Wed, 11/25/2026 - 08:52 The European Commission has proposed the Quantum Act, a new framewor",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "eu-digital-strategy",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products",
+     "source": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-temu-breach-digital-services-act-failure-tackle-sale-illegal",
+     "date": "Tue, 17 Nov 2026 10:11:00 +0000",
+     "detail": "Commission preliminarily finds Temu in breach of the Digital Services Act for failure to tackle the sale of illegal products Anonymous (not verified) Tue, 11/17/2026 - 11:11 The European Commission preliminarily found Temu in breach of the ",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "eu-digital-strategy",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake",
+     "source": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
+     "date": "Mon, 16 Nov 2026 12:43:00 +0000",
+     "detail": "Commission hosts Apply AI Summit to boost Europe’s AI innovation and uptake Anonymous (not verified) Mon, 11/16/2026 - 13:43 Nearly 1,000 high-level policymakers, start-ups, industry leaders and researchers will take part in the Apply AI Su",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "eu-digital-strategy",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] Call for evidence on advertising repositories",
+     "source": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-advertising-repositories",
+     "date": "Wed, 04 Nov 2026 10:10:00 +0000",
+     "detail": "Call for evidence on advertising repositories Anonymous (not verified) Wed, 11/04/2026 - 11:10 Opening: 04 November 2026 Closing: 09 December 2026 The Commission is seeking feedback on upcoming technical guidelines concerning advertising re",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "eu-digital-strategy",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI",
+     "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
+     "date": "Tue, 03 Nov 2026 10:49:00 +0000",
+     "detail": "Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI Anonymous (not verified) Tue, 11/03/2026 - 11:49 Opening: 20 October 2026 Closing: 16 Feb",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "eu-digital-strategy",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] Web Summit 2026",
+     "source": "https://digital-strategy.ec.europa.eu/en/events/web-summit-2026",
+     "date": "Tue, 03 Nov 2026 10:13:35 +0000",
+     "detail": "Web Summit 2026 Anonymous (not verified) Tue, 11/03/2026 - 11:13 10 November 2026 - 12 November 2026 DG Connect will be at Web Summit in Lisbon from 10 to 12 November. Main link https://digital-strategy.ec.europa.eu/en/news/digitaleu-web-su",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "eu-digital-strategy",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] TAG Note explained: User Agents",
+     "source": "https://www.w3.org/blog/2026/tag-note-explained-user-agents/",
+     "date": "Tue, 24 Nov 2026 10:49:00 +0000",
+     "detail": "This blog post dives deeper into what makes software a \"user agent\", and the duties a user agent owes its user: protection, honesty, and loyalty.",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "w3c-blog",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] TAG Note explained: Self-Review Questionnaire: Societal Impact",
+     "source": "https://www.w3.org/blog/2026/tag-note-explained-self-review-questionnaire/",
+     "date": "Tue, 24 Nov 2026 10:05:50 +0000",
+     "detail": "This blog post dives deeper into how as technologists we can interrogate the societal impact of the technologies we build, and how as we continue to evolve the web that platform continues to provide a net positive social benefit.",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "w3c-blog",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] The multiplier effect: How authoring tools can transform web accessibility",
+     "source": "https://www.w3.org/blog/2026/the-multiplier-effect-how-authoring-tools-can-transform-web-accessibility/",
+     "date": "Tue, 10 Nov 2026 16:05:00 +0000",
+     "detail": "In this post, W3C's Web Accessibility Initiative (WAI) Director Shawn Lawton Henry covers how authoring tools can help make vast amounts of content more accessible with less effort.",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "w3c-blog",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[Ways of working IoT + AI] W3C Newsletter - October 2026",
+     "source": "https://www.w3.org/blog/2026/w3c-newsletter-october-2026/",
+     "date": "Thu, 05 Nov 2026 10:57:00 +0000",
+     "detail": "W3C President and Interim CEO Dominique Hazaël-Massieux shares timely and notable highlights and information selected from the busy and prolific work last month at W3C such as TPAC 2026, AI @ W3C, progress on Identity and Credentials, furth",
+     "tags": [
+      "iot-ai-ways-of-working",
+      "w3c-blog",
+      "AI"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[National case bank for IoT] Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI",
+     "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
+     "date": "Tue, 03 Nov 2026 10:49:00 +0000",
+     "detail": "Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI Anonymous (not verified) Tue, 11/03/2026 - 11:49 Opening: 20 October 2026 Closing: 16 Feb",
+     "tags": [
+      "national-case-bank",
+      "eu-digital-strategy",
+      "pilot"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[W3C] The multiplier effect: How authoring tools can transform web accessibility",
+     "source": "https://www.w3.org/blog/2026/the-multiplier-effect-how-authoring-tools-can-transform-web-accessibility/",
+     "date": "Tue, 10 Nov 2026 16:05:00 +0000",
+     "detail": "In this post, W3C's Web Accessibility Initiative (WAI) Director Shawn Lawton Henry covers how authoring tools can help make vast amounts of content more accessible with less effort.",
+     "tags": [
+      "w3c",
+      "w3c-blog",
+      "W3C"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[W3C] W3C Newsletter - October 2026",
+     "source": "https://www.w3.org/blog/2026/w3c-newsletter-october-2026/",
+     "date": "Thu, 05 Nov 2026 10:57:00 +0000",
+     "detail": "W3C President and Interim CEO Dominique Hazaël-Massieux shares timely and notable highlights and information selected from the busy and prolific work last month at W3C such as TPAC 2026, AI @ W3C, progress on Identity and Credentials, furth",
+     "tags": [
+      "w3c",
+      "w3c-blog",
+      "W3C"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[JTC 4 (smart & sustainable cities)] Beyond Smart Cities: OASC and Smart City Association explore European and Korean approaches to the Citiverse",
+     "source": "https://oascities.org/beyond-smart-cities-oasc-and-smart-city-association-explore-european-and-korean-approaches-to-the-citiverse/",
+     "date": "Mon, 02 Nov 2026 05:32:29 +0000",
+     "detail": "",
+     "tags": [
+      "jtc4",
+      "oasc",
+      "smart cities"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[CitiVerse EDIC / local digital twins] European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education",
+     "source": "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education",
+     "date": "Fri, 20 Nov 2026 10:30:00 +0000",
+     "detail": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education Anonymous (not verified) Fri, 11/20/2026 - 11:30 Today, the European Commission and eight Member States are launching the European Digi",
+     "tags": [
+      "citiverse",
+      "eu-digital-strategy",
+      "EDIC"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[CitiVerse EDIC / local digital twins] LDT4SSC Launches Its Fourth Open Call: Connecting Local Digital Twins Across Europe",
+     "source": "https://oascities.org/ldt4ssc-launches-its-fourth-open-call-connecting-local-digital-twins-across-europe/",
+     "date": "Mon, 30 Nov 2026 12:06:23 +0000",
+     "detail": "",
+     "tags": [
+      "citiverse",
+      "oasc",
+      "local digital twin",
+      "LDT",
+      "digital twin"
+     ]
+    },
+    {
+     "agent": "options_radar",
+     "kind": "option",
+     "title": "[CitiVerse EDIC / local digital twins] Beyond Smart Cities: OASC and Smart City Association explore European and Korean approaches to the Citiverse",
+     "source": "https://oascities.org/beyond-smart-cities-oasc-and-smart-city-association-explore-european-and-korean-approaches-to-the-citiverse/",
+     "date": "Mon, 02 Nov 2026 05:32:29 +0000",
+     "detail": "",
+     "tags": [
+      "citiverse",
+      "oasc",
+      "CitiVerse"
+     ]
+    }
+   ]
+  }
+ ]
+}

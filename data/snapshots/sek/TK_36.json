@@ -450,21 +450,6 @@
   "url": "https://elstandard.se/standard/306701"
  },
  {
-  "id": "481901",
-  "name": "SS-EN 61462, utg 1:2008",
-  "title": "Isolatorer - Trycksatta och icke trycksatta ihåliga isolatorer av kompositmaterial för elektrisk utrustning med märkspänning över 1000 V - Definitioner, provningsmetoder och villkor för godkännande",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 36",
-  "committee_intl": "TC 36",
-  "determination_date": "2008-04-27",
-  "annulment_date": "2026-10-10",
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/481901"
- },
- {
   "id": "535101",
   "name": "SS-EN 62231, utg 1:2007",
   "title": "Isolatorer - Stödisolatorer av kompositmaterial för ställverk med systemspänning över 1 kV men under 300 kV - Definitioner, provningsmetoder och villkor för godkännande",
@@ -583,21 +568,6 @@
   "pub_year": 1995,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1174801"
- },
- {
-  "id": "1186901",
-  "name": "SS-EN 60383-1, utg 1:1997",
-  "title": "Isolatorer - Isolatorer för friledningar med systemspänning över 1 kV - Del 1: Isolatorer av keramiskt material eller glas för växelspänning - Definitioner, provningsmetoder och villkor för godkännande",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 36",
-  "committee_intl": "TC 36",
-  "determination_date": "1997-05-29",
-  "annulment_date": "2026-08-10",
-  "pub_year": 1997,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1186901"
  },
  {
   "id": "1187101",
@@ -1230,36 +1200,6 @@
   "url": "https://elstandard.se/standard/3041801"
  },
  {
-  "id": "3078701",
-  "name": "IEC 62772:2023",
-  "title": "Composite hollow core station post insulators for substations with a.c. voltage greater than 1 000 V and d.c. voltage greater than 1 500 V - Definitions, test methods and acceptance criteria",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 36",
-  "committee_intl": "TC 36",
-  "determination_date": "2024-06-18",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3078701"
- },
- {
-  "id": "3078801",
-  "name": "IEC 62772:2023 RLV",
-  "title": "Composite hollow core station post insulators for substations with a.c. voltage greater than 1 000 V and d.c. voltage greater than 1 500 V - Definitions, test methods and acceptance criteria",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 36",
-  "committee_intl": "TC 36",
-  "determination_date": "2024-06-18",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3078801"
- },
- {
   "id": "3094901",
   "name": "IEC 60437:2023",
   "title": "Radio interference test on high-voltage insulators",
@@ -1288,6 +1228,36 @@
   "pub_year": 2024,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3095001"
+ },
+ {
+  "id": "3078701",
+  "name": "IEC 62772:2023",
+  "title": "Composite hollow core station post insulators for substations with a.c. voltage greater than 1 000 V and d.c. voltage greater than 1 500 V - Definitions, test methods and acceptance criteria",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 36",
+  "committee_intl": "TC 36",
+  "determination_date": "2024-06-18",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3078701"
+ },
+ {
+  "id": "3078801",
+  "name": "IEC 62772:2023 RLV",
+  "title": "Composite hollow core station post insulators for substations with a.c. voltage greater than 1 000 V and d.c. voltage greater than 1 500 V - Definitions, test methods and acceptance criteria",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 36",
+  "committee_intl": "TC 36",
+  "determination_date": "2024-06-18",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3078801"
  },
  {
   "id": "2584401",
@@ -1573,21 +1543,6 @@
   "pub_year": 2010,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/990601"
- },
- {
-  "id": "365101",
-  "name": "IEC 62223:2009",
-  "title": "Insulators - Glossary of terms and definitions",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 36",
-  "committee_intl": "TC 36",
-  "determination_date": "2010-05-23",
-  "annulment_date": null,
-  "pub_year": 2010,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/365101"
  },
  {
   "id": "263101",
@@ -2025,6 +1980,36 @@
   "url": "https://elstandard.se/standard/305701"
  },
  {
+  "id": "365101",
+  "name": "IEC 62223:2009",
+  "title": "Insulators - Glossary of terms and definitions",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 36",
+  "committee_intl": "TC 36",
+  "determination_date": "2010-05-23",
+  "annulment_date": null,
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/365101"
+ },
+ {
+  "id": "481901",
+  "name": "SS-EN 61462, utg 1:2008",
+  "title": "Isolatorer - Trycksatta och icke trycksatta ihåliga isolatorer av kompositmaterial för elektrisk utrustning med märkspänning över 1000 V - Definitioner, provningsmetoder och villkor för godkännande",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 36",
+  "committee_intl": "TC 36",
+  "determination_date": "2008-04-27",
+  "annulment_date": "2026-10-10",
+  "pub_year": 2008,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/481901"
+ },
+ {
   "id": "263501",
   "name": "IEC 61109:2008",
   "title": "Insulators for overhead lines - Composite suspension and tension insulators for a.c. systems with a nominal voltage greater than 1 000 V - Definitions, test methods and acceptance criteria",
@@ -2265,6 +2250,21 @@
   "url": "https://elstandard.se/standard/1187701"
  },
  {
+  "id": "1186901",
+  "name": "SS-EN 60383-1, utg 1:1997",
+  "title": "Isolatorer - Isolatorer för friledningar med systemspänning över 1 kV - Del 1: Isolatorer av keramiskt material eller glas för växelspänning - Definitioner, provningsmetoder och villkor för godkännande",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 36",
+  "committee_intl": "TC 36",
+  "determination_date": "1997-05-29",
+  "annulment_date": "2026-08-10",
+  "pub_year": 1997,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1186901"
+ },
+ {
   "id": "1683101",
   "name": "SS-EN 61466-1, utg 1:1997",
   "title": "Isolatorer - Kedjeisolatorer av komposit för friledningar med systemspänning över 1000 V - Del 1: Hållfasthetsklasser och armaturer",
@@ -2295,21 +2295,6 @@
   "url": "https://elstandard.se/standard/1181701"
  },
  {
-  "id": "1683001",
-  "name": "IEC 61466-1:1997",
-  "title": "Composite string insulator units for overhead lines with a nominal voltage greater than 1 kV - Part 1: Standard strength classes and end fittings",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 36",
-  "committee_intl": "TC 36",
-  "determination_date": "1997-05-29",
-  "annulment_date": "2019-06-21",
-  "pub_year": 1997,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1683001"
- },
- {
   "id": "1155801",
   "name": "IEC 60437:1997",
   "title": "Radio interference test on high-voltage insulators",
@@ -2323,6 +2308,21 @@
   "pub_year": 1997,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1155801"
+ },
+ {
+  "id": "1683001",
+  "name": "IEC 61466-1:1997",
+  "title": "Composite string insulator units for overhead lines with a nominal voltage greater than 1 kV - Part 1: Standard strength classes and end fittings",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 36",
+  "committee_intl": "TC 36",
+  "determination_date": "1997-05-29",
+  "annulment_date": "2019-06-21",
+  "pub_year": 1997,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1683001"
  },
  {
   "id": "1181601",

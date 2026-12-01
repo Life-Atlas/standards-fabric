@@ -1,5 +1,35 @@
 [
  {
+  "id": "4124001",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Amendment",
+  "status": "remiss",
+  "committee_sek": "TK 13",
+  "committee_intl": "TC 13",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4124001"
+ },
+ {
+  "id": "4124301",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Amendment",
+  "status": "remiss",
+  "committee_sek": "TK 13",
+  "committee_intl": "TC 13",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4124301"
+ },
+ {
   "id": "3676101",
   "name": "SS-EN IEC 62052-31, utg 2:2025",
   "title": "Elmätare - Allmänna fordringar och provning - Del 31: Säkerhetsfordringar och provningsmetoder",
@@ -945,21 +975,6 @@
   "url": "https://elstandard.se/standard/515301"
  },
  {
-  "id": "1158501",
-  "name": "SS-EN 62053-61, utg 1:1998",
-  "title": "Elmätare - Del 61: Fordringar på spänning och effektförbrukning",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 13",
-  "committee_intl": "TC 13",
-  "determination_date": "1998-06-25",
-  "annulment_date": null,
-  "pub_year": 1998,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1158501"
- },
- {
   "id": "886901",
   "name": "SS-EN 62053-31, utg 1:1998",
   "title": "Elmätare - Del 31: Fordringar på pulsgivare för elektromekaniska eller elektroniska mätare (enbart 2-tråds)",
@@ -973,6 +988,21 @@
   "pub_year": 1998,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/886901"
+ },
+ {
+  "id": "1158501",
+  "name": "SS-EN 62053-61, utg 1:1998",
+  "title": "Elmätare - Del 61: Fordringar på spänning och effektförbrukning",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 13",
+  "committee_intl": "TC 13",
+  "determination_date": "1998-06-25",
+  "annulment_date": null,
+  "pub_year": 1998,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1158501"
  },
  {
   "id": "56201",
@@ -1410,6 +1440,21 @@
   "url": "https://elstandard.se/standard/2766001"
  },
  {
+  "id": "2228201",
+  "name": "IEC 62056-8-8:2020",
+  "title": "Electricity metering data exchange - The DLMS/COSEM suite - Part 8-8: Communication profile for ISO/IEC 14908 series networks",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 13",
+  "committee_intl": "TC 13",
+  "determination_date": "2020-11-10",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2228201"
+ },
+ {
   "id": "2252901",
   "name": "IEC 62053-21:2020",
   "title": "Electricity metering equipment - Particular requirements - Part 21: Static meters for AC active energy (classes 0,5, 1 and 2)",
@@ -1438,21 +1483,6 @@
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2253001"
- },
- {
-  "id": "2253101",
-  "name": "IEC 62053-23:2020",
-  "title": "Electricity metering equipment - Particular requirements - Part 23: Static meters for reactive energy (classes 2 and 3)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 13",
-  "committee_intl": "TC 13",
-  "determination_date": "2021-05-18",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2253101"
  },
  {
   "id": "2253201",
@@ -1485,36 +1515,6 @@
   "url": "https://elstandard.se/standard/2257901"
  },
  {
-  "id": "2228201",
-  "name": "IEC 62056-8-8:2020",
-  "title": "Electricity metering data exchange - The DLMS/COSEM suite - Part 8-8: Communication profile for ISO/IEC 14908 series networks",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 13",
-  "committee_intl": "TC 13",
-  "determination_date": "2020-11-10",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2228201"
- },
- {
-  "id": "2040301",
-  "name": "IEC 62056-8-4:2018",
-  "title": "Electricity metering data exchange  - The DLMS/COSEM suite - Part 8-4: Communication profiles for narrow-band OFDM PLC PRIME neighbourhood networks",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 13",
-  "committee_intl": "TC 13",
-  "determination_date": "2019-04-09",
-  "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2040301"
- },
- {
   "id": "1952801",
   "name": "IEC 62055-41:2018",
   "title": "Electricity metering systems - Part 41: Standard transfer specification (STS) - Application layer protocol for token carrier systems",
@@ -1543,6 +1543,36 @@
   "pub_year": 2018,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1952901"
+ },
+ {
+  "id": "2040301",
+  "name": "IEC 62056-8-4:2018",
+  "title": "Electricity metering data exchange  - The DLMS/COSEM suite - Part 8-4: Communication profiles for narrow-band OFDM PLC PRIME neighbourhood networks",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 13",
+  "committee_intl": "TC 13",
+  "determination_date": "2019-04-09",
+  "annulment_date": null,
+  "pub_year": 2019,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2040301"
+ },
+ {
+  "id": "1866601",
+  "name": "IEC 62056-8-5:2017",
+  "title": "Electricity metering data exchange - The DLMS/COSEM suite - Part 8-5: Narrow-band OFDM G3-PLC communication profile for neighbourhood networks",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 13",
+  "committee_intl": "TC 13",
+  "determination_date": "2018-01-23",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1866601"
  },
  {
   "id": "1785401",
@@ -1588,21 +1618,6 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1815701"
- },
- {
-  "id": "1866601",
-  "name": "IEC 62056-8-5:2017",
-  "title": "Electricity metering data exchange - The DLMS/COSEM suite - Part 8-5: Narrow-band OFDM G3-PLC communication profile for neighbourhood networks",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 13",
-  "committee_intl": "TC 13",
-  "determination_date": "2018-01-23",
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1866601"
  },
  {
   "id": "1679601",
@@ -1815,21 +1830,6 @@
   "url": "https://elstandard.se/standard/1006201"
  },
  {
-  "id": "279201",
-  "name": "IEC 62059-31-1:2008",
-  "title": "Electricity metering equipment - Dependability - Part 31-1: Accelerated reliability testing - Elevated temperature and humidity",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 13",
-  "committee_intl": "TC 13",
-  "determination_date": "2009-04-26",
-  "annulment_date": null,
-  "pub_year": 2009,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/279201"
- },
- {
   "id": "519401",
   "name": "IEC 62058-11:2008",
   "title": "Electricity metering equipment (a.c.) - Acceptance inspection - Part 11: General acceptance inspection methods",
@@ -1873,6 +1873,21 @@
   "pub_year": 2010,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/519601"
+ },
+ {
+  "id": "279201",
+  "name": "IEC 62059-31-1:2008",
+  "title": "Electricity metering equipment - Dependability - Part 31-1: Accelerated reliability testing - Elevated temperature and humidity",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 13",
+  "committee_intl": "TC 13",
+  "determination_date": "2009-04-26",
+  "annulment_date": null,
+  "pub_year": 2009,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/279201"
  },
  {
   "id": "1247701",
@@ -1995,21 +2010,6 @@
   "url": "https://elstandard.se/standard/695301"
  },
  {
-  "id": "1785301",
-  "name": "IEC 62054-21:2004/A1:2017",
-  "title": "Electricity metering (AC) - Tariff and load control - Part 21: Particular requirements for time switches",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 13",
-  "committee_intl": "TC 13",
-  "determination_date": "2017-06-13",
-  "annulment_date": null,
-  "pub_year": 2005,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1785301"
- },
- {
   "id": "1754901",
   "name": "IEC 62052-21:2004/A1:2016",
   "title": "Electricity metering equipment (a.c.) - General requirements, tests and test conditions - Part 21: Tariff and load control equipment",
@@ -2083,6 +2083,21 @@
   "pub_year": 2005,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1949801"
+ },
+ {
+  "id": "1785301",
+  "name": "IEC 62054-21:2004/A1:2017",
+  "title": "Electricity metering (AC) - Tariff and load control - Part 21: Particular requirements for time switches",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 13",
+  "committee_intl": "TC 13",
+  "determination_date": "2017-06-13",
+  "annulment_date": null,
+  "pub_year": 2005,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1785301"
  },
  {
   "id": "1489701",
@@ -2265,21 +2280,6 @@
   "url": "https://elstandard.se/standard/1158401"
  },
  {
-  "id": "886801",
-  "name": "IEC 62053-31:1998",
-  "title": "Electricity metering equipment (a.c) - Particular requirements - Part 31: Pulse output devices for electromechanical and electronic meters (two wires only)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 13",
-  "committee_intl": "TC 13",
-  "determination_date": "1998-06-25",
-  "annulment_date": null,
-  "pub_year": 1998,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/886801"
- },
- {
   "id": "3058801",
   "name": "IEC/TS 62056-41:1998",
   "title": "Electricity metering - Data exchange for meter reading, tariff and load control - Part 41: Data exchange using wide area networks: Public switched telephone network (PSTN) with LINK+ protocol",
@@ -2323,6 +2323,21 @@
   "pub_year": 1998,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3059001"
+ },
+ {
+  "id": "2253101",
+  "name": "IEC 62053-23:2020",
+  "title": "Electricity metering equipment - Particular requirements - Part 23: Static meters for reactive energy (classes 2 and 3)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 13",
+  "committee_intl": "TC 13",
+  "determination_date": "2021-05-18",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2253101"
  },
  {
   "id": "1980201",
@@ -3373,6 +3388,21 @@
   "pub_year": 2000,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/515001"
+ },
+ {
+  "id": "886801",
+  "name": "IEC 62053-31:1998",
+  "title": "Electricity metering equipment (a.c) - Particular requirements - Part 31: Pulse output devices for electromechanical and electronic meters (two wires only)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 13",
+  "committee_intl": "TC 13",
+  "determination_date": "1998-06-25",
+  "annulment_date": null,
+  "pub_year": 1998,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/886801"
  },
  {
   "id": "1374201",

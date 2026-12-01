@@ -885,6 +885,21 @@
   "url": "https://elstandard.se/standard/1986201"
  },
  {
+  "id": "1918101",
+  "name": "IEC/PAS 63151:2018",
+  "title": "Measurement procedure for the assessment of specific absorption rate of human exposure to radio frequency fields from hand-held and body-mounted wireless communication devices - Vector measurement-based systems (Frequency range of 30 MHz to 6 GHz)",
+  "prefix": "IEC/PAS",
+  "doc_type": "PAS",
+  "status": "upphavd",
+  "committee_sek": "TK 106",
+  "committee_intl": "TC 106",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1918101"
+ },
+ {
   "id": "1777601",
   "name": "SS-EN 62209-1, utg 2:2017",
   "title": "Metod för mätning av specifik absorptionshastighet (SAR) avseende exponering för radiofrekventa elektromagnetiska fält från handhållen och kroppsburen trådlös kommunikationsutrustning - Del 1: Apparater som används nära örat (frekvensområde 300 MHz till 6 GHz)",
@@ -928,6 +943,21 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1892601"
+ },
+ {
+  "id": "1785701",
+  "name": "IEC/PAS 63083:2017",
+  "title": "Specific absorption rate (SAR) measurement procedure for long term evolution (LTE) devices",
+  "prefix": "IEC/PAS",
+  "doc_type": "PAS",
+  "status": "upphavd",
+  "committee_sek": "TK 106",
+  "committee_intl": "TC 106",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1785701"
  },
  {
   "id": "1705801",
@@ -1455,21 +1485,6 @@
   "url": "https://elstandard.se/standard/183301"
  },
  {
-  "id": "182601",
-  "name": "SS-EN 50364, utg 1:2002",
-  "title": "Begränsning av exponering för elektromagnetiska fält i frekvensområdet 0 Hz - 10 GHz från utrustning för artikelövervakning (EAS), identifiering (RFID) och liknande",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 106",
-  "committee_intl": null,
-  "determination_date": "2002-02-10",
-  "annulment_date": "2012-10-31",
-  "pub_year": 2002,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/182601"
- },
- {
   "id": "180701",
   "name": "SS-EN 50357, utg 1:2002",
   "title": "Bestämning av exponering för elektromagnetiska fält från utrustning för artikelövervakning (EAS), identifiering (RFID) och liknande",
@@ -1485,6 +1500,21 @@
   "url": "https://elstandard.se/standard/180701"
  },
  {
+  "id": "182601",
+  "name": "SS-EN 50364, utg 1:2002",
+  "title": "Begränsning av exponering för elektromagnetiska fält i frekvensområdet 0 Hz - 10 GHz från utrustning för artikelövervakning (EAS), identifiering (RFID) och liknande",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 106",
+  "committee_intl": null,
+  "determination_date": "2002-02-10",
+  "annulment_date": "2012-10-31",
+  "pub_year": 2002,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/182601"
+ },
+ {
   "id": "181001",
   "name": "SS-EN 50360, utg 1:2001",
   "title": "Produktstandard för fastställande av mobiltelefoners överensstämmelse med de grundläggande begränsningarna avseende exponering för elektromagnetiska fält (300 MHz - 3GHz)",
@@ -1498,20 +1528,5 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/181001"
- },
- {
-  "id": "4085901",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "new_work_proposal",
-  "committee_sek": "TK 106",
-  "committee_intl": "TC 106",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4085901"
  }
 ]

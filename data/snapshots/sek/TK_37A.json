@@ -1,5 +1,35 @@
 [
  {
+  "id": "4124101",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Amendment",
+  "status": "remiss",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4124101"
+ },
+ {
+  "id": "4124201",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Amendment",
+  "status": "remiss",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4124201"
+ },
+ {
   "id": "3820201",
   "name": "SS-EN IEC 61643-21, utg 2:2026",
   "title": "Överspänningsskydd för lågspänning - Del 21: Överspänningsskydd anslutna till tele- och signalledningar - Fordringar och provningsmetoder",
@@ -330,21 +360,6 @@
   "url": "https://elstandard.se/standard/205101"
  },
  {
-  "id": "204901",
-  "name": "SS-EN 61643-21, utg 1:2002",
-  "title": "Överspänningsskydd för lågspänning - Del 21: Överspänningsskydd anslutna till tele- och signalledningar - Prestanda och provningsmetoder",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 37A",
-  "committee_intl": "TC 37/SC 37A",
-  "determination_date": "2002-12-03",
-  "annulment_date": "2029-01-30",
-  "pub_year": 2002,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/204901"
- },
- {
   "id": "795701",
   "name": "SS-EN 61643-321, utg 1:2002",
   "title": "Överspänningsskydd för lågspänning - Del 321: Specifikationer för lavindioder (ABD)",
@@ -358,6 +373,21 @@
   "pub_year": 2002,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/795701"
+ },
+ {
+  "id": "204901",
+  "name": "SS-EN 61643-21, utg 1:2002",
+  "title": "Överspänningsskydd för lågspänning - Del 21: Överspänningsskydd anslutna till tele- och signalledningar - Prestanda och provningsmetoder",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37A",
+  "determination_date": "2002-12-03",
+  "annulment_date": "2029-01-30",
+  "pub_year": 2002,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/204901"
  },
  {
   "id": "3780001",
@@ -443,26 +473,11 @@
   "status": "publicerad",
   "committee_sek": "TK 37A",
   "committee_intl": "TC 37/SC 37A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3835601"
- },
- {
-  "id": "3558001",
-  "name": "IEC 61643-01:2024",
-  "title": "Low-voltage surge protective devices - Part 01: General Requirements and test methods",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 37A",
-  "committee_intl": "TC 37/SC 37A",
-  "determination_date": "2025-07-01",
+  "determination_date": "2026-12-14",
   "annulment_date": null,
   "pub_year": 2025,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/3558001"
+  "url": "https://elstandard.se/standard/3835601"
  },
  {
   "id": "3259601",
@@ -480,6 +495,21 @@
   "url": "https://elstandard.se/standard/3259601"
  },
  {
+  "id": "3558001",
+  "name": "IEC 61643-01:2024",
+  "title": "Low-voltage surge protective devices - Part 01: General Requirements and test methods",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37A",
+  "determination_date": "2025-07-01",
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3558001"
+ },
+ {
   "id": "3286101",
   "name": "IEC TR 61643-03:2024",
   "title": "Low-voltage surge protective devices - Part 03: SPD Testing Guide",
@@ -493,36 +523,6 @@
   "pub_year": 2024,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3286101"
- },
- {
-  "id": "2231901",
-  "name": "IEC 61643-12:2020",
-  "title": "Low-voltage surge protective devices - Part 12: Surge protective devices connected to low-voltage power systems - Selection and application principles",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 37A",
-  "committee_intl": "TC 37/SC 37A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2231901"
- },
- {
-  "id": "2238001",
-  "name": "IEC 61643-341:2020",
-  "title": "Components for low-voltage surge protection - Part 341: Performance requirements and test circuits for thyristor surge suppressors (TSS)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 37A",
-  "committee_intl": "TC 37/SC 37B",
-  "determination_date": "2020-10-20",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2238001"
  },
  {
   "id": "2212101",
@@ -553,6 +553,36 @@
   "pub_year": 2020,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2212201"
+ },
+ {
+  "id": "2231901",
+  "name": "IEC 61643-12:2020",
+  "title": "Low-voltage surge protective devices - Part 12: Surge protective devices connected to low-voltage power systems - Selection and application principles",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2231901"
+ },
+ {
+  "id": "2238001",
+  "name": "IEC 61643-341:2020",
+  "title": "Components for low-voltage surge protection - Part 341: Performance requirements and test circuits for thyristor surge suppressors (TSS)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37B",
+  "determination_date": "2020-10-20",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2238001"
  },
  {
   "id": "1914301",

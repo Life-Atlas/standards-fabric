@@ -780,19 +780,19 @@
   "url": "https://elstandard.se/standard/1460801"
  },
  {
-  "id": "980901",
-  "name": "IEC/IEEE/PAS 63547:2011",
-  "title": "Interconnecting distributed resources with electric power systems",
-  "prefix": "IEC/IEEE/PAS",
+  "id": "946301",
+  "name": "IEC 60038:2009",
+  "title": "IEC standard voltages",
+  "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 8",
   "committee_intl": "TC 8",
-  "determination_date": null,
+  "determination_date": "2011-12-06",
   "annulment_date": null,
   "pub_year": 2011,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/980901"
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/946301"
  },
  {
   "id": "375801",
@@ -808,21 +808,6 @@
   "pub_year": 2010,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/375801"
- },
- {
-  "id": "946301",
-  "name": "IEC 60038:2009",
-  "title": "IEC standard voltages",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 8",
-  "committee_intl": "TC 8",
-  "determination_date": "2011-12-06",
-  "annulment_date": null,
-  "pub_year": 2011,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/946301"
  },
  {
   "id": "2828401",
@@ -1005,21 +990,6 @@
   "url": "https://elstandard.se/standard/3692201"
  },
  {
-  "id": "3636101",
-  "name": "IEC TR 63534:2025",
-  "title": "Integrating distributed PV into LVDC systems and use cases",
-  "prefix": "IEC TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 8",
-  "committee_intl": "TC 8/SC 8A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3636101"
- },
- {
   "id": "3559701",
   "name": "IEC TR 63411:2025",
   "title": "Grid connection of offshore wind via VSC-HVDC systems",
@@ -1033,6 +1003,21 @@
   "pub_year": 2025,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3559701"
+ },
+ {
+  "id": "3636101",
+  "name": "IEC TR 63534:2025",
+  "title": "Integrating distributed PV into LVDC systems and use cases",
+  "prefix": "IEC TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK 8",
+  "committee_intl": "TC 8/SC 8A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3636101"
  },
  {
   "id": "3104801",
@@ -1395,6 +1380,21 @@
   "url": "https://elstandard.se/standard/1542901"
  },
  {
+  "id": "980901",
+  "name": "IEC/IEEE/PAS 63547:2011",
+  "title": "Interconnecting distributed resources with electric power systems",
+  "prefix": "IEC/IEEE/PAS",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 8",
+  "committee_intl": "TC 8",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2011,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/980901"
+ },
+ {
   "id": "3057501",
   "name": "IEC/TR 62510:2008",
   "title": "Standardising the characteristics of electricity",
@@ -1633,5 +1633,20 @@
   "pub_year": 2008,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/38901"
+ },
+ {
+  "id": "4122601",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "TS",
+  "status": "new_work_proposal",
+  "committee_sek": "TK 8",
+  "committee_intl": "TC 8/SC 8A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4122601"
  }
 ]

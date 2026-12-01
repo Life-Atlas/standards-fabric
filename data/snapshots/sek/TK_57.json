@@ -1,35 +1,5 @@
 [
  {
-  "id": "4103601",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "remiss",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4103601"
- },
- {
-  "id": "4093901",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "remiss",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4093901"
- },
- {
   "id": "3821801",
   "name": "SS-EN IEC 62351-7, utg 2:2026",
   "title": "Styrning av kraftsystem och tillhörande informationsutbyte - IT-säkerhet - Del 7: Dataobjektmodeller för styrning av nät och system (NSM)",
@@ -615,21 +585,6 @@
   "url": "https://elstandard.se/standard/2281101"
  },
  {
-  "id": "2245701",
-  "name": "SS-EN 62351-3, utg 1:2015/A2:2020",
-  "title": "Styrning av kraftsystem och tillhörande informationsutbyte - IT-säkerhet - Del 3: Specifikation av säkerhet i kommunikationsnät baserade på TCP/IP",
-  "prefix": "SS-EN",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2020-06-09",
-  "annulment_date": "2026-07-10",
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2245701"
- },
- {
   "id": "2233601",
   "name": "SS-EN 61850-7-2, utg 2:2011/A1:2020",
   "title": "System och nät för kommunikation i stationer och ställverk - Del 7-2: Grundläggande kommunikationsstruktur för utrustning för stationer och fack - Abstrakt gränssnitt för kommunikationstjänster (ACSI)",
@@ -810,21 +765,6 @@
   "url": "https://elstandard.se/standard/2036301"
  },
  {
-  "id": "2028401",
-  "name": "SS-EN 62351-3, utg 1:2015/A1:2018",
-  "title": "Styrning av kraftsystem och tillhörande informationsutbyte - IT-säkerhet - Del 3: Specifikation av säkerhet i kommunikationsnät baserade på TCP/IP",
-  "prefix": "SS-EN",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2018-11-13",
-  "annulment_date": "2026-07-10",
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2028401"
- },
- {
   "id": "2028301",
   "name": "SS-EN IEC 62325-451-6, utg 2:2018",
   "title": "Kommunikation på energimarknaden - Del 451-6: Offentliggörande av marknadsinformation, kontextuella modeller och samlingsmodeller för den europeiska marknaden",
@@ -883,21 +823,6 @@
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1935201"
- },
- {
-  "id": "1938101",
-  "name": "SS-EN 62351-9, utg 1:2018",
-  "title": "Styrning av kraftsystem och tillhörande informationsutbyte - IT-säkerhet - Del 9: Cyber-säkerhetsrelaterad nyckelhantering",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2018-02-20",
-  "annulment_date": "2026-07-10",
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1938101"
  },
  {
   "id": "1881701",
@@ -1108,21 +1033,6 @@
   "pub_year": 2015,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1554101"
- },
- {
-  "id": "1554201",
-  "name": "SS-EN 62351-3, utg 1:2015",
-  "title": "Styrning av kraftsystem och tillhörande informationsutbyte - IT-säkerhet - Del 3: Specifikation av säkerhet i kommunikationsnät baserade på TCP/IP",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2015-05-12",
-  "annulment_date": "2026-07-10",
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1554201"
  },
  {
   "id": "1491201",
@@ -1725,21 +1635,6 @@
   "url": "https://elstandard.se/standard/1208601"
  },
  {
-  "id": "1798301",
-  "name": "SS-EN 61334-3-21, utg 1:1999",
-  "title": "Distributionsautomation med bärfrekvens på distributionsnätet (DLC) - Del 3: Signalöverföring på nätet - Anordning för kapacitiv anslutning till fasledare för mellanspänning",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "1999-06-17",
-  "annulment_date": null,
-  "pub_year": 1999,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1798301"
- },
- {
   "id": "982001",
   "name": "SS-EN 60870-5-103, utg 1:1999",
   "title": "Utrustning för fjärrstyrning - Del 5-103: Överföringsprotokoll - Tilläggsstandard för skyddsutrustningens informationsgränssnitt",
@@ -1770,6 +1665,21 @@
   "url": "https://elstandard.se/standard/982501"
  },
  {
+  "id": "1798301",
+  "name": "SS-EN 61334-3-21, utg 1:1999",
+  "title": "Distributionsautomation med bärfrekvens på distributionsnätet (DLC) - Del 3: Signalöverföring på nätet - Anordning för kapacitiv anslutning till fasledare för mellanspänning",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "1999-06-17",
+  "annulment_date": null,
+  "pub_year": 1999,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1798301"
+ },
+ {
   "id": "982201",
   "name": "SS-EN 60870-6-502, utg 1:1997",
   "title": "Utrustning för fjärrstyrning - Del 6: Protokoll för fjärrstyrning kompatibla med ISO-standarder och rekommendationer från ITU-T - Sektion 502: TASE.1, definition av protokoll",
@@ -1783,21 +1693,6 @@
   "pub_year": 1997,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/982201"
- },
- {
-  "id": "839801",
-  "name": "SS-EN 60870-2-1, utg 1:1997",
-  "title": "Utrustning för fjärrstyrning - Del 2: Driftförhållanden - Elförsörjning och elektromagnetisk kompatibilitet (EMC)",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "1997-05-29",
-  "annulment_date": null,
-  "pub_year": 1997,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/839801"
  },
  {
   "id": "981301",
@@ -1843,6 +1738,21 @@
   "pub_year": 1997,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/982101"
+ },
+ {
+  "id": "839801",
+  "name": "SS-EN 60870-2-1, utg 1:1997",
+  "title": "Utrustning för fjärrstyrning - Del 2: Driftförhållanden - Elförsörjning och elektromagnetisk kompatibilitet (EMC)",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "1997-05-29",
+  "annulment_date": null,
+  "pub_year": 1997,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/839801"
  },
  {
   "id": "3030501",
@@ -2070,6 +1980,21 @@
   "url": "https://elstandard.se/standard/3827001"
  },
  {
+  "id": "3812401",
+  "name": "IEC PAS 61850-90-19:2026",
+  "title": "Communication networks and systems for power utility automation – Part 90-19: Power system IED communication and associated data models for interoperability – Role Based Access Control (RBAC) with IEC 61850",
+  "prefix": "IEC PAS",
+  "doc_type": "PAS",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3812401"
+ },
+ {
   "id": "3742801",
   "name": "IEC TR 63353:2026",
   "title": "IIoT applications in power distribution systems management: Architecture and functional requirements",
@@ -2098,21 +2023,6 @@
   "pub_year": 2026,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3752801"
- },
- {
-  "id": "3812401",
-  "name": "IEC PAS 61850-90-19:2026",
-  "title": "Communication networks and systems for power utility automation – Part 90-19: Power system IED communication and associated data models for interoperability – Role Based Access Control (RBAC) with IEC 61850",
-  "prefix": "IEC PAS",
-  "doc_type": "PAS",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3812401"
  },
  {
   "id": "3827101",
@@ -2205,6 +2115,21 @@
   "url": "https://elstandard.se/standard/3600201"
  },
  {
+  "id": "3582801",
+  "name": "IEC TR 61850-90-21:2025",
+  "title": "Communication networks and systems for power utility automation - Part 90-21: Travelling Wave Fault Location",
+  "prefix": "IEC TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3582801"
+ },
+ {
   "id": "3656901",
   "name": "IEC TS 61850-6-3:2025",
   "title": "Communication networks and systems for power utility automation - Part 6-3: Format of machine-processable rules for validation of IEC 61850 XML-based files",
@@ -2233,21 +2158,6 @@
   "pub_year": 2025,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3663201"
- },
- {
-  "id": "3582801",
-  "name": "IEC TR 61850-90-21:2025",
-  "title": "Communication networks and systems for power utility automation - Part 90-21: Travelling Wave Fault Location",
-  "prefix": "IEC TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3582801"
  },
  {
   "id": "3598701",
@@ -2280,6 +2190,21 @@
   "url": "https://elstandard.se/standard/3704801"
  },
  {
+  "id": "3113701",
+  "name": "IEC 61970-302:2024",
+  "title": "Energy management system application program interface (EMS-API) - Part 302: Common information model (CIM) dynamics",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2024-11-19",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3113701"
+ },
+ {
   "id": "3543401",
   "name": "IEC 61850-6:2009+AMD1:2018+AMD2:2024 CSV",
   "title": "Communication networks and systems for power utility automation - Part 6: Configuration description language for communication in electrical substations related to IEDs",
@@ -2310,19 +2235,19 @@
   "url": "https://elstandard.se/standard/3558101"
  },
  {
-  "id": "3113701",
-  "name": "IEC 61970-302:2024",
-  "title": "Energy management system application program interface (EMS-API) - Part 302: Common information model (CIM) dynamics",
+  "id": "3290401",
+  "name": "IEC 61968-9:2024",
+  "title": "Application integration at electric utilities - System interfaces for distribution management - Part 9: Interface standard for meter reading and control",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": "2024-11-19",
+  "determination_date": "2025-04-01",
   "annulment_date": null,
-  "pub_year": 2024,
+  "pub_year": 2025,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/3113701"
+  "url": "https://elstandard.se/standard/3290401"
  },
  {
   "id": "3116401",
@@ -2338,21 +2263,6 @@
   "pub_year": 2024,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3116401"
- },
- {
-  "id": "3290401",
-  "name": "IEC 61968-9:2024",
-  "title": "Application integration at electric utilities - System interfaces for distribution management - Part 9: Interface standard for meter reading and control",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2025-04-01",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3290401"
  },
  {
   "id": "3545601",
@@ -2385,21 +2295,6 @@
   "url": "https://elstandard.se/standard/3545701"
  },
  {
-  "id": "2963701",
-  "name": "IEC 62351-5:2023",
-  "title": "Power systems management and associated information exchange - Data and communications security - Part 5: Security for IEC 60870-5 and derivatives",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2023-09-19",
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2963701"
- },
- {
   "id": "3013301",
   "name": "IEC 62351-3:2023",
   "title": "Power systems management and associated information exchange - Data and communications security - Part 3: Communication network and system security - Profiles including TCP/IP",
@@ -2428,6 +2323,21 @@
   "pub_year": 2024,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3013401"
+ },
+ {
+  "id": "2963701",
+  "name": "IEC 62351-5:2023",
+  "title": "Power systems management and associated information exchange - Data and communications security - Part 5: Security for IEC 60870-5 and derivatives",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2023-09-19",
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2963701"
  },
  {
   "id": "3025601",
@@ -2625,36 +2535,6 @@
   "url": "https://elstandard.se/standard/2914801"
  },
  {
-  "id": "2779301",
-  "name": "IEC 61970-600-1:2021",
-  "title": "Energy management system application program interface (EMS-API) - Part 600-1: Common Grid Model Exchange Specification (CGMES) - Structure and rules",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2022-01-25",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2779301"
- },
- {
-  "id": "2779401",
-  "name": "IEC 61970-600-2:2021",
-  "title": "Energy management system application program interface (EMS-API) - Part 600-2: Common Grid Model Exchange Specification (CGMES) - Exchange profiles specification",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2022-01-25",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2779401"
- },
- {
   "id": "2791701",
   "name": "IEC 61850-7-420:2021",
   "title": "Communication networks and systems for power utility automation - Part 7-420: Basic communication structure - Distributed energy resources logical nodes",
@@ -2698,21 +2578,6 @@
   "pub_year": 2022,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2828801"
- },
- {
-  "id": "2611001",
-  "name": "IEC 62351-90-3:2021",
-  "title": "Power systems management and associated information exchange - Data and communications security - Part 90-3: Guidelines for network and system management",
-  "prefix": "IEC",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2611001"
  },
  {
   "id": "2618301",
@@ -2775,10 +2640,40 @@
   "url": "https://elstandard.se/standard/2634601"
  },
  {
-  "id": "2595701",
-  "name": "IEC/TR 61850-90-13:2021",
-  "title": "Communication networks and systems for power utility automation - Part 90-13: Deterministic networking technologies",
-  "prefix": "IEC/TR",
+  "id": "2779301",
+  "name": "IEC 61970-600-1:2021",
+  "title": "Energy management system application program interface (EMS-API) - Part 600-1: Common Grid Model Exchange Specification (CGMES) - Structure and rules",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2022-01-25",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2779301"
+ },
+ {
+  "id": "2779401",
+  "name": "IEC 61970-600-2:2021",
+  "title": "Energy management system application program interface (EMS-API) - Part 600-2: Common Grid Model Exchange Specification (CGMES) - Exchange profiles specification",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2022-01-25",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2779401"
+ },
+ {
+  "id": "2611001",
+  "name": "IEC 62351-90-3:2021",
+  "title": "Power systems management and associated information exchange - Data and communications security - Part 90-3: Guidelines for network and system management",
+  "prefix": "IEC",
   "doc_type": "TR",
   "status": "publicerad",
   "committee_sek": "TK 57",
@@ -2787,7 +2682,7 @@
   "annulment_date": null,
   "pub_year": 2021,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/2595701"
+  "url": "https://elstandard.se/standard/2611001"
  },
  {
   "id": "2828001",
@@ -2848,6 +2743,21 @@
   "pub_year": 2021,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2759101"
+ },
+ {
+  "id": "2595701",
+  "name": "IEC/TR 61850-90-13:2021",
+  "title": "Communication networks and systems for power utility automation - Part 90-13: Deterministic networking technologies",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2595701"
  },
  {
   "id": "2230001",
@@ -2925,36 +2835,6 @@
   "url": "https://elstandard.se/standard/2272801"
  },
  {
-  "id": "2294501",
-  "name": "IEC 62351-6:2020",
-  "title": "Power systems management and associated information exchange - Data and communications security - Part 6: Security for IEC 61850",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2021-03-16",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2294501"
- },
- {
-  "id": "2556601",
-  "name": "IEC 61850-4:2011+AMD1:2020 CSV",
-  "title": "Communication networks and systems for power utility automation - Part 4: System and project management",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2011,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2556601"
- },
- {
   "id": "2196201",
   "name": "IEC 61850-7-2:2010+AMD1:2020 CSV",
   "title": "Communication networks and systems for power utility automation - Part 7-2: Basic information and communication structure - Abstract communication service interface (ACSI)",
@@ -3013,6 +2893,36 @@
   "pub_year": 2011,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2203101"
+ },
+ {
+  "id": "2294501",
+  "name": "IEC 62351-6:2020",
+  "title": "Power systems management and associated information exchange - Data and communications security - Part 6: Security for IEC 61850",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2021-03-16",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2294501"
+ },
+ {
+  "id": "2556601",
+  "name": "IEC 61850-4:2011+AMD1:2020 CSV",
+  "title": "Communication networks and systems for power utility automation - Part 4: System and project management",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2011,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2556601"
  },
  {
   "id": "2570901",
@@ -3210,34 +3120,19 @@
   "url": "https://elstandard.se/standard/1935301"
  },
  {
-  "id": "2031301",
-  "name": "IEC 62351-4:2018",
-  "title": "Power systems management and associated information exchange - Data and communications security - Part 4: Profiles including MMS and derivatives",
+  "id": "1948301",
+  "name": "IEC 62325-301:2018",
+  "title": "Framework for energy market communications - Part 301: Common information model (CIM) extensions for markets",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": "2019-12-10",
+  "determination_date": "2018-06-12",
   "annulment_date": null,
-  "pub_year": 2019,
+  "pub_year": 2018,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/2031301"
- },
- {
-  "id": "2032601",
-  "name": "IEC 61970-453:2014+AMD1:2018 CSV",
-  "title": "Energy management system application program interface (EMS-API) - Part 453: Diagram layout profile",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2032601"
+  "url": "https://elstandard.se/standard/1948301"
  },
  {
   "id": "2040101",
@@ -3300,19 +3195,34 @@
   "url": "https://elstandard.se/standard/1995301"
  },
  {
-  "id": "1948301",
-  "name": "IEC 62325-301:2018",
-  "title": "Framework for energy market communications - Part 301: Common information model (CIM) extensions for markets",
+  "id": "2031301",
+  "name": "IEC 62351-4:2018",
+  "title": "Power systems management and associated information exchange - Data and communications security - Part 4: Profiles including MMS and derivatives",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": "2018-06-12",
+  "determination_date": "2019-12-10",
   "annulment_date": null,
-  "pub_year": 2018,
+  "pub_year": 2019,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1948301"
+  "url": "https://elstandard.se/standard/2031301"
+ },
+ {
+  "id": "2032601",
+  "name": "IEC 61970-453:2014+AMD1:2018 CSV",
+  "title": "Energy management system application program interface (EMS-API) - Part 453: Diagram layout profile",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2032601"
  },
  {
   "id": "2264201",
@@ -3328,36 +3238,6 @@
   "pub_year": 2019,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2264201"
- },
- {
-  "id": "2019001",
-  "name": "IEC/TR 61850-90-6:2018",
-  "title": "Communication networks and systems for power utility automation - Part 90-6: Use of IEC 61850 for Distribution Automation Systems",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2019001"
- },
- {
-  "id": "2019101",
-  "name": "IEC/TR 62351-90-2:2018",
-  "title": "Power systems management and associated information exchange - Data and communications security - Part 90-2: Deep Packet Inspection (DPI) of encrypted communications",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2019101"
  },
  {
   "id": "1926201",
@@ -3390,11 +3270,11 @@
   "url": "https://elstandard.se/standard/1960701"
  },
  {
-  "id": "2024601",
-  "name": "IEC/TS 62351-100-1:2018",
-  "title": "Power systems management and associated information exchange - Data and communications security - Part 100-1: Conformance test cases for IEC TS 62351-5 and IEC TS 60870-5-7",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
+  "id": "2019001",
+  "name": "IEC/TR 61850-90-6:2018",
+  "title": "Communication networks and systems for power utility automation - Part 90-6: Use of IEC 61850 for Distribution Automation Systems",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
   "status": "publicerad",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
@@ -3402,7 +3282,22 @@
   "annulment_date": null,
   "pub_year": 2018,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/2024601"
+  "url": "https://elstandard.se/standard/2019001"
+ },
+ {
+  "id": "2019101",
+  "name": "IEC/TR 62351-90-2:2018",
+  "title": "Power systems management and associated information exchange - Data and communications security - Part 90-2: Deep Packet Inspection (DPI) of encrypted communications",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2019101"
  },
  {
   "id": "1949201",
@@ -3435,6 +3330,21 @@
   "url": "https://elstandard.se/standard/1949401"
  },
  {
+  "id": "2024601",
+  "name": "IEC/TS 62351-100-1:2018",
+  "title": "Power systems management and associated information exchange - Data and communications security - Part 100-1: Conformance test cases for IEC TS 62351-5 and IEC TS 60870-5-7",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2024601"
+ },
+ {
   "id": "2964201",
   "name": "IEC/TS 61850-7-7:2018/A1:2023",
   "title": "Communication networks and systems for power utility automation - Part 7-7: Basic communication structure - Machine-processable format of IEC 61850-related data models for tools",
@@ -3448,6 +3358,21 @@
   "pub_year": 2018,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2964201"
+ },
+ {
+  "id": "1860501",
+  "name": "IEC 62488-2:2017",
+  "title": "Power line communication systems for power utility applications - Part 2: Analogue power line carrier terminals or APLC",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2018-02-20",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1860501"
  },
  {
   "id": "1785501",
@@ -3495,19 +3420,19 @@
   "url": "https://elstandard.se/standard/1825701"
  },
  {
-  "id": "1860501",
-  "name": "IEC 62488-2:2017",
+  "id": "2985601",
+  "name": "IEC 62488-2:2017/C2:2023",
   "title": "Power line communication systems for power utility applications - Part 2: Analogue power line carrier terminals or APLC",
   "prefix": "IEC",
-  "doc_type": "Standard",
+  "doc_type": "Corrigendum",
   "status": "publicerad",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": "2018-02-20",
+  "determination_date": "2023-09-19",
   "annulment_date": null,
   "pub_year": 2018,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1860501"
+  "url": "https://elstandard.se/standard/2985601"
  },
  {
   "id": "2186801",
@@ -3523,21 +3448,6 @@
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2186801"
- },
- {
-  "id": "2985601",
-  "name": "IEC 62488-2:2017/C2:2023",
-  "title": "Power line communication systems for power utility applications - Part 2: Analogue power line carrier terminals or APLC",
-  "prefix": "IEC",
-  "doc_type": "Corrigendum",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2023-09-19",
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2985601"
  },
  {
   "id": "1837101",
@@ -3885,6 +3795,21 @@
   "url": "https://elstandard.se/standard/3826901"
  },
  {
+  "id": "1522401",
+  "name": "IEC 62325-451-5:2015",
+  "title": "Framework for energy market communications - Part 451-5: Problem statement and status request business processes, contextual and assembly models for European market",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2015-05-12",
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1522401"
+ },
+ {
   "id": "1561701",
   "name": "IEC 61968-8:2015",
   "title": "Application integration at electric utilities - System interfaces for distribution management - Part 8: Interfaces for customer operations",
@@ -3930,21 +3855,6 @@
   "url": "https://elstandard.se/standard/1616201"
  },
  {
-  "id": "1522401",
-  "name": "IEC 62325-451-5:2015",
-  "title": "Framework for energy market communications - Part 451-5: Problem statement and status request business processes, contextual and assembly models for European market",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2015-05-12",
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1522401"
- },
- {
   "id": "1576901",
   "name": "IEC/TR 62357-200:2015",
   "title": "Power systems management and associated information exchange - Part 200: Guidelines for migration from Internet Protocol version 4 (IPv4) to Internet Protocol version 6 (IPv6)",
@@ -3988,21 +3898,6 @@
   "pub_year": 2015,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1613001"
- },
- {
-  "id": "1559301",
-  "name": "IEC/TS 62325-504:2015",
-  "title": "Framework for energy market communications - Part 504: Utilization of web services for electronic data interchanges on the European energy market for electricity",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1559301"
  },
  {
   "id": "1572301",
@@ -4065,21 +3960,6 @@
   "url": "https://elstandard.se/standard/3826701"
  },
  {
-  "id": "1568501",
-  "name": "IEC/PAS 61850-9-3:2015",
-  "title": "Communication networks and systems for power utility automation - Part 9-3: Precision time protocol profile for power utility automation",
-  "prefix": "IEC/PAS",
-  "doc_type": "PAS",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1568501"
- },
- {
   "id": "1416301",
   "name": "IEC 62325-451-3:2014",
   "title": "Framework for energy market communications - Part 451-3: Transmission capacity allocation business process (explicit or implicit auction) and contextual models for European market",
@@ -4140,6 +4020,21 @@
   "url": "https://elstandard.se/standard/1419201"
  },
  {
+  "id": "1368001",
+  "name": "IEC 61970-453:2014",
+  "title": "Energy management system application program interface (EMS-API) - Part 453: Diagram layout profile",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2014-12-17",
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1368001"
+ },
+ {
   "id": "1395701",
   "name": "IEC 62325-451-2:2014",
   "title": "Framework for energy market communications - Part 451-2: Scheduling business process and contextual model for CIM European market",
@@ -4155,19 +4050,19 @@
   "url": "https://elstandard.se/standard/1395701"
  },
  {
-  "id": "1368001",
-  "name": "IEC 61970-453:2014",
-  "title": "Energy management system application program interface (EMS-API) - Part 453: Diagram layout profile",
+  "id": "1717101",
+  "name": "IEC 62325-451-2:2014/C1:2016",
+  "title": "Framework for energy market communications - Part 451-2: Scheduling business process and contextual model for CIM European market",
   "prefix": "IEC",
-  "doc_type": "Standard",
+  "doc_type": "Corrigendum",
   "status": "publicerad",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": "2014-12-17",
+  "determination_date": "2016-10-11",
   "annulment_date": null,
   "pub_year": 2014,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1368001"
+  "url": "https://elstandard.se/standard/1717101"
  },
  {
   "id": "1825601",
@@ -4198,21 +4093,6 @@
   "pub_year": 2014,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2032501"
- },
- {
-  "id": "1717101",
-  "name": "IEC 62325-451-2:2014/C1:2016",
-  "title": "Framework for energy market communications - Part 451-2: Scheduling business process and contextual model for CIM European market",
-  "prefix": "IEC",
-  "doc_type": "Corrigendum",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2016-10-11",
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1717101"
  },
  {
   "id": "1272601",
@@ -4440,36 +4320,6 @@
   "url": "https://elstandard.se/standard/980701"
  },
  {
-  "id": "2272701",
-  "name": "IEC 61850-7-1:2011/A1:2020",
-  "title": "Communication networks and systems for power utility automation - Part 7-1: Basic communication structure - Principles and models",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2021-02-16",
-  "annulment_date": null,
-  "pub_year": 2011,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2272701"
- },
- {
-  "id": "2556101",
-  "name": "IEC 61850-4:2011/A1:2020",
-  "title": "Communication networks and systems for power utility automation - Part 4: System and project management",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2021-02-16",
-  "annulment_date": null,
-  "pub_year": 2011,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2556101"
- },
- {
   "id": "2196901",
   "name": "IEC 61850-9-2:2011/A1:2020",
   "title": "Communication networks and systems for power utility automation - Part 9-2: Specific communication service mapping (SCSM) - Sampled values over ISO/IEC 8802-3",
@@ -4498,6 +4348,36 @@
   "pub_year": 2011,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2203001"
+ },
+ {
+  "id": "2272701",
+  "name": "IEC 61850-7-1:2011/A1:2020",
+  "title": "Communication networks and systems for power utility automation - Part 7-1: Basic communication structure - Principles and models",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2021-02-16",
+  "annulment_date": null,
+  "pub_year": 2011,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2272701"
+ },
+ {
+  "id": "2556101",
+  "name": "IEC 61850-4:2011/A1:2020",
+  "title": "Communication networks and systems for power utility automation - Part 4: System and project management",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2021-02-16",
+  "annulment_date": null,
+  "pub_year": 2011,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2556101"
  },
  {
   "id": "3809301",
@@ -4530,21 +4410,6 @@
   "url": "https://elstandard.se/standard/933601"
  },
  {
-  "id": "472401",
-  "name": "IEC 61850-7-4:2010",
-  "title": "Communication networks and systems for power utility automation - Part 7-4: Basic communication structure - Compatible logical node classes and data object classes",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2010-08-22",
-  "annulment_date": null,
-  "pub_year": 2010,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/472401"
- },
- {
   "id": "856201",
   "name": "IEC 61850-7-2:2010",
   "title": "Communication networks and systems for power utility automation - Part 7-2: Basic information and communication structure - Abstract communication service interface (ACSI)",
@@ -4573,6 +4438,21 @@
   "pub_year": 2011,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/903101"
+ },
+ {
+  "id": "472401",
+  "name": "IEC 61850-7-4:2010",
+  "title": "Communication networks and systems for power utility automation - Part 7-4: Basic communication structure - Compatible logical node classes and data object classes",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2010-08-22",
+  "annulment_date": null,
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/472401"
  },
  {
   "id": "2196101",
@@ -4740,34 +4620,19 @@
   "url": "https://elstandard.se/standard/287101"
  },
  {
-  "id": "1113801",
-  "name": "IEC/TS 62351-1:2007",
-  "title": "Power systems management and associated information exchange - Data and communications security - Part 1: Communication network and system security - Introduction to security issues",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1113801"
- },
- {
-  "id": "287701",
-  "name": "IEC 61970-501:2006",
-  "title": "Energy management system application program interface (EMS-API) - Part 501: Common Information Model Resource Description Framework (CIM RDF) schema",
+  "id": "607301",
+  "name": "IEC 60870-5-104:2006",
+  "title": "Telecontrol equipment and system -  Part 5-104: Transmission protocols - Network access for IEC 60870-5-101 using standard transport profiles",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": "2009-04-26",
+  "determination_date": "2006-12-17",
   "annulment_date": null,
-  "pub_year": 2009,
+  "pub_year": 2006,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/287701"
+  "url": "https://elstandard.se/standard/607301"
  },
  {
   "id": "374801",
@@ -4785,19 +4650,19 @@
   "url": "https://elstandard.se/standard/374801"
  },
  {
-  "id": "607301",
-  "name": "IEC 60870-5-104:2006",
-  "title": "Telecontrol equipment and system -  Part 5-104: Transmission protocols - Network access for IEC 60870-5-101 using standard transport profiles",
+  "id": "287701",
+  "name": "IEC 61970-501:2006",
+  "title": "Energy management system application program interface (EMS-API) - Part 501: Common Information Model Resource Description Framework (CIM RDF) schema",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": "2006-12-17",
+  "determination_date": "2009-04-26",
   "annulment_date": null,
-  "pub_year": 2006,
+  "pub_year": 2009,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/607301"
+  "url": "https://elstandard.se/standard/287701"
  },
  {
   "id": "1686401",
@@ -4965,21 +4830,6 @@
   "url": "https://elstandard.se/standard/796601"
  },
  {
-  "id": "1510901",
-  "name": "IEC 61334-5-1:2001",
-  "title": "Distribution automation using distribution line carrier systems - Part 5-1: Lower layer profiles - The spread frequency shift keying (S-FSK) profile",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2002-04-17",
-  "annulment_date": null,
-  "pub_year": 2002,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1510901"
- },
- {
   "id": "1457601",
   "name": "IEC 61334-3-22:2001",
   "title": "Distribution automation using distribution line carrier systems - Part 3-22: Mains signalling requirements - MV phase-to-earth and screen-to-earth intrusive coupling devices",
@@ -4993,6 +4843,21 @@
   "pub_year": 2002,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1457601"
+ },
+ {
+  "id": "1510901",
+  "name": "IEC 61334-5-1:2001",
+  "title": "Distribution automation using distribution line carrier systems - Part 5-1: Lower layer profiles - The spread frequency shift keying (S-FSK) profile",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2002-04-17",
+  "annulment_date": null,
+  "pub_year": 2002,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1510901"
  },
  {
   "id": "3059901",
@@ -5235,21 +5100,6 @@
   "url": "https://elstandard.se/standard/3832901"
  },
  {
-  "id": "1798201",
-  "name": "IEC 61334-3-21:1996",
-  "title": "Distribution automation using distribution line carrier systems - Part 3: Mains signalling requirements - Section 21: MV phase-to-phase isolated capacitive coupling device",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "1999-06-17",
-  "annulment_date": null,
-  "pub_year": 1999,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1798201"
- },
- {
   "id": "963901",
   "name": "IEC 60870-2-2:1996",
   "title": "Telecontrol equipment and systems - Operating conditions - Section 2: Environmental conditions (climatic, mechanical and other non-electrical influences)",
@@ -5280,19 +5130,19 @@
   "url": "https://elstandard.se/standard/964101"
  },
  {
-  "id": "682501",
-  "name": "IEC 60870-6-2:1995",
-  "title": "Telecontrol equipment and systems - Part 6: Telecontrol protocols compatible with ISO standards and ITU-T recommendations - Section 2: Use of basic standards  (OSI Layers 1-4)",
+  "id": "1798201",
+  "name": "IEC 61334-3-21:1996",
+  "title": "Distribution automation using distribution line carrier systems - Part 3: Mains signalling requirements - Section 21: MV phase-to-phase isolated capacitive coupling device",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": "1996-05-30",
+  "determination_date": "1999-06-17",
   "annulment_date": null,
-  "pub_year": 1996,
+  "pub_year": 1999,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/682501"
+  "url": "https://elstandard.se/standard/1798201"
  },
  {
   "id": "839701",
@@ -5353,6 +5203,21 @@
   "pub_year": 1997,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/965201"
+ },
+ {
+  "id": "682501",
+  "name": "IEC 60870-6-2:1995",
+  "title": "Telecontrol equipment and systems - Part 6: Telecontrol protocols compatible with ISO standards and ITU-T recommendations - Section 2: Use of basic standards  (OSI Layers 1-4)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "1996-05-30",
+  "annulment_date": null,
+  "pub_year": 1996,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/682501"
  },
  {
   "id": "1445801",
@@ -5550,19 +5415,19 @@
   "url": "https://elstandard.se/standard/2618401"
  },
  {
-  "id": "2204401",
-  "name": "IEC 62351-3:2014+AMD1:2018+AMD2:2020 CSV",
-  "title": "Power systems management and associated information exchange - Data and communications security - Part 3: Communication network and system security - Profiles including TCP/IP",
-  "prefix": "IEC",
-  "doc_type": "Standard",
+  "id": "2245701",
+  "name": "SS-EN 62351-3, utg 1:2015/A2:2020",
+  "title": "Styrning av kraftsystem och tillhörande informationsutbyte - IT-säkerhet - Del 3: Specifikation av säkerhet i kommunikationsnät baserade på TCP/IP",
+  "prefix": "SS-EN",
+  "doc_type": "Amendment",
   "status": "upphavd",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2204401"
+  "determination_date": "2020-06-09",
+  "annulment_date": "2026-07-10",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2245701"
  },
  {
   "id": "2228401",
@@ -5580,6 +5445,21 @@
   "url": "https://elstandard.se/standard/2228401"
  },
  {
+  "id": "2204401",
+  "name": "IEC 62351-3:2014+AMD1:2018+AMD2:2020 CSV",
+  "title": "Power systems management and associated information exchange - Data and communications security - Part 3: Communication network and system security - Profiles including TCP/IP",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2204401"
+ },
+ {
   "id": "2046601",
   "name": "IEC/TR 61850-7-6:2019",
   "title": "Communication networks and systems for power utility automation - Part 7-6: Guideline for definition of Basic Application Profiles (BAPs) using IEC 61850",
@@ -5593,6 +5473,21 @@
   "pub_year": 2019,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2046601"
+ },
+ {
+  "id": "2028401",
+  "name": "SS-EN 62351-3, utg 1:2015/A1:2018",
+  "title": "Styrning av kraftsystem och tillhörande informationsutbyte - IT-säkerhet - Del 3: Specifikation av säkerhet i kommunikationsnät baserade på TCP/IP",
+  "prefix": "SS-EN",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2018-11-13",
+  "annulment_date": "2026-07-10",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2028401"
  },
  {
   "id": "1982401",
@@ -5625,19 +5520,19 @@
   "url": "https://elstandard.se/standard/1982501"
  },
  {
-  "id": "1977901",
-  "name": "IEC 62351-3:2014+AMD1:2018 CSV",
-  "title": "Power systems management and associated information exchange - Data and communications security - Part 3: Communication network and system security - Profiles including TCP/IP",
-  "prefix": "IEC",
+  "id": "1938101",
+  "name": "SS-EN 62351-9, utg 1:2018",
+  "title": "Styrning av kraftsystem och tillhörande informationsutbyte - IT-säkerhet - Del 9: Cyber-säkerhetsrelaterad nyckelhantering",
+  "prefix": "SS-EN",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1977901"
+  "determination_date": "2018-02-20",
+  "annulment_date": "2026-07-10",
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1938101"
  },
  {
   "id": "1948201",
@@ -5670,6 +5565,21 @@
   "url": "https://elstandard.se/standard/1959601"
  },
  {
+  "id": "1977901",
+  "name": "IEC 62351-3:2014+AMD1:2018 CSV",
+  "title": "Power systems management and associated information exchange - Data and communications security - Part 3: Communication network and system security - Profiles including TCP/IP",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1977901"
+ },
+ {
   "id": "1820701",
   "name": "SS-EN 61970-301, utg 5:2017",
   "title": "Gränssnitt för EMS (EMS-API) - Del 301: Grund för gemensam informationsmodell (CIM)",
@@ -5683,36 +5593,6 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1820701"
- },
- {
-  "id": "1817201",
-  "name": "IEC 61968-3:2017",
-  "title": "Application integration at electric utilities - System interfaces for distribution management - Part 3: Interface for network operations",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2018-06-12",
-  "annulment_date": "2024-05-31",
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1817201"
- },
- {
-  "id": "1833501",
-  "name": "IEC 62351-9:2017",
-  "title": "Power systems management and associated information exchange - Data and communications security - Part 9: Cyber security key management for power system equipment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2018-02-20",
-  "annulment_date": "2026-07-10",
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1833501"
  },
  {
   "id": "1855901",
@@ -5743,6 +5623,36 @@
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1859001"
+ },
+ {
+  "id": "1817201",
+  "name": "IEC 61968-3:2017",
+  "title": "Application integration at electric utilities - System interfaces for distribution management - Part 3: Interface for network operations",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2018-06-12",
+  "annulment_date": "2024-05-31",
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1817201"
+ },
+ {
+  "id": "1833501",
+  "name": "IEC 62351-9:2017",
+  "title": "Power systems management and associated information exchange - Data and communications security - Part 9: Cyber security key management for power system equipment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2018-02-20",
+  "annulment_date": "2026-07-10",
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1833501"
  },
  {
   "id": "1859101",
@@ -5880,6 +5790,36 @@
   "url": "https://elstandard.se/standard/1554001"
  },
  {
+  "id": "1554201",
+  "name": "SS-EN 62351-3, utg 1:2015",
+  "title": "Styrning av kraftsystem och tillhörande informationsutbyte - IT-säkerhet - Del 3: Specifikation av säkerhet i kommunikationsnät baserade på TCP/IP",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2015-05-12",
+  "annulment_date": "2026-07-10",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1554201"
+ },
+ {
+  "id": "1542701",
+  "name": "IEC 61970-452:2015",
+  "title": "Energy management system application program interface (EMS-API) - Part 452: CIM model exchange specification",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2016-02-16",
+  "annulment_date": "2020-08-29",
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1542701"
+ },
+ {
   "id": "1602401",
   "name": "IEC 61970-456:2013+AMD1:2015 CSV",
   "title": "Energy management system application program interface (EMS-API) - Part 456: Solved power system state profiles",
@@ -5910,19 +5850,19 @@
   "url": "https://elstandard.se/standard/1612901"
  },
  {
-  "id": "1542701",
-  "name": "IEC 61970-452:2015",
-  "title": "Energy management system application program interface (EMS-API) - Part 452: CIM model exchange specification",
-  "prefix": "IEC",
-  "doc_type": "Standard",
+  "id": "1549701",
+  "name": "IEC/TR 62746-2:2015",
+  "title": "Systems interface between customer energy management system and the power management system - Part 2: Use cases and requirements",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
   "status": "upphavd",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
-  "determination_date": "2016-02-16",
-  "annulment_date": "2020-08-29",
-  "pub_year": 2016,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1542701"
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1549701"
  },
  {
   "id": "1576801",
@@ -5940,11 +5880,11 @@
   "url": "https://elstandard.se/standard/1576801"
  },
  {
-  "id": "1549701",
-  "name": "IEC/TR 62746-2:2015",
-  "title": "Systems interface between customer energy management system and the power management system - Part 2: Use cases and requirements",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
+  "id": "1559301",
+  "name": "IEC/TS 62325-504:2015",
+  "title": "Framework for energy market communications - Part 504: Utilization of web services for electronic data interchanges on the European energy market for electricity",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
   "status": "upphavd",
   "committee_sek": "TK 57",
   "committee_intl": "TC 57",
@@ -5952,7 +5892,22 @@
   "annulment_date": null,
   "pub_year": 2015,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/1549701"
+  "url": "https://elstandard.se/standard/1559301"
+ },
+ {
+  "id": "1568501",
+  "name": "IEC/PAS 61850-9-3:2015",
+  "title": "Communication networks and systems for power utility automation - Part 9-3: Precision time protocol profile for power utility automation",
+  "prefix": "IEC/PAS",
+  "doc_type": "PAS",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1568501"
  },
  {
   "id": "1491301",
@@ -6045,21 +6000,6 @@
   "url": "https://elstandard.se/standard/1385201"
  },
  {
-  "id": "1395601",
-  "name": "IEC 62325-301:2014",
-  "title": "Framework for energy market communications - Part 301: Common information model (CIM) extensions for markets",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2014-12-17",
-  "annulment_date": "2021-04-15",
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1395601"
- },
- {
   "id": "1474401",
   "name": "IEC 62351-3:2014",
   "title": "Power systems management and associated information exchange - Data and communications security - Part 3: Communication network and system security - Profiles including TCP/IP",
@@ -6088,6 +6028,21 @@
   "pub_year": 2015,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1484401"
+ },
+ {
+  "id": "1395601",
+  "name": "IEC 62325-301:2014",
+  "title": "Framework for energy market communications - Part 301: Common information model (CIM) extensions for markets",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2014-12-17",
+  "annulment_date": "2021-04-15",
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1395601"
  },
  {
   "id": "2204301",
@@ -6960,6 +6915,21 @@
   "url": "https://elstandard.se/standard/1113701"
  },
  {
+  "id": "1113801",
+  "name": "IEC/TS 62351-1:2007",
+  "title": "Power systems management and associated information exchange - Data and communications security - Part 1: Communication network and system security - Introduction to security issues",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1113801"
+ },
+ {
   "id": "1114001",
   "name": "IEC/TS 62351-3:2007",
   "title": "Power systems management and associated information exchange - Data and communications security - Part 3: Communication network and system security - Profiles including TCP/IP",
@@ -7365,21 +7335,6 @@
   "url": "https://elstandard.se/standard/1488401"
  },
  {
-  "id": "2094901",
-  "name": "IEC/TS 61850-2:2003",
-  "title": "Communication networks and systems in substations - Part 2: Glossary",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "upphavd",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2003,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2094901"
- },
- {
   "id": "3060701",
   "name": "IEC/TS 61968-2:2003",
   "title": "Application integration at electric utilities - System interfaces for distribution management - Part 2: Glossary",
@@ -7393,6 +7348,21 @@
   "pub_year": 2003,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3060701"
+ },
+ {
+  "id": "2094901",
+  "name": "IEC/TS 61850-2:2003",
+  "title": "Communication networks and systems in substations - Part 2: Glossary",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2003,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2094901"
  },
  {
   "id": "682201",
@@ -7425,6 +7395,21 @@
   "url": "https://elstandard.se/standard/982301"
  },
  {
+  "id": "682101",
+  "name": "IEC 60870-6-802:2002",
+  "title": "Telecontrol equipment and systems - Part 6-802: Telecontrol protocols compatible with ISO standards and ITU-T recommendations - TASE.2 Object models",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 57",
+  "committee_intl": "TC 57",
+  "determination_date": "2002-09-10",
+  "annulment_date": "2017-08-18",
+  "pub_year": 2002,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/682101"
+ },
+ {
   "id": "299201",
   "name": "IEC 61850-3:2002",
   "title": "Communication networks and systems in substations - Part 3: General requirements",
@@ -7453,21 +7438,6 @@
   "pub_year": 2003,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/299401"
- },
- {
-  "id": "682101",
-  "name": "IEC 60870-6-802:2002",
-  "title": "Telecontrol equipment and systems - Part 6-802: Telecontrol protocols compatible with ISO standards and ITU-T recommendations - TASE.2 Object models",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 57",
-  "committee_intl": "TC 57",
-  "determination_date": "2002-09-10",
-  "annulment_date": "2017-08-18",
-  "pub_year": 2002,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/682101"
  },
  {
   "id": "965301",

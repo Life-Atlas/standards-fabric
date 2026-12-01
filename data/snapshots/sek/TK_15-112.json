@@ -1,18 +1,33 @@
 [
  {
-  "id": "4094001",
-  "name": null,
-  "title": "",
-  "prefix": null,
+  "id": "3847901",
+  "name": "SS-EN IEC 60216-1, utg 3:2026",
+  "title": "Fasta isolermaterial - Temperaturbeständighet - Provning - Del 1: Åldringsprovning och bedömning av provningsresultat",
+  "prefix": "SS-EN IEC",
   "doc_type": "Standard",
-  "status": "remiss",
+  "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 112",
-  "determination_date": null,
+  "determination_date": "2026-11-17",
   "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4094001"
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3847901"
+ },
+ {
+  "id": "3848001",
+  "name": "SS-EN IEC 60216-1, utg 3:2026 CMV",
+  "title": "Fasta isolermaterial - Temperaturbeständighet - Provning - Del 1: Åldringsprovning och bedömning av provningsresultat",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2026-11-17",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3848001"
  },
  {
   "id": "3776601",
@@ -579,7 +594,7 @@
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
   "determination_date": "2021-12-14",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2821301"
@@ -594,7 +609,7 @@
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
   "determination_date": "2021-12-14",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2821401"
@@ -1110,21 +1125,6 @@
   "url": "https://elstandard.se/standard/1674301"
  },
  {
-  "id": "1628201",
-  "name": "SS-EN 60455-2, utg 2:2016",
-  "title": "Fasta isolermaterial - Hartsbaserade reaktiva komponenter för elektrisk isolering - Del 2: Provningsmetoder",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2016-01-12",
-  "annulment_date": "2026-08-30",
-  "pub_year": 2016,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1628201"
- },
- {
   "id": "1592101",
   "name": "SS-EN 60684-3-284, utg 1:2015",
   "title": "Fasta isolermaterial - Böjlig isolerslang för elektriska ändamål - Del 3: Specifikation för enskilda typer av isolerslang - Blad 284: Värmekrympande slang, för användning som oljebarriär",
@@ -1393,21 +1393,6 @@
   "pub_year": 2004,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1258701"
- },
- {
-  "id": "1094001",
-  "name": "SS-EN 60626-1, utg 2:2012",
-  "title": "Fasta isolermaterial - Kombinerade flexibla material för elektriska ändamål - Del 1: Definitioner och allmänna fordringar",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2012-10-09",
-  "annulment_date": "2026-09-19",
-  "pub_year": 2012,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1094001"
  },
  {
   "id": "1094101",
@@ -2055,21 +2040,6 @@
   "url": "https://elstandard.se/standard/594201"
  },
  {
-  "id": "603801",
-  "name": "SS-EN 61061-1, utg 2:2007",
-  "title": "Fasta isolermaterial - Icke impregnerat komprimerat skiktträ för elektriska ändamål - Del 1: Definitioner, beteckningar och allmänna fordringar",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2007-01-14",
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/603801"
- },
- {
   "id": "604801",
   "name": "SS-EN 61212-2, utg 2:2007",
   "title": "Fasta isolermaterial - Runda laminatrör och stavar baserade på härdplaster avsedda för elektriska ändamål - Del 2: Provning",
@@ -2083,6 +2053,21 @@
   "pub_year": 2007,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/604801"
+ },
+ {
+  "id": "603801",
+  "name": "SS-EN 61061-1, utg 2:2007",
+  "title": "Fasta isolermaterial - Icke impregnerat komprimerat skiktträ för elektriska ändamål - Del 1: Definitioner, beteckningar och allmänna fordringar",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2007-01-14",
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/603801"
  },
  {
   "id": "608601",
@@ -2100,21 +2085,6 @@
   "url": "https://elstandard.se/standard/608601"
  },
  {
-  "id": "403901",
-  "name": "SS-EN 60216-4-1, utg 1:2006",
-  "title": "Fasta isolermaterial - Provning - Del 4-1: Åldringsugnar - Enkelkammarugnar",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2006-08-20",
-  "annulment_date": null,
-  "pub_year": 2006,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/403901"
- },
- {
   "id": "634901",
   "name": "SS-EN 61212-1, utg 2:2006",
   "title": "Fasta isolermaterial - Runda laminatrör och stavar baserade på härdplaster avsedda för elektriska ändamål - Del 1: Definitioner, beteckningar och allmänna fordringar",
@@ -2130,6 +2100,21 @@
   "url": "https://elstandard.se/standard/634901"
  },
  {
+  "id": "403901",
+  "name": "SS-EN 60216-4-1, utg 1:2006",
+  "title": "Fasta isolermaterial - Provning - Del 4-1: Åldringsugnar - Enkelkammarugnar",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2006-08-20",
+  "annulment_date": null,
+  "pub_year": 2006,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/403901"
+ },
+ {
   "id": "632701",
   "name": "SS-EN 60464-3-2, utg 1:2002/A1:2006",
   "title": "Fasta isolermaterial - Isolerlacker för elektriska ändamål - Del 3: Specifikationer för enskilda material - Blad 2: Varmhärdande impregneringslacker",
@@ -2143,6 +2128,21 @@
   "pub_year": 2002,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/632701"
+ },
+ {
+  "id": "563701",
+  "name": "SS-EN 60684-3-233, utg 2:2006",
+  "title": "Fasta isolermaterial - Böjlig isolerslang för elektriska ändamål - Del 3: Specifikation för enskilda typer av isolerslang - Blad 233: Värmekrympande slang av fluorelastomer, flamskyddad, vätskeresistent, krympförhållande 2:1",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2006-05-28",
+  "annulment_date": null,
+  "pub_year": 2006,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/563701"
  },
  {
   "id": "639701",
@@ -2203,21 +2203,6 @@
   "pub_year": 2006,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/640301"
- },
- {
-  "id": "563701",
-  "name": "SS-EN 60684-3-233, utg 2:2006",
-  "title": "Fasta isolermaterial - Böjlig isolerslang för elektriska ändamål - Del 3: Specifikation för enskilda typer av isolerslang - Blad 233: Värmekrympande slang av fluorelastomer, flamskyddad, vätskeresistent, krympförhållande 2:1",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2006-05-28",
-  "annulment_date": null,
-  "pub_year": 2006,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/563701"
  },
  {
   "id": "631501",
@@ -2340,6 +2325,21 @@
   "url": "https://elstandard.se/standard/707701"
  },
  {
+  "id": "533801",
+  "name": "SS-EN 60450, utg 1:2004",
+  "title": "Fasta isolermaterial - Bestämning av viskosimetrisk medelpolymerisationsgrad hos nytt och åldrat cellulosapapper för elektriska ändamål",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2004-09-26",
+  "annulment_date": null,
+  "pub_year": 2004,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/533801"
+ },
+ {
   "id": "720801",
   "name": "SS-EN 61086-1, utg 2:2004",
   "title": "Fasta isolermaterial - Isolerande täckmaterial för färdigmonterade kretskort (konforma täckmaterial) - Del 1: Definitioner, klassificering och allmänna fordringar",
@@ -2385,21 +2385,6 @@
   "url": "https://elstandard.se/standard/721201"
  },
  {
-  "id": "533801",
-  "name": "SS-EN 60450, utg 1:2004",
-  "title": "Fasta isolermaterial - Bestämning av viskosimetrisk medelpolymerisationsgrad hos nytt och åldrat cellulosapapper för elektriska ändamål",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2004-09-26",
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/533801"
- },
- {
   "id": "707901",
   "name": "SS-EN 60893-1, utg 2:2004",
   "title": "Fasta isolermaterial - Specifikationer för styva industrilaminat av härdplaster för elektriska ändamål - Del 1: Definitioner, beteckningar och allmänna fordringar",
@@ -2413,6 +2398,21 @@
   "pub_year": 2004,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/707901"
+ },
+ {
+  "id": "119201",
+  "name": "SS-EN 60893-3-5, utg 2:2004",
+  "title": "Fasta isolermaterial - Specifikationer för styva industrilaminat av härdplaster för elektriska ändamål - Del 3-5: Specifikationer för enskilda material - Fordringar på styva laminat baserade på polyesterhartser",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2004-03-21",
+  "annulment_date": null,
+  "pub_year": 2004,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/119201"
  },
  {
   "id": "2101",
@@ -2430,9 +2430,9 @@
   "url": "https://elstandard.se/standard/2101"
  },
  {
-  "id": "119201",
-  "name": "SS-EN 60893-3-5, utg 2:2004",
-  "title": "Fasta isolermaterial - Specifikationer för styva industrilaminat av härdplaster för elektriska ändamål - Del 3-5: Specifikationer för enskilda material - Fordringar på styva laminat baserade på polyesterhartser",
+  "id": "743301",
+  "name": "SS-EN 60893-3-3, utg 2:2004",
+  "title": "Fasta isolermaterial - Specifikationer för styva industrilaminat av härdplaster för elektriska ändamål - Del 3-3: Specifikationer för enskilda material - Fordringar på styva laminat baserade på melaminhartser",
   "prefix": "SS-EN",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -2442,7 +2442,7 @@
   "annulment_date": null,
   "pub_year": 2004,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/119201"
+  "url": "https://elstandard.se/standard/743301"
  },
  {
   "id": "708301",
@@ -2488,21 +2488,6 @@
   "pub_year": 2004,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/708701"
- },
- {
-  "id": "743301",
-  "name": "SS-EN 60893-3-3, utg 2:2004",
-  "title": "Fasta isolermaterial - Specifikationer för styva industrilaminat av härdplaster för elektriska ändamål - Del 3-3: Specifikationer för enskilda material - Fordringar på styva laminat baserade på melaminhartser",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2004-03-21",
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/743301"
  },
  {
   "id": "565501",
@@ -3045,36 +3030,6 @@
   "url": "https://elstandard.se/standard/1188201"
  },
  {
-  "id": "1203401",
-  "name": "SS-EN 60674-3-3, utg 1:1998",
-  "title": "Fasta isolermaterial - Plastfilmer för elektriska ändamål - Del 3: Specifikationer för enskilda material - Film av polykarbonat (PC) för elektrisk isolering",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "1998-08-27",
-  "annulment_date": "2026-09-21",
-  "pub_year": 1998,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1203401"
- },
- {
-  "id": "1203801",
-  "name": "SS-EN 60674-3-7, utg 1:1998",
-  "title": "Fasta isolermaterial - Plastfilmer för elektriska ändamål - Del 3: Specifikationer för enskilda material - Film av fluoretylen-propylen (FEP) för elektriska isolering",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "1998-08-27",
-  "annulment_date": "2026-09-21",
-  "pub_year": 1998,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1203801"
- },
- {
   "id": "1798101",
   "name": "SS-EN 61621, utg 1:1998",
   "title": "Elektriska isolermaterial - Jämförande provning av motståndskraft hos torra fasta isolermaterial mot ljusbågsurladdningar vid höga spänningar och låga strömmar",
@@ -3195,21 +3150,6 @@
   "url": "https://elstandard.se/standard/1202001"
  },
  {
-  "id": "1798701",
-  "name": "SS-EN 61302, utg 1:1995",
-  "title": "Elektriska isolermaterial - Utvärdering av beständighet mot krypspårsbildning och erosion - Dopptest med roterande hjul",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15/SC 15E",
-  "determination_date": "1995-11-23",
-  "annulment_date": null,
-  "pub_year": 1995,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1798701"
- },
- {
   "id": "1234501",
   "name": "SS-EN 61067-3-1, utg 1:1995",
   "title": "Fasta isolermaterial - Specifikation för vävda band av glas och glaspolyesterfiber - Del 3: Specifikationer för enskilda material - Blad 1: Band av typ 1, 2 och 3",
@@ -3238,6 +3178,21 @@
   "pub_year": 1995,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1235101"
+ },
+ {
+  "id": "1798701",
+  "name": "SS-EN 61302, utg 1:1995",
+  "title": "Elektriska isolermaterial - Utvärdering av beständighet mot krypspårsbildning och erosion - Dopptest med roterande hjul",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15/SC 15E",
+  "determination_date": "1995-11-23",
+  "annulment_date": null,
+  "pub_year": 1995,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1798701"
  },
  {
   "id": "457401",
@@ -3270,21 +3225,6 @@
   "url": "https://elstandard.se/standard/1186301"
  },
  {
-  "id": "1146301",
-  "name": "SS-IEC 589, utg 1:1982",
-  "title": "Fasta isolermaterial - Bestämning av jonföroreningar medelst vätskeextraktion",
-  "prefix": "SS-IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "1982-11-14",
-  "annulment_date": null,
-  "pub_year": 1982,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1146301"
- },
- {
   "id": "3027101",
   "name": "SS-IEC 493, utg 1:1982",
   "title": "Fasta isolermaterial - Statistisk analys av data från åldringsprovning",
@@ -3300,6 +3240,21 @@
   "url": "https://elstandard.se/standard/3027101"
  },
  {
+  "id": "1146301",
+  "name": "SS-IEC 589, utg 1:1982",
+  "title": "Fasta isolermaterial - Bestämning av jonföroreningar medelst vätskeextraktion",
+  "prefix": "SS-IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "1982-11-14",
+  "annulment_date": null,
+  "pub_year": 1982,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1146301"
+ },
+ {
   "id": "3830501",
   "name": "IEC 60674-3-1:2026",
   "title": "Plastic films for electrical purposes - Part 3: Specifications for individual materials - Sheet 1: Biaxially oriented polypropylene (PP) film for capacitors",
@@ -3311,7 +3266,7 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2026,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3830501"
  },
  {
@@ -3326,7 +3281,7 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2026,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3830601"
  },
  {
@@ -3525,6 +3480,21 @@
   "url": "https://elstandard.se/standard/3744301"
  },
  {
+  "id": "3666001",
+  "name": "IEC TS 61857-42:2025",
+  "title": "Electrical insulation systems - Procedures for thermal evaluation - Part 42: Specific requirements for evaluation of an electrical insulation system (EIS) used for road transportation applications",
+  "prefix": "IEC TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3666001"
+ },
+ {
   "id": "3617501",
   "name": "IEC TR 61857-2:2025",
   "title": "Electrical insulation systems – Procedures for thermal evaluation – Part 2: Selection of the appropriate test method for evaluation and classification of electrical insulation systems",
@@ -3540,19 +3510,34 @@
   "url": "https://elstandard.se/standard/3617501"
  },
  {
-  "id": "3666001",
-  "name": "IEC TS 61857-42:2025",
-  "title": "Electrical insulation systems - Procedures for thermal evaluation - Part 42: Specific requirements for evaluation of an electrical insulation system (EIS) used for road transportation applications",
-  "prefix": "IEC TS",
-  "doc_type": "TS",
+  "id": "3286001",
+  "name": "IEC 62631-3-12:2024",
+  "title": "Dielectric and resistive properties of solid insulating materials - Part 3-12 :Determination of resistive properties (DC Methods) - Volume resistance and volume resistivity, method for casting resins",
+  "prefix": "IEC",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 112",
-  "determination_date": null,
+  "determination_date": "2025-04-01",
   "annulment_date": null,
   "pub_year": 2025,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3666001"
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3286001"
+ },
+ {
+  "id": "3122901",
+  "name": "IEC 62836:2024",
+  "title": "Measurement of internal electric field in insulating materials - Pressure wave propagation method",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2024-12-17",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3122901"
  },
  {
   "id": "3252501",
@@ -3613,36 +3598,6 @@
   "pub_year": 2024,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3272401"
- },
- {
-  "id": "3122901",
-  "name": "IEC 62836:2024",
-  "title": "Measurement of internal electric field in insulating materials - Pressure wave propagation method",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2024-12-17",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3122901"
- },
- {
-  "id": "3286001",
-  "name": "IEC 62631-3-12:2024",
-  "title": "Dielectric and resistive properties of solid insulating materials - Part 3-12 :Determination of resistive properties (DC Methods) - Volume resistance and volume resistivity, method for casting resins",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2025-04-01",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3286001"
  },
  {
   "id": "3634301",
@@ -3718,36 +3673,6 @@
   "pub_year": 2024,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3113201"
- },
- {
-  "id": "2967801",
-  "name": "IEC 62631-3-1:2023",
-  "title": "Dielectric and resistive properties of solid insulating materials - Part 3-1: Determination of resistive properties (DC methods) - Volume resistance and volume resistivity - General method",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2023-10-17",
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2967801"
- },
- {
-  "id": "2967901",
-  "name": "IEC 62631-3-1:2023 RLV",
-  "title": "Dielectric and resistive properties of solid insulating materials - Part 3-1: Determination of resistive properties (DC methods) - Volume resistance and volume resistivity - General method",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2023-10-17",
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2967901"
  },
  {
   "id": "3022601",
@@ -3838,6 +3763,36 @@
   "pub_year": 2024,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3026401"
+ },
+ {
+  "id": "2967801",
+  "name": "IEC 62631-3-1:2023",
+  "title": "Dielectric and resistive properties of solid insulating materials - Part 3-1: Determination of resistive properties (DC methods) - Volume resistance and volume resistivity - General method",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2023-10-17",
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2967801"
+ },
+ {
+  "id": "2967901",
+  "name": "IEC 62631-3-1:2023 RLV",
+  "title": "Dielectric and resistive properties of solid insulating materials - Part 3-1: Determination of resistive properties (DC methods) - Volume resistance and volume resistivity - General method",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2023-10-17",
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2967901"
  },
  {
   "id": "3065201",
@@ -4425,21 +4380,6 @@
   "url": "https://elstandard.se/standard/2149801"
  },
  {
-  "id": "1960901",
-  "name": "IEC 62631-2-1:2018",
-  "title": "Dielectric and resistive properties of solid insulating materials - Part 2-1: Relative permittivity and dissipation factor - Technical Frequencies (0,1 Hz - 10 MHz) - AC Methods",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2018-11-13",
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1960901"
- },
- {
   "id": "1914701",
   "name": "IEC 62631-3-11:2018",
   "title": "Dielectric and resistive properties of solid insulating materials - Part 3-11: Determination of resistive properties (DC Methods) - Volume resistance and volume resistivity - Method for impregnation and coating materials",
@@ -4485,19 +4425,19 @@
   "url": "https://elstandard.se/standard/1914901"
  },
  {
-  "id": "1781401",
-  "name": "IEC 61857-31:2017",
-  "title": "Electrical insulation systems - Procedures for thermal evaluation - Part 31: Applications with a designed life of 5 000 h or less",
+  "id": "1960901",
+  "name": "IEC 62631-2-1:2018",
+  "title": "Dielectric and resistive properties of solid insulating materials - Part 2-1: Relative permittivity and dissipation factor - Technical Frequencies (0,1 Hz - 10 MHz) - AC Methods",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 112",
-  "determination_date": "2017-09-05",
+  "determination_date": "2018-11-13",
   "annulment_date": null,
-  "pub_year": 2017,
+  "pub_year": 2018,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1781401"
+  "url": "https://elstandard.se/standard/1960901"
  },
  {
   "id": "1885101",
@@ -4560,19 +4500,19 @@
   "url": "https://elstandard.se/standard/1905101"
  },
  {
-  "id": "1824901",
-  "name": "IEC/TR 60493-3:2017",
-  "title": "Guide for the statistical analysis of aging test data - Part 3: Minimum specimen numbers at different test conditions with given experimental data",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
+  "id": "1781401",
+  "name": "IEC 61857-31:2017",
+  "title": "Electrical insulation systems - Procedures for thermal evaluation - Part 31: Applications with a designed life of 5 000 h or less",
+  "prefix": "IEC",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 112",
-  "determination_date": null,
+  "determination_date": "2017-09-05",
   "annulment_date": null,
   "pub_year": 2017,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1824901"
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1781401"
  },
  {
   "id": "1885301",
@@ -4588,6 +4528,21 @@
   "pub_year": 2014,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1885301"
+ },
+ {
+  "id": "1824901",
+  "name": "IEC/TR 60493-3:2017",
+  "title": "Guide for the statistical analysis of aging test data - Part 3: Minimum specimen numbers at different test conditions with given experimental data",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1824901"
  },
  {
   "id": "1753501",
@@ -4620,21 +4575,6 @@
   "url": "https://elstandard.se/standard/1753701"
  },
  {
-  "id": "2053301",
-  "name": "IEC 60674-2:2016/A1:2019",
-  "title": "Specification for plastic films for electrical purposes - Part 2: Methods of test",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2019-05-15",
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2053301"
- },
- {
   "id": "1910801",
   "name": "IEC 60674-2:2016/C1:2017",
   "title": "Specification for plastic films for electrical purposes - Part 2: Methods of test",
@@ -4648,6 +4588,21 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1910801"
+ },
+ {
+  "id": "2053301",
+  "name": "IEC 60674-2:2016/A1:2019",
+  "title": "Specification for plastic films for electrical purposes - Part 2: Methods of test",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2019-05-15",
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2053301"
  },
  {
   "id": "1711801",
@@ -4710,36 +4665,6 @@
   "url": "https://elstandard.se/standard/1539401"
  },
  {
-  "id": "1354501",
-  "name": "IEC 61858-1:2014",
-  "title": "Electrical insulation systems - Thermal evaluation of modifications to an established electrical insulation system (EIS) - Part 1: Wire-wound winding EIS",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2014-08-19",
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1354501"
- },
- {
-  "id": "1354601",
-  "name": "IEC 61858-2:2014",
-  "title": "Electrical insulation systems - Thermal evaluation of modifications to an established electrical insulation system (EIS) - Part 2: Form-wound EIS",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2014-08-19",
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1354601"
- },
- {
   "id": "1472201",
   "name": "IEC 60684-3-284:2014",
   "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheet 284: Heat-shrinkable sleevings, for oil barrier applications",
@@ -4768,6 +4693,36 @@
   "pub_year": 2015,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1472301"
+ },
+ {
+  "id": "1354501",
+  "name": "IEC 61858-1:2014",
+  "title": "Electrical insulation systems - Thermal evaluation of modifications to an established electrical insulation system (EIS) - Part 1: Wire-wound winding EIS",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2014-08-19",
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1354501"
+ },
+ {
+  "id": "1354601",
+  "name": "IEC 61858-2:2014",
+  "title": "Electrical insulation systems - Thermal evaluation of modifications to an established electrical insulation system (EIS) - Part 2: Form-wound EIS",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2014-08-19",
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1354601"
  },
  {
   "id": "1474101",
@@ -4800,21 +4755,6 @@
   "url": "https://elstandard.se/standard/1885201"
  },
  {
-  "id": "1391301",
-  "name": "IEC/TS 62332-2:2014",
-  "title": "Electrical insulation systems (EIS) - Thermal evaluation of combined liquid and solid components - Part 2: Simplified test",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1391301"
- },
- {
   "id": "1433501",
   "name": "IEC/TS 61244-1:2014",
   "title": "Determination of long-term radiation ageing in polymers - Part 1: Techniques for monitoring diffusion-limited oxidation",
@@ -4845,19 +4785,19 @@
   "url": "https://elstandard.se/standard/1433601"
  },
  {
-  "id": "1254701",
-  "name": "IEC 60216-8:2013",
-  "title": "Electrical insulating materials -Thermal endurance properties - Part 8: Instructions for calculating thermal endurance characteristics using simplified procedures",
-  "prefix": "IEC",
-  "doc_type": "Standard",
+  "id": "1391301",
+  "name": "IEC/TS 62332-2:2014",
+  "title": "Electrical insulation systems (EIS) - Thermal evaluation of combined liquid and solid components - Part 2: Simplified test",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 112",
-  "determination_date": "2013-09-10",
+  "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2013,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1254701"
+  "pub_year": 2014,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1391301"
  },
  {
   "id": "1256501",
@@ -4935,6 +4875,21 @@
   "url": "https://elstandard.se/standard/1247401"
  },
  {
+  "id": "1254701",
+  "name": "IEC 60216-8:2013",
+  "title": "Electrical insulating materials -Thermal endurance properties - Part 8: Instructions for calculating thermal endurance characteristics using simplified procedures",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2013-09-10",
+  "annulment_date": null,
+  "pub_year": 2013,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1254701"
+ },
+ {
   "id": "1339101",
   "name": "IEC 60243-2:2013",
   "title": "Electric strength of insulating materials - Test methods - Part 2: Additional requirements for tests using direct voltage",
@@ -4978,21 +4933,6 @@
   "pub_year": 2014,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1343201"
- },
- {
-  "id": "1317401",
-  "name": "IEC/TR 62836:2013",
-  "title": "Measurement of internal electric field in insulating materials - Pressure wave propagation method",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2013,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1317401"
  },
  {
   "id": "1064901",
@@ -5160,21 +5100,6 @@
   "url": "https://elstandard.se/standard/1007401"
  },
  {
-  "id": "1808701",
-  "name": "IEC 60505:2011/C1:2017",
-  "title": "Evaluation and qualification of electrical insulation systems",
-  "prefix": "IEC",
-  "doc_type": "Corrigendum",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 98",
-  "determination_date": "2017-05-16",
-  "annulment_date": null,
-  "pub_year": 2011,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1808701"
- },
- {
   "id": "1753601",
   "name": "IEC 60674-3-8:2011/A1:2016",
   "title": "Plastic films for electrical purposes - Part 3: Specifications for individual materials - Sheet 8: Balanced biaxially oriented polyethylene naphthalate (PEN) films used for electrical insulation",
@@ -5190,34 +5115,19 @@
   "url": "https://elstandard.se/standard/1753601"
  },
  {
-  "id": "851501",
-  "name": "IEC 60763-1:2010",
-  "title": "Laminated pressboard for electrical purposes - Part 1: Definitions, classification and general requirements",
+  "id": "1808701",
+  "name": "IEC 60505:2011/C1:2017",
+  "title": "Evaluation and qualification of electrical insulation systems",
   "prefix": "IEC",
-  "doc_type": "Standard",
+  "doc_type": "Corrigendum",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2011-09-06",
+  "committee_intl": "TC 98",
+  "determination_date": "2017-05-16",
   "annulment_date": null,
   "pub_year": 2011,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/851501"
- },
- {
-  "id": "851601",
-  "name": "IEC 60763-3-1:2010",
-  "title": "Laminated pressboard for electrical purposes - Part 3: Specifications for individual materials - Sheet 1: Requirements for laminated precompressed pressboard, Types LB3.1A.1 and LB3.1A.2",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2011-09-06",
-  "annulment_date": null,
-  "pub_year": 2011,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/851601"
+  "url": "https://elstandard.se/standard/1808701"
  },
  {
   "id": "556201",
@@ -5280,6 +5190,36 @@
   "url": "https://elstandard.se/standard/578601"
  },
  {
+  "id": "851501",
+  "name": "IEC 60763-1:2010",
+  "title": "Laminated pressboard for electrical purposes - Part 1: Definitions, classification and general requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2011-09-06",
+  "annulment_date": null,
+  "pub_year": 2011,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/851501"
+ },
+ {
+  "id": "851601",
+  "name": "IEC 60763-3-1:2010",
+  "title": "Laminated pressboard for electrical purposes - Part 3: Specifications for individual materials - Sheet 1: Requirements for laminated precompressed pressboard, Types LB3.1A.1 and LB3.1A.2",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2011-09-06",
+  "annulment_date": null,
+  "pub_year": 2011,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/851601"
+ },
+ {
   "id": "901201",
   "name": "IEC 60212:2010",
   "title": "Standard conditions for use prior to and during the testing of solid electrical insulating materials",
@@ -5293,21 +5233,6 @@
   "pub_year": 2011,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/901201"
- },
- {
-  "id": "1601",
-  "name": "IEC 60626-2:2009",
-  "title": "Combined flexible materials for electrical insulation - Part 2: Methods of test",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2010-02-21",
-  "annulment_date": null,
-  "pub_year": 2010,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1601"
  },
  {
   "id": "120001",
@@ -5325,6 +5250,21 @@
   "url": "https://elstandard.se/standard/120001"
  },
  {
+  "id": "1601",
+  "name": "IEC 60626-2:2009",
+  "title": "Combined flexible materials for electrical insulation - Part 2: Methods of test",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2010-02-21",
+  "annulment_date": null,
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1601"
+ },
+ {
   "id": "1016801",
   "name": "IEC 60819-1:2009",
   "title": "Non-cellulosic papers for electrical purposes - Definitions and general requirements",
@@ -5338,6 +5278,21 @@
   "pub_year": 2012,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1016801"
+ },
+ {
+  "id": "388301",
+  "name": "IEC 60641-3-1:2008",
+  "title": "Pressboard and presspaper for electrical purposes - Part 3: Specifications for individual materials - Sheet 1: Requirements for pressboard, types B.0.1, B.0.3, B.2.1, B.2.3, B.3.1, B.3.3, B.4.1, B.4.3, B.5.1, B.5.3 and B.6.1",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2008-11-16",
+  "annulment_date": null,
+  "pub_year": 2008,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/388301"
  },
  {
   "id": "256701",
@@ -5385,21 +5340,6 @@
   "url": "https://elstandard.se/standard/326301"
  },
  {
-  "id": "388301",
-  "name": "IEC 60641-3-1:2008",
-  "title": "Pressboard and presspaper for electrical purposes - Part 3: Specifications for individual materials - Sheet 1: Requirements for pressboard, types B.0.1, B.0.3, B.2.1, B.2.3, B.3.1, B.3.3, B.4.1, B.4.3, B.5.1, B.5.3 and B.6.1",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2008-11-16",
-  "annulment_date": null,
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/388301"
- },
- {
   "id": "1065101",
   "name": "IEC 60626-3:2008/A1:2012",
   "title": "Combined flexible materials for electrical insulation - Part 3: Specifications for individual materials",
@@ -5415,19 +5355,64 @@
   "url": "https://elstandard.se/standard/1065101"
  },
  {
-  "id": "325301",
-  "name": "IEC 60763-2:2007",
-  "title": "Specification for laminated pressboard - Part 2: Methods of test",
+  "id": "534101",
+  "name": "IEC 60454-3-11:2007",
+  "title": "Pressure-sensitive adhesive tapes for electrical purposes - Part 3: Specifications for individual materials - Sheet 11: Polyester film combinations with glass filament, creped cellulosic paper, polyester non-woven, epoxy and pressure-sensitive adhesives",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
-  "determination_date": "2009-01-25",
+  "determination_date": "2007-09-23",
   "annulment_date": null,
-  "pub_year": 2009,
+  "pub_year": 2007,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/325301"
+  "url": "https://elstandard.se/standard/534101"
+ },
+ {
+  "id": "534301",
+  "name": "IEC 60454-3-4:2007",
+  "title": "Pressure-sensitive adhesive tapes for electrical purposes - Part 3: Specifications for individual materials - Sheet 4: Cellulose paper, creped, with rubber thermosetting adhesive",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2007-09-23",
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/534301"
+ },
+ {
+  "id": "546101",
+  "name": "IEC 60684-3-246:2007",
+  "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheet 246: Heat-shrinkable, polyolefin sleeving, dual-wall, not flame retarded",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2007-08-12",
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/546101"
+ },
+ {
+  "id": "546301",
+  "name": "IEC 60684-3-211:2007",
+  "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheet 211: Heat-shrinkable sleeving, semi-rigid polyolefin, shrink ratio 2:1",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2007-08-12",
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/546301"
  },
  {
   "id": "388101",
@@ -5475,49 +5460,19 @@
   "url": "https://elstandard.se/standard/484601"
  },
  {
-  "id": "546101",
-  "name": "IEC 60684-3-246:2007",
-  "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheet 246: Heat-shrinkable, polyolefin sleeving, dual-wall, not flame retarded",
+  "id": "325301",
+  "name": "IEC 60763-2:2007",
+  "title": "Specification for laminated pressboard - Part 2: Methods of test",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
-  "determination_date": "2007-08-12",
+  "determination_date": "2009-01-25",
   "annulment_date": null,
-  "pub_year": 2007,
+  "pub_year": 2009,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/546101"
- },
- {
-  "id": "546301",
-  "name": "IEC 60684-3-211:2007",
-  "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheet 211: Heat-shrinkable sleeving, semi-rigid polyolefin, shrink ratio 2:1",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2007-08-12",
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/546301"
- },
- {
-  "id": "594101",
-  "name": "IEC 60426:2007",
-  "title": "Electrical insulating materials - Determination of electrolytic corrosion caused by insulating materials - Test methods",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2007-03-25",
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/594101"
+  "url": "https://elstandard.se/standard/325301"
  },
  {
   "id": "509101",
@@ -5535,34 +5490,19 @@
   "url": "https://elstandard.se/standard/509101"
  },
  {
-  "id": "534101",
-  "name": "IEC 60454-3-11:2007",
-  "title": "Pressure-sensitive adhesive tapes for electrical purposes - Part 3: Specifications for individual materials - Sheet 11: Polyester film combinations with glass filament, creped cellulosic paper, polyester non-woven, epoxy and pressure-sensitive adhesives",
+  "id": "594101",
+  "name": "IEC 60426:2007",
+  "title": "Electrical insulating materials - Determination of electrolytic corrosion caused by insulating materials - Test methods",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2007-09-23",
+  "committee_intl": "TC 112",
+  "determination_date": "2007-03-25",
   "annulment_date": null,
   "pub_year": 2007,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/534101"
- },
- {
-  "id": "534301",
-  "name": "IEC 60454-3-4:2007",
-  "title": "Pressure-sensitive adhesive tapes for electrical purposes - Part 3: Specifications for individual materials - Sheet 4: Cellulose paper, creped, with rubber thermosetting adhesive",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2007-09-23",
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/534301"
+  "url": "https://elstandard.se/standard/594101"
  },
  {
   "id": "3078301",
@@ -5580,34 +5520,49 @@
   "url": "https://elstandard.se/standard/3078301"
  },
  {
-  "id": "2602701",
-  "name": "IEC/TR 62039:2007",
-  "title": "Selection guide for polymeric materials for outdoor use under HV stress",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2602701"
- },
- {
-  "id": "403801",
-  "name": "IEC 60216-4-1:2006",
-  "title": "Electrical insulating materials - Thermal endurance properties - Part 4-1: Ageing ovens - Single-chamber ovens",
+  "id": "563601",
+  "name": "IEC 60684-3-233:2006",
+  "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheet 233: Heat-shrinkable fluorelastomer sleeving, flame retarded, fluid resistant, shrink ratio 2:1",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2006-08-20",
+  "committee_intl": "TC 15",
+  "determination_date": "2006-05-28",
   "annulment_date": null,
   "pub_year": 2006,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/403801"
+  "url": "https://elstandard.se/standard/563601"
+ },
+ {
+  "id": "604701",
+  "name": "IEC 61212-2:2006",
+  "title": "Insulating materials - Industrial rigid round laminated tubes and rods based on thermosetting resins for electrical purposes - Part 2: Methods of test",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15/SC 15C",
+  "determination_date": "2007-01-14",
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/604701"
+ },
+ {
+  "id": "608501",
+  "name": "IEC 61212-3-3:2006",
+  "title": "Insulating materials - Industrial rigid round laminated tubes and rods based on thermosetting resins for electrical purposes - Part 3: Specifications for individual materials - Sheet 3: Round laminated moulded rods",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15/SC 15C",
+  "determination_date": "2006-12-17",
+  "annulment_date": null,
+  "pub_year": 2006,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/608501"
  },
  {
   "id": "634801",
@@ -5685,19 +5640,19 @@
   "url": "https://elstandard.se/standard/640201"
  },
  {
-  "id": "563601",
-  "name": "IEC 60684-3-233:2006",
-  "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheet 233: Heat-shrinkable fluorelastomer sleeving, flame retarded, fluid resistant, shrink ratio 2:1",
+  "id": "403801",
+  "name": "IEC 60216-4-1:2006",
+  "title": "Electrical insulating materials - Thermal endurance properties - Part 4-1: Ageing ovens - Single-chamber ovens",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2006-05-28",
+  "committee_intl": "TC 112",
+  "determination_date": "2006-08-20",
   "annulment_date": null,
   "pub_year": 2006,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/563601"
+  "url": "https://elstandard.se/standard/403801"
  },
  {
   "id": "603701",
@@ -5715,34 +5670,19 @@
   "url": "https://elstandard.se/standard/603701"
  },
  {
-  "id": "604701",
-  "name": "IEC 61212-2:2006",
-  "title": "Insulating materials - Industrial rigid round laminated tubes and rods based on thermosetting resins for electrical purposes - Part 2: Methods of test",
+  "id": "562501",
+  "name": "IEC 60684-3-212:2005",
+  "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheet 212: Heat shrinkable polyolefin sleevings",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15/SC 15C",
-  "determination_date": "2007-01-14",
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/604701"
- },
- {
-  "id": "608501",
-  "name": "IEC 61212-3-3:2006",
-  "title": "Insulating materials - Industrial rigid round laminated tubes and rods based on thermosetting resins for electrical purposes - Part 3: Specifications for individual materials - Sheet 3: Round laminated moulded rods",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15/SC 15C",
-  "determination_date": "2006-12-17",
+  "committee_intl": "TC 15",
+  "determination_date": "2006-03-26",
   "annulment_date": null,
   "pub_year": 2006,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/608501"
+  "url": "https://elstandard.se/standard/562501"
  },
  {
   "id": "403401",
@@ -5760,21 +5700,6 @@
   "url": "https://elstandard.se/standard/403401"
  },
  {
-  "id": "562501",
-  "name": "IEC 60684-3-212:2005",
-  "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheet 212: Heat shrinkable polyolefin sleevings",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2006-03-26",
-  "annulment_date": null,
-  "pub_year": 2006,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/562501"
- },
- {
   "id": "3304301",
   "name": "IEC 60216-2:2005/C1:2024",
   "title": "Electrical insulating materials - Thermal endurance properties - Part 2: Determination of thermal endurance properties of electrical insulating materials - Choice of test criteria",
@@ -5790,19 +5715,19 @@
   "url": "https://elstandard.se/standard/3304301"
  },
  {
-  "id": "365201",
-  "name": "IEC 60641-2:2004",
-  "title": "Pressboard and presspaper for electrical purposes - Part 2: Methods of tests",
+  "id": "533701",
+  "name": "IEC 60450:2004",
+  "title": "Measurement of the average viscometric degree of polymerization of new and aged cellulosic electrically insulating materials",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2008-11-16",
+  "committee_intl": "TC 112",
+  "determination_date": "2004-09-26",
   "annulment_date": null,
-  "pub_year": 2008,
+  "pub_year": 2004,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/365201"
+  "url": "https://elstandard.se/standard/533701"
  },
  {
   "id": "562301",
@@ -5835,19 +5760,19 @@
   "url": "https://elstandard.se/standard/563201"
  },
  {
-  "id": "707801",
-  "name": "IEC 60893-1:2004",
-  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 1: Definitions, designations and general requirements",
+  "id": "365201",
+  "name": "IEC 60641-2:2004",
+  "title": "Pressboard and presspaper for electrical purposes - Part 2: Methods of tests",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
-  "determination_date": "2004-06-27",
+  "determination_date": "2008-11-16",
   "annulment_date": null,
-  "pub_year": 2004,
+  "pub_year": 2008,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/707801"
+  "url": "https://elstandard.se/standard/365201"
  },
  {
   "id": "720701",
@@ -5895,19 +5820,19 @@
   "url": "https://elstandard.se/standard/721101"
  },
  {
-  "id": "533701",
-  "name": "IEC 60450:2004",
-  "title": "Measurement of the average viscometric degree of polymerization of new and aged cellulosic electrically insulating materials",
+  "id": "707801",
+  "name": "IEC 60893-1:2004",
+  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 1: Definitions, designations and general requirements",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2004-09-26",
+  "committee_intl": "TC 15",
+  "determination_date": "2004-06-27",
   "annulment_date": null,
   "pub_year": 2004,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/533701"
+  "url": "https://elstandard.se/standard/707801"
  },
  {
   "id": "533901",
@@ -5925,21 +5850,6 @@
   "url": "https://elstandard.se/standard/533901"
  },
  {
-  "id": "2001",
-  "name": "IEC 60893-3-7:2003",
-  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-7: Specifications for individual materials - Requirements for rigid laminated sheets based on polyimide resins",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2004-03-21",
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2001"
- },
- {
   "id": "119101",
   "name": "IEC 60893-3-5:2003",
   "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-5: Specifications for individual materials - Requirements for rigid laminated sheets based on polyester resins",
@@ -5953,6 +5863,21 @@
   "pub_year": 2004,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/119101"
+ },
+ {
+  "id": "2001",
+  "name": "IEC 60893-3-7:2003",
+  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-7: Specifications for individual materials - Requirements for rigid laminated sheets based on polyimide resins",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2004-03-21",
+  "annulment_date": null,
+  "pub_year": 2004,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2001"
  },
  {
   "id": "563401",
@@ -6000,6 +5925,36 @@
   "url": "https://elstandard.se/standard/565401"
  },
  {
+  "id": "743201",
+  "name": "IEC 60893-3-3:2003",
+  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-3: Specifications for individual materials - Requirements for rigid laminated sheets based on melamine resins",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2004-03-21",
+  "annulment_date": null,
+  "pub_year": 2004,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/743201"
+ },
+ {
+  "id": "746701",
+  "name": "IEC 60454-3-19:2003",
+  "title": "Pressure-sensitive adhesive tapes for electrical purposes - Part 3: Specifications for individual materials - Sheet 19: Tapes made from various backing materials with pressure-sensitive adhesive on both sides",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2004-02-22",
+  "annulment_date": null,
+  "pub_year": 2004,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/746701"
+ },
+ {
   "id": "770401",
   "name": "IEC 60455-3-1:2003",
   "title": "Resin based reactive compounds used for electrical insulation - Part 3: Specifications for individual materials - Sheet 1: Unfilled epoxy resinous compounds",
@@ -6045,79 +6000,49 @@
   "url": "https://elstandard.se/standard/771001"
  },
  {
-  "id": "708201",
-  "name": "IEC 60893-3-2:2003",
+  "id": "949101",
+  "name": "IEC 60893-3-2:2003/A1:2011",
   "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-2: Specifications for individual materials - Requirements for rigid laminated sheets based on epoxy resins",
   "prefix": "IEC",
-  "doc_type": "Standard",
+  "doc_type": "Amendment",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
-  "determination_date": "2004-03-21",
+  "determination_date": "2012-03-13",
   "annulment_date": null,
   "pub_year": 2004,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/708201"
+  "url": "https://elstandard.se/standard/949101"
  },
  {
-  "id": "708401",
-  "name": "IEC 60893-3-4:2003",
-  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-4: Specifications for individual materials - Requirements for rigid laminated sheets based on phenolic resins",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2004-03-21",
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/708401"
- },
- {
-  "id": "708601",
-  "name": "IEC 60893-3-6:2003",
-  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-6: Specifications for individual materials - Requirements for rigid laminated sheets based on silicone resins",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2004-03-21",
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/708601"
- },
- {
-  "id": "743201",
-  "name": "IEC 60893-3-3:2003",
+  "id": "1003101",
+  "name": "IEC 60893-3-3:2003/A1:2011",
   "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-3: Specifications for individual materials - Requirements for rigid laminated sheets based on melamine resins",
   "prefix": "IEC",
-  "doc_type": "Standard",
+  "doc_type": "Amendment",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
-  "determination_date": "2004-03-21",
+  "determination_date": "2012-10-09",
   "annulment_date": null,
   "pub_year": 2004,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/743201"
+  "url": "https://elstandard.se/standard/1003101"
  },
  {
-  "id": "746701",
-  "name": "IEC 60454-3-19:2003",
-  "title": "Pressure-sensitive adhesive tapes for electrical purposes - Part 3: Specifications for individual materials - Sheet 19: Tapes made from various backing materials with pressure-sensitive adhesive on both sides",
+  "id": "708801",
+  "name": "IEC 60893-3-6:2003/A1:2009",
+  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-6: Specifications for individual materials - Requirements for rigid laminated sheets based on silicone resins",
   "prefix": "IEC",
-  "doc_type": "Standard",
+  "doc_type": "Amendment",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
-  "determination_date": "2004-02-22",
+  "determination_date": "2010-02-21",
   "annulment_date": null,
   "pub_year": 2004,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/746701"
+  "url": "https://elstandard.se/standard/708801"
  },
  {
   "id": "2201",
@@ -6148,51 +6073,6 @@
   "pub_year": 2004,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/119401"
- },
- {
-  "id": "708801",
-  "name": "IEC 60893-3-6:2003/A1:2009",
-  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-6: Specifications for individual materials - Requirements for rigid laminated sheets based on silicone resins",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2010-02-21",
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/708801"
- },
- {
-  "id": "949101",
-  "name": "IEC 60893-3-2:2003/A1:2011",
-  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-2: Specifications for individual materials - Requirements for rigid laminated sheets based on epoxy resins",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2012-03-13",
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/949101"
- },
- {
-  "id": "1003101",
-  "name": "IEC 60893-3-3:2003/A1:2011",
-  "title": "Insulating materials - Industrial rigid laminated sheets based on thermosetting resins for electrical purposes - Part 3-3: Specifications for individual materials - Requirements for rigid laminated sheets based on melamine resins",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2012-10-09",
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1003101"
  },
  {
   "id": "1099501",
@@ -6330,6 +6210,21 @@
   "url": "https://elstandard.se/standard/565801"
  },
  {
+  "id": "836401",
+  "name": "IEC 60454-3-14:2001",
+  "title": "Pressure-sensitive adhesive tapes for electrical purposes - Part 3: Specifications for individual materials - Sheet 14: Polytetrafluorethylene film tapes with pressure sensitive adhesive",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2001-11-29",
+  "annulment_date": null,
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/836401"
+ },
+ {
   "id": "257501",
   "name": "IEC 60554-2:2001",
   "title": "Cellulosic papers for electrical purposes - Part 2: Methods of test",
@@ -6388,21 +6283,6 @@
   "pub_year": 2002,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/632401"
- },
- {
-  "id": "836401",
-  "name": "IEC 60454-3-14:2001",
-  "title": "Pressure-sensitive adhesive tapes for electrical purposes - Part 3: Specifications for individual materials - Sheet 14: Polytetrafluorethylene film tapes with pressure sensitive adhesive",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2001-11-29",
-  "annulment_date": null,
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/836401"
  },
  {
   "id": "1207701",
@@ -6570,19 +6450,19 @@
   "url": "https://elstandard.se/standard/1202101"
  },
  {
-  "id": "631201",
-  "name": "IEC 60464-1:1998",
-  "title": "Varnishes used for electrical insulation - Part 1: Definitions and general requirements",
+  "id": "770001",
+  "name": "IEC 60455-1:1998",
+  "title": "Resin based reactive compounds used for electrical insulation - Part 1: Definitions and general requirements",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
-  "determination_date": "2000-02-10",
+  "determination_date": "2000-06-29",
   "annulment_date": null,
   "pub_year": 2000,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/631201"
+  "url": "https://elstandard.se/standard/770001"
  },
  {
   "id": "836601",
@@ -6600,19 +6480,19 @@
   "url": "https://elstandard.se/standard/836601"
  },
  {
-  "id": "770001",
-  "name": "IEC 60455-1:1998",
-  "title": "Resin based reactive compounds used for electrical insulation - Part 1: Definitions and general requirements",
+  "id": "631201",
+  "name": "IEC 60464-1:1998",
+  "title": "Varnishes used for electrical insulation - Part 1: Definitions and general requirements",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
-  "determination_date": "2000-06-29",
+  "determination_date": "2000-02-10",
   "annulment_date": null,
   "pub_year": 2000,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/770001"
+  "url": "https://elstandard.se/standard/631201"
  },
  {
   "id": "1188101",
@@ -6645,21 +6525,6 @@
   "url": "https://elstandard.se/standard/1233401"
  },
  {
-  "id": "631401",
-  "name": "IEC 60464-1:1998/A1:2006",
-  "title": "Varnishes used for electrical insulation - Part 1: Definitions and general requirements",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2006-04-23",
-  "annulment_date": null,
-  "pub_year": 2000,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/631401"
- },
- {
   "id": "836801",
   "name": "IEC 60454-3-1:1998/A1:2001",
   "title": "Specifications for pressure-sensitive adhesive tapes for electrical purposes - Part 3-1: Specifications for individual materials - PVC film tapes with pressure-sensitive adhesive",
@@ -6673,6 +6538,21 @@
   "pub_year": 1998,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/836801"
+ },
+ {
+  "id": "631401",
+  "name": "IEC 60464-1:1998/A1:2006",
+  "title": "Varnishes used for electrical insulation - Part 1: Definitions and general requirements",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2006-04-23",
+  "annulment_date": null,
+  "pub_year": 2000,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/631401"
  },
  {
   "id": "1798001",
@@ -6795,6 +6675,21 @@
   "url": "https://elstandard.se/standard/1799301"
  },
  {
+  "id": "906701",
+  "name": "IEC 61061-2:1992",
+  "title": "Specification for non-impregnated, densified laminated wood for electrical purposes - Part 2: Methods of test",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2002-04-17",
+  "annulment_date": null,
+  "pub_year": 2002,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/906701"
+ },
+ {
   "id": "457301",
   "name": "IEC 60454-1:1992",
   "title": "Specifications for pressure-sensitive adhesive tapes for electrical purposes - Part 1: General requirements",
@@ -6823,21 +6718,6 @@
   "pub_year": 1998,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1234201"
- },
- {
-  "id": "906701",
-  "name": "IEC 61061-2:1992",
-  "title": "Specification for non-impregnated, densified laminated wood for electrical purposes - Part 2: Methods of test",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2002-04-17",
-  "annulment_date": null,
-  "pub_year": 2002,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/906701"
  },
  {
   "id": "1233201",
@@ -6939,7 +6819,7 @@
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
   "determination_date": "2021-12-14",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2774201"
@@ -6954,7 +6834,7 @@
   "committee_sek": "TK 15/112",
   "committee_intl": "TC 15",
   "determination_date": "2021-12-14",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2774301"
@@ -7033,6 +6913,21 @@
   "pub_year": 2016,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1719401"
+ },
+ {
+  "id": "1628201",
+  "name": "SS-EN 60455-2, utg 2:2016",
+  "title": "Fasta isolermaterial - Hartsbaserade reaktiva komponenter för elektrisk isolering - Del 2: Provningsmetoder",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2016-01-12",
+  "annulment_date": "2026-08-30",
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1628201"
  },
  {
   "id": "1656501",
@@ -7200,21 +7095,6 @@
   "url": "https://elstandard.se/standard/1318301"
  },
  {
-  "id": "1254601",
-  "name": "IEC 60216-1:2013",
-  "title": "Electrical insulating materials - Thermal endurance properties - Part 1: Ageing procedures and evaluation of test results",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2013-09-10",
-  "annulment_date": "2029-01-30",
-  "pub_year": 2013,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1254601"
- },
- {
   "id": "1268801",
   "name": "IEC 60455-3-8:2013",
   "title": "Resin based reactive compounds used for electrical insulation - Part 3: Specifications for individual materials - Sheet 8: Resins for cable accessories",
@@ -7228,6 +7108,21 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1268801"
+ },
+ {
+  "id": "1254601",
+  "name": "IEC 60216-1:2013",
+  "title": "Electrical insulating materials - Thermal endurance properties - Part 1: Ageing procedures and evaluation of test results",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2013-09-10",
+  "annulment_date": "2029-01-30",
+  "pub_year": 2013,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1254601"
  },
  {
   "id": "1339701",
@@ -7273,6 +7168,36 @@
   "pub_year": 2010,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1343001"
+ },
+ {
+  "id": "1317401",
+  "name": "IEC/TR 62836:2013",
+  "title": "Measurement of internal electric field in insulating materials - Pressure wave propagation method",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "upphavd",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2013,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1317401"
+ },
+ {
+  "id": "1094001",
+  "name": "SS-EN 60626-1, utg 2:2012",
+  "title": "Fasta isolermaterial - Kombinerade flexibla material för elektriska ändamål - Del 1: Definitioner och allmänna fordringar",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2012-10-09",
+  "annulment_date": "2026-09-19",
+  "pub_year": 2012,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1094001"
  },
  {
   "id": "1054301",
@@ -7440,21 +7365,6 @@
   "url": "https://elstandard.se/standard/1501"
  },
  {
-  "id": "868001",
-  "name": "IEC 60684-3-116:2010",
-  "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheets 116 and 117: Extruded polychloroprene, general purpose",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 15",
-  "determination_date": "2012-03-13",
-  "annulment_date": "2027-04-30",
-  "pub_year": 2012,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/868001"
- },
- {
   "id": "566001",
   "name": "IEC 60684-3-280:2010",
   "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheet 280: Heat-shrinkable, polyolefin sleeving, anti-tracking",
@@ -7498,6 +7408,21 @@
   "pub_year": 2011,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/566201"
+ },
+ {
+  "id": "868001",
+  "name": "IEC 60684-3-116:2010",
+  "title": "Flexible insulating sleeving - Part 3: Specifications for individual types of sleeving - Sheets 116 and 117: Extruded polychloroprene, general purpose",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "2012-03-13",
+  "annulment_date": "2027-04-30",
+  "pub_year": 2012,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/868001"
  },
  {
   "id": "901701",
@@ -7665,6 +7590,21 @@
   "url": "https://elstandard.se/standard/534501"
  },
  {
+  "id": "2602701",
+  "name": "IEC/TR 62039:2007",
+  "title": "Selection guide for polymeric materials for outdoor use under HV stress",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "upphavd",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2602701"
+ },
+ {
   "id": "404701",
   "name": "SS-EN 60216-6, utg 2:2006",
   "title": "Fasta isolermaterial - Temperaturbeständighet - Provning - Del 6: Bestämning av temperaturindex (TI och RTE) för isolermaterial med hjälp av metoden med fast tidsram",
@@ -7695,21 +7635,6 @@
   "url": "https://elstandard.se/standard/403701"
  },
  {
-  "id": "403601",
-  "name": "IEC 60216-3:2006",
-  "title": "Electrical insulating materials - Thermal endurance properties - Part 3: Instructions for calculating thermal endurance characteristics",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 112",
-  "determination_date": "2006-10-22",
-  "annulment_date": "2024-04-19",
-  "pub_year": 2006,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/403601"
- },
- {
   "id": "404601",
   "name": "IEC 60216-6:2006",
   "title": "Electrical insulating materials - Thermal endurance properties - Part 6: Determination of thermal endurance indices (TI and RTE) of an insulating material using the fixed time frame method",
@@ -7723,6 +7648,21 @@
   "pub_year": 2006,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/404601"
+ },
+ {
+  "id": "403601",
+  "name": "IEC 60216-3:2006",
+  "title": "Electrical insulating materials - Thermal endurance properties - Part 3: Instructions for calculating thermal endurance characteristics",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 112",
+  "determination_date": "2006-10-22",
+  "annulment_date": "2024-04-19",
+  "pub_year": 2006,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/403601"
  },
  {
   "id": "563101",
@@ -7755,21 +7695,6 @@
   "url": "https://elstandard.se/standard/1301"
  },
  {
-  "id": "256301",
-  "name": "IEC 62068-1:2003",
-  "title": "Electrical insulation systems - Electrical stresses produced by repetitive impulses - Part 1: General method of evaluation of electrical endurance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 15/112",
-  "committee_intl": "TC 98",
-  "determination_date": "2009-06-28",
-  "annulment_date": "2016-04-14",
-  "pub_year": 2009,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/256301"
- },
- {
   "id": "1201",
   "name": "IEC 60112:2003",
   "title": "Method for the determination of the proof and the comparative tracking indices of solid insulating materials",
@@ -7783,6 +7708,21 @@
   "pub_year": 2003,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1201"
+ },
+ {
+  "id": "256301",
+  "name": "IEC 62068-1:2003",
+  "title": "Electrical insulation systems - Electrical stresses produced by repetitive impulses - Part 1: General method of evaluation of electrical endurance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 98",
+  "determination_date": "2009-06-28",
+  "annulment_date": "2016-04-14",
+  "pub_year": 2009,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/256301"
  },
  {
   "id": "707601",
@@ -7933,6 +7873,36 @@
   "pub_year": 1998,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1203201"
+ },
+ {
+  "id": "1203401",
+  "name": "SS-EN 60674-3-3, utg 1:1998",
+  "title": "Fasta isolermaterial - Plastfilmer för elektriska ändamål - Del 3: Specifikationer för enskilda material - Film av polykarbonat (PC) för elektrisk isolering",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "1998-08-27",
+  "annulment_date": "2026-09-21",
+  "pub_year": 1998,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1203401"
+ },
+ {
+  "id": "1203801",
+  "name": "SS-EN 60674-3-7, utg 1:1998",
+  "title": "Fasta isolermaterial - Plastfilmer för elektriska ändamål - Del 3: Specifikationer för enskilda material - Film av fluoretylen-propylen (FEP) för elektriska isolering",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 15/112",
+  "committee_intl": "TC 15",
+  "determination_date": "1998-08-27",
+  "annulment_date": "2026-09-21",
+  "pub_year": 1998,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1203801"
  },
  {
   "id": "1006701",

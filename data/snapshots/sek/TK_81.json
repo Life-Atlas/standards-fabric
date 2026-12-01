@@ -1,5 +1,20 @@
 [
  {
+  "id": "3853001",
+  "name": "SS-EN IEC 62305-2, utg 3:2024/AC1:2026",
+  "title": "Åskskydd - Del 2: Riskhantering",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Corrigendum",
+  "status": "publicerad",
+  "committee_sek": "TK 81",
+  "committee_intl": "TC 81",
+  "determination_date": "2026-11-17",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3853001"
+ },
+ {
   "id": "3789701",
   "name": "SS-EN IEC 62561-2, utg 3:2026",
   "title": "Komponenter i åskskyddsanläggningar - Del 2: Ledare och jordelektroder",
@@ -315,21 +330,6 @@
   "url": "https://elstandard.se/standard/2166901"
  },
  {
-  "id": "1983401",
-  "name": "SS-EN IEC 62561-6, utg 2:2018",
-  "title": "Komponenter i åskskyddsanläggningar - Del 6: Fordringar på blixtnedslagsräknare",
-  "prefix": "SS-EN IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 81",
-  "committee_intl": "TC 81",
-  "determination_date": "2018-06-12",
-  "annulment_date": "2026-09-18",
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1983401"
- },
- {
   "id": "1971101",
   "name": "SS-EN IEC 62561-2, utg 2:2018",
   "title": "Komponenter i åskskyddsanläggningar - Del 2: Ledare och jordelektroder",
@@ -358,21 +358,6 @@
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1971201"
- },
- {
-  "id": "1936101",
-  "name": "SS-EN 62561-3, utg 2:2018",
-  "title": "Komponenter i åskskyddsanläggningar - Del 3: Gnistgap med frånskiljande egenskaper",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 81",
-  "committee_intl": "TC 81",
-  "determination_date": "2018-02-20",
-  "annulment_date": "2026-08-08",
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1936101"
  },
  {
   "id": "1936201",
@@ -615,6 +600,36 @@
   "url": "https://elstandard.se/standard/3683201"
  },
  {
+  "id": "3121101",
+  "name": "IEC 62561-7:2024",
+  "title": "Lightning protection system components (LPSC) – Part 7: Requirements for earthing enhancing compounds",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 81",
+  "committee_intl": "TC 81",
+  "determination_date": "2024-12-17",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3121101"
+ },
+ {
+  "id": "3121201",
+  "name": "IEC 62561-7:2024 RLV",
+  "title": "Lightning protection system components (LPSC) – Part 7: Requirements for earthing enhancing compounds",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 81",
+  "committee_intl": "TC 81",
+  "determination_date": "2024-12-17",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3121201"
+ },
+ {
   "id": "3310301",
   "name": "IEC 62305-1:2024",
   "title": "Protection against lightning - Part 1: General principles",
@@ -673,36 +688,6 @@
   "pub_year": 2024,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3310601"
- },
- {
-  "id": "3121101",
-  "name": "IEC 62561-7:2024",
-  "title": "Lightning protection system components (LPSC) – Part 7: Requirements for earthing enhancing compounds",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 81",
-  "committee_intl": "TC 81",
-  "determination_date": "2024-12-17",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3121101"
- },
- {
-  "id": "3121201",
-  "name": "IEC 62561-7:2024 RLV",
-  "title": "Lightning protection system components (LPSC) – Part 7: Requirements for earthing enhancing compounds",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 81",
-  "committee_intl": "TC 81",
-  "determination_date": "2024-12-17",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3121201"
  },
  {
   "id": "3833401",
@@ -945,6 +930,36 @@
   "url": "https://elstandard.se/standard/2036901"
  },
  {
+  "id": "1983401",
+  "name": "SS-EN IEC 62561-6, utg 2:2018",
+  "title": "Komponenter i åskskyddsanläggningar - Del 6: Fordringar på blixtnedslagsräknare",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 81",
+  "committee_intl": "TC 81",
+  "determination_date": "2018-06-12",
+  "annulment_date": "2026-09-18",
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1983401"
+ },
+ {
+  "id": "1936101",
+  "name": "SS-EN 62561-3, utg 2:2018",
+  "title": "Komponenter i åskskyddsanläggningar - Del 3: Gnistgap med frånskiljande egenskaper",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 81",
+  "committee_intl": "TC 81",
+  "determination_date": "2018-02-20",
+  "annulment_date": "2026-08-08",
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1936101"
+ },
+ {
   "id": "1925301",
   "name": "IEC 62561-2:2018",
   "title": "Lightning protection system components (LPSC) - Part 2: Requirements for conductors and earth electrodes",
@@ -1035,36 +1050,6 @@
   "url": "https://elstandard.se/standard/1882201"
  },
  {
-  "id": "1803101",
-  "name": "IEC 62561-1:2017",
-  "title": "Lightning protection system components (LPSC) - Part 1: Requirements for connection components",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 81",
-  "committee_intl": "TC 81",
-  "determination_date": "2017-10-17",
-  "annulment_date": "2026-05-03",
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1803101"
- },
- {
-  "id": "1803201",
-  "name": "IEC 62561-1:2017 RLV",
-  "title": "Lightning protection system components (LPSC) - Part 1: Requirements for connection components",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 81",
-  "committee_intl": "TC 81",
-  "determination_date": "2017-10-17",
-  "annulment_date": "2026-05-03",
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1803201"
- },
- {
   "id": "1845701",
   "name": "IEC 62561-3:2017",
   "title": "Lightning protection system components (LPSC) - Part 3: Requirements for isolating spark gaps (ISG)",
@@ -1108,6 +1093,36 @@
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1863301"
+ },
+ {
+  "id": "1803101",
+  "name": "IEC 62561-1:2017",
+  "title": "Lightning protection system components (LPSC) - Part 1: Requirements for connection components",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 81",
+  "committee_intl": "TC 81",
+  "determination_date": "2017-10-17",
+  "annulment_date": "2026-05-03",
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1803101"
+ },
+ {
+  "id": "1803201",
+  "name": "IEC 62561-1:2017 RLV",
+  "title": "Lightning protection system components (LPSC) - Part 1: Requirements for connection components",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 81",
+  "committee_intl": "TC 81",
+  "determination_date": "2017-10-17",
+  "annulment_date": "2026-05-03",
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1803201"
  },
  {
   "id": "1728801",
@@ -1560,21 +1575,6 @@
   "url": "https://elstandard.se/standard/136901"
  },
  {
-  "id": "206001",
-  "name": "SS-EN 50164-4, utg 1:2009",
-  "title": "Komponenter i åskskyddsanläggningar - Del 4: Fordringar på fästelement för ledare",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 81",
-  "committee_intl": null,
-  "determination_date": "2009-10-25",
-  "annulment_date": "2014-02-20",
-  "pub_year": 2009,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/206001"
- },
- {
   "id": "151701",
   "name": "SS-EN 50164-7, utg 1:2009",
   "title": "Komponenter i åskskyddsanläggningar - Del 7: Fordringar på jordningsförbättrande medel",
@@ -1588,6 +1588,21 @@
   "pub_year": 2009,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/151701"
+ },
+ {
+  "id": "206001",
+  "name": "SS-EN 50164-4, utg 1:2009",
+  "title": "Komponenter i åskskyddsanläggningar - Del 4: Fordringar på fästelement för ledare",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 81",
+  "committee_intl": null,
+  "determination_date": "2009-10-25",
+  "annulment_date": "2014-02-20",
+  "pub_year": 2009,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/206001"
  },
  {
   "id": "151601",

@@ -525,6 +525,21 @@
   "url": "https://elstandard.se/standard/2760501"
  },
  {
+  "id": "2229501",
+  "name": "IEC 63132-3:2020",
+  "title": "Guidance for installation procedures and tolerances of hydroelectric machines - Part 3: Vertical Francis turbines or pump-turbines",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 4",
+  "committee_intl": "TC 4",
+  "determination_date": "2021-03-16",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2229501"
+ },
+ {
   "id": "2229601",
   "name": "IEC 63132-4:2020",
   "title": "Guidance for installation procedures and tolerances of hydroelectric machines - Part 4: Vertical Kaplan or propeller turbines",
@@ -568,21 +583,6 @@
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2223401"
- },
- {
-  "id": "2229501",
-  "name": "IEC 63132-3:2020",
-  "title": "Guidance for installation procedures and tolerances of hydroelectric machines - Part 3: Vertical Francis turbines or pump-turbines",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 4",
-  "committee_intl": "TC 4",
-  "determination_date": "2021-03-16",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2229501"
  },
  {
   "id": "2275701",

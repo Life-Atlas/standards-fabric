@@ -1,5 +1,35 @@
 [
  {
+  "id": "4110101",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Standard",
+  "status": "remiss",
+  "committee_sek": "TK 38",
+  "committee_intl": "TC 38",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4110101"
+ },
+ {
+  "id": "4110201",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Standard",
+  "status": "remiss",
+  "committee_sek": "TK 38",
+  "committee_intl": "TC 38",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4110201"
+ },
+ {
   "id": "3747501",
   "name": "SS-EN IEC 61869-20, utg 1:2026",
   "title": "Mättransformatorer - Del 20: Mättransformatorer för högspänningstillämpningar - Säkerhet",
@@ -405,21 +435,6 @@
   "url": "https://elstandard.se/standard/1993501"
  },
  {
-  "id": "2780901",
-  "name": "IEC 61869-11:2017/IS1:2021",
-  "title": "Instrument transformers - Part 11: Additional requirements for low power passive voltage transformers",
-  "prefix": "IEC",
-  "doc_type": "IS",
-  "status": "publicerad",
-  "committee_sek": "TK 38",
-  "committee_intl": "TC 38",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2780901"
- },
- {
   "id": "1905701",
   "name": "IEC 61869-10:2017",
   "title": "Instrument transformers - Part 10: Additional requirements for low-power passive current transformers",
@@ -450,6 +465,21 @@
   "url": "https://elstandard.se/standard/1905801"
  },
  {
+  "id": "2780901",
+  "name": "IEC 61869-11:2017/IS1:2021",
+  "title": "Instrument transformers - Part 11: Additional requirements for low power passive voltage transformers",
+  "prefix": "IEC",
+  "doc_type": "IS",
+  "status": "publicerad",
+  "committee_sek": "TK 38",
+  "committee_intl": "TC 38",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2780901"
+ },
+ {
   "id": "1781501",
   "name": "IEC/TR 61869-100:2017",
   "title": "Instrument transformers - Part 100: Guidance for application of current transformers in power system protection",
@@ -478,21 +508,6 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3070801"
- },
- {
-  "id": "1671501",
-  "name": "IEC 61869-6:2016",
-  "title": "Instruments transformers - Part 6: Additional general requirements for low-power instrument transformers",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 38",
-  "committee_intl": "TC 38",
-  "determination_date": "2017-09-05",
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1671501"
  },
  {
   "id": "1678101",
@@ -675,6 +690,21 @@
   "url": "https://elstandard.se/standard/2855301"
  },
  {
+  "id": "1671501",
+  "name": "IEC 61869-6:2016",
+  "title": "Instruments transformers - Part 6: Additional general requirements for low-power instrument transformers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 38",
+  "committee_intl": "TC 38",
+  "determination_date": "2017-09-05",
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1671501"
+ },
+ {
   "id": "127501",
   "name": "IEC 61869-1:2007",
   "title": "Instrument transformers - Part 1: General requirements",
@@ -825,36 +855,6 @@
   "url": "https://elstandard.se/standard/718601"
  },
  {
-  "id": "146801",
-  "name": "SS-EN 60044-1, utg 1:2000",
-  "title": "Mättransformatorer - Del 1: Strömtransformatorer",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 38",
-  "committee_intl": "TC 38",
-  "determination_date": "2000-12-21",
-  "annulment_date": "2015-10-22",
-  "pub_year": 2000,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/146801"
- },
- {
-  "id": "147501",
-  "name": "SS-EN 60044-2, utg 1:2000",
-  "title": "Mättransformatorer - Del 2: Induktiva spänningstransformatorer",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 38",
-  "committee_intl": "TC 38",
-  "determination_date": "2000-12-21",
-  "annulment_date": "2014-08-16",
-  "pub_year": 2000,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/147501"
- },
- {
   "id": "718101",
   "name": "SS-EN 60044-6, utg 1:2000",
   "title": "Mättransformatorer - Del 6: Fordringar på strömtransformatorer för reläskydd under transienta förhållanden",
@@ -883,6 +883,36 @@
   "pub_year": 2000,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/718301"
+ },
+ {
+  "id": "146801",
+  "name": "SS-EN 60044-1, utg 1:2000",
+  "title": "Mättransformatorer - Del 1: Strömtransformatorer",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 38",
+  "committee_intl": "TC 38",
+  "determination_date": "2000-12-21",
+  "annulment_date": "2015-10-22",
+  "pub_year": 2000,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/146801"
+ },
+ {
+  "id": "147501",
+  "name": "SS-EN 60044-2, utg 1:2000",
+  "title": "Mättransformatorer - Del 2: Induktiva spänningstransformatorer",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 38",
+  "committee_intl": "TC 38",
+  "determination_date": "2000-12-21",
+  "annulment_date": "2014-08-16",
+  "pub_year": 2000,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/147501"
  },
  {
   "id": "147001",

@@ -1,5 +1,20 @@
 [
  {
+  "id": "4114901",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "SRD",
+  "status": "remiss",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4114901"
+ },
+ {
   "id": "4103401",
   "name": null,
   "title": "",
@@ -15,19 +30,19 @@
   "url": "https://elstandard.se/standard/4103401"
  },
  {
-  "id": "4083701",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "remiss",
+  "id": "3853101",
+  "name": "SS-EN IEC 62788-2-1, utg 1:2024/A1:2026",
+  "title": "Mätmetoder för material för solcellsmoduler - Del 2-1: Polymera material - Framsida och baksida - Säkerhet",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
-  "determination_date": null,
+  "determination_date": "2026-11-17",
   "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4083701"
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3853101"
  },
  {
   "id": "3564201",
@@ -585,6 +600,21 @@
   "url": "https://elstandard.se/standard/2592201"
  },
  {
+  "id": "2624801",
+  "name": "SS-EN IEC 62790, utg 2:2021 RLV",
+  "title": "Solcellsanläggningar - Kopplingsdosor för solcellsmoduler - Allmänna säkerhetsfordringar och provningar",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2021-01-26",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2624801"
+ },
+ {
   "id": "2592301",
   "name": "SS-EN IEC 60904-1, utg 3:2021",
   "title": "Solceller - Del 1: Bestämning av förhållandet mellan ström och spänning",
@@ -628,21 +658,6 @@
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2592501"
- },
- {
-  "id": "2624801",
-  "name": "SS-EN IEC 62790, utg 2:2021 RLV",
-  "title": "Solcellsanläggningar - Kopplingsdosor för solcellsmoduler - Allmänna säkerhetsfordringar och provningar",
-  "prefix": "SS-EN IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2021-01-26",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2624801"
  },
  {
   "id": "2579901",
@@ -954,7 +969,7 @@
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
   "determination_date": "2018-06-12",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1983501"
@@ -969,7 +984,7 @@
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
   "determination_date": "2018-06-12",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1983601"
@@ -1710,6 +1725,21 @@
   "url": "https://elstandard.se/standard/3812501"
  },
  {
+  "id": "3856301",
+  "name": "IEC 62920:2026",
+  "title": "Photovoltaic power generating systems - EMC requirements and test methods for power conversion equipment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3856301"
+ },
+ {
   "id": "3754101",
   "name": "IEC/TS 63371-1:2026",
   "title": "Materials used in photovoltaic (PV) cells - Part 1: Specifications for electrical characteristics of crystalline silicon wafers",
@@ -1787,15 +1817,15 @@
  {
   "id": "3716801",
   "name": "IEC 63409-3:2025",
-  "title": "Photovoltaic power generating systems connection with grid - Testing of power conversion equipment - Part 3: Basic operations",
+  "title": "Photovoltaic power generating systems connection with grid – Testing of power conversion equipment – Part 3: Basic operations",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
-  "determination_date": null,
+  "determination_date": "2026-12-14",
   "annulment_date": null,
-  "pub_year": 2025,
+  "pub_year": 2026,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3716801"
  },
@@ -1813,36 +1843,6 @@
   "pub_year": 2025,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3717401"
- },
- {
-  "id": "3650401",
-  "name": "IEC/TS 62804-1:2025",
-  "title": "Photovoltaic (PV) modules - Test methods for the detection of potential-induced degradation - Part 1: Crystalline silicon",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3650401"
- },
- {
-  "id": "3680301",
-  "name": "IEC/TS 61724-2:2025",
-  "title": "Photovoltaic system performance - Part 2: Capacity evaluation method",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3680301"
  },
  {
   "id": "3559501",
@@ -1873,6 +1873,36 @@
   "pub_year": 2025,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3559601"
+ },
+ {
+  "id": "3650401",
+  "name": "IEC/TS 62804-1:2025",
+  "title": "Photovoltaic (PV) modules - Test methods for the detection of potential-induced degradation - Part 1: Crystalline silicon",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3650401"
+ },
+ {
+  "id": "3680301",
+  "name": "IEC/TS 61724-2:2025",
+  "title": "Photovoltaic system performance - Part 2: Capacity evaluation method",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3680301"
  },
  {
   "id": "3691601",
@@ -2126,7 +2156,7 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2023,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3042401"
  },
  {
@@ -2141,7 +2171,7 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2023,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3042501"
  },
  {
@@ -2156,7 +2186,7 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2023,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3042601"
  },
  {
@@ -2190,21 +2220,6 @@
   "url": "https://elstandard.se/standard/3328801"
  },
  {
-  "id": "3805301",
-  "name": "IEC 62788-2-1:2023/A1:2026",
-  "title": "Mätmetoder för material för solcellsmoduler - Del 2-1: Polymera material - Framsida och baksida - Säkerhet",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2026-11-17",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3805301"
- },
- {
   "id": "3722101",
   "name": "IEC 62548-1:2023/A1:2025",
   "title": "Photovoltaic (PV) arrays - Part 1: Design requirements",
@@ -2218,6 +2233,21 @@
   "pub_year": 2023,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3722101"
+ },
+ {
+  "id": "3805301",
+  "name": "IEC 62788-2-1:2023/A1:2026",
+  "title": "Mätmetoder för material för solcellsmoduler - Del 2-1: Polymera material - Framsida och baksida - Säkerhet",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2026-11-17",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3805301"
  },
  {
   "id": "2975301",
@@ -2263,81 +2293,6 @@
   "pub_year": 2023,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3293601"
- },
- {
-  "id": "2950401",
-  "name": "IEC 60904-5:2011+AMD1:2022 CSV",
-  "title": "Photovoltaic devices - Part 5: Determination of the equivalent cell temperature (ECT) of photovoltaic (PV) devices by the open-circuit voltage method",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2011,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2950401"
- },
- {
-  "id": "2898801",
-  "name": "IEC 62108:2022",
-  "title": "Concentrator photovoltaic (CPV) modules and assemblies - Design qualification and type approval",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2022-10-18",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2898801"
- },
- {
-  "id": "2898901",
-  "name": "IEC 62108:2022 RLV",
-  "title": "Concentrator photovoltaic (CPV) modules and assemblies - Design qualification and type approval",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2022-10-18",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2898901"
- },
- {
-  "id": "2909501",
-  "name": "IEC 62759-1:2022",
-  "title": "Photovoltaic (PV) modules - Transportation testing - Part 1: Transportation and shipping of module package units",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2022-10-18",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2909501"
- },
- {
-  "id": "2909601",
-  "name": "IEC 62759-1:2022 CMV",
-  "title": "Photovoltaic (PV) modules - Transportation testing - Part 1: Transportation and shipping of module package units",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2022-10-18",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2909601"
  },
  {
   "id": "2833301",
@@ -2430,6 +2385,81 @@
   "url": "https://elstandard.se/standard/2869501"
  },
  {
+  "id": "2898801",
+  "name": "IEC 62108:2022",
+  "title": "Concentrator photovoltaic (CPV) modules and assemblies - Design qualification and type approval",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2022-10-18",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2898801"
+ },
+ {
+  "id": "2898901",
+  "name": "IEC 62108:2022 RLV",
+  "title": "Concentrator photovoltaic (CPV) modules and assemblies - Design qualification and type approval",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2022-10-18",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2898901"
+ },
+ {
+  "id": "2909501",
+  "name": "IEC 62759-1:2022",
+  "title": "Photovoltaic (PV) modules - Transportation testing - Part 1: Transportation and shipping of module package units",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2022-10-18",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2909501"
+ },
+ {
+  "id": "2909601",
+  "name": "IEC 62759-1:2022 CMV",
+  "title": "Photovoltaic (PV) modules - Transportation testing - Part 1: Transportation and shipping of module package units",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2022-10-18",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2909601"
+ },
+ {
+  "id": "2950401",
+  "name": "IEC 60904-5:2011+AMD1:2022 CSV",
+  "title": "Photovoltaic devices - Part 5: Determination of the equivalent cell temperature (ECT) of photovoltaic (PV) devices by the open-circuit voltage method",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2011,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2950401"
+ },
+ {
   "id": "3292101",
   "name": "IEC 62788-7-3:2022/A1:2024",
   "title": "Measurement procedures for materials used in photovoltaic modules - Part 7-3: Accelerated stress tests - Methods of abrasion of PV module external surfaces",
@@ -2445,9 +2475,9 @@
   "url": "https://elstandard.se/standard/3292101"
  },
  {
-  "id": "2959301",
-  "name": "IEC/TS 63397:2022",
-  "title": "Photovoltaic (PV) modules - Qualifying guidelines for increased hail resistance",
+  "id": "2845101",
+  "name": "IEC/TS 63349-2:2022",
+  "title": "Photovoltaic direct-driven appliance controllers - Part 2: Operation modes and graphic display",
   "prefix": "IEC/TS",
   "doc_type": "TS",
   "status": "publicerad",
@@ -2457,7 +2487,67 @@
   "annulment_date": null,
   "pub_year": 2022,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/2959301"
+  "url": "https://elstandard.se/standard/2845101"
+ },
+ {
+  "id": "2867401",
+  "name": "IEC/TS 62257-7-2:2022",
+  "title": "Renewable energy and hybrid systems for rural electrification - Part 7-2: Generator set - Off-grid wind turbines",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2867401"
+ },
+ {
+  "id": "2868701",
+  "name": "IEC/TS 63109:2022",
+  "title": "Photovoltaic (PV) modules and cells - Measurement of diode ideality factor by quantitative analysis of electroluminescence images",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2868701"
+ },
+ {
+  "id": "2869801",
+  "name": "IEC/TS 62804-2:2022",
+  "title": "Photovoltaic (PV) modules - Test methods for the detection of potential-induced degradation - Part 2: Thin-film",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2869801"
+ },
+ {
+  "id": "2870001",
+  "name": "IEC/TS 63106-2:2022",
+  "title": "Simulators used for testing of photovoltaic power conversion equipment - Recommendations - Part 2: DC power simulators",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2870001"
  },
  {
   "id": "2908301",
@@ -2550,9 +2640,9 @@
   "url": "https://elstandard.se/standard/2943101"
  },
  {
-  "id": "2845101",
-  "name": "IEC/TS 63349-2:2022",
-  "title": "Photovoltaic direct-driven appliance controllers - Part 2: Operation modes and graphic display",
+  "id": "2959301",
+  "name": "IEC/TS 63397:2022",
+  "title": "Photovoltaic (PV) modules - Qualifying guidelines for increased hail resistance",
   "prefix": "IEC/TS",
   "doc_type": "TS",
   "status": "publicerad",
@@ -2562,82 +2652,7 @@
   "annulment_date": null,
   "pub_year": 2022,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/2845101"
- },
- {
-  "id": "2867401",
-  "name": "IEC/TS 62257-7-2:2022",
-  "title": "Renewable energy and hybrid systems for rural electrification - Part 7-2: Generator set - Off-grid wind turbines",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2867401"
- },
- {
-  "id": "2868701",
-  "name": "IEC/TS 63109:2022",
-  "title": "Photovoltaic (PV) modules and cells - Measurement of diode ideality factor by quantitative analysis of electroluminescence images",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2868701"
- },
- {
-  "id": "2869801",
-  "name": "IEC/TS 62804-2:2022",
-  "title": "Photovoltaic (PV) modules - Test methods for the detection of potential-induced degradation - Part 2: Thin-film",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2869801"
- },
- {
-  "id": "2870001",
-  "name": "IEC/TS 63106-2:2022",
-  "title": "Simulators used for testing of photovoltaic power conversion equipment - Recommendations - Part 2: DC power simulators",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2870001"
- },
- {
-  "id": "2801301",
-  "name": "IEC 60891:2021",
-  "title": "Photovoltaic devices - Procedures for temperature and irradiance corrections to measured I-V characteristics",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2022-02-15",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2801301"
+  "url": "https://elstandard.se/standard/2959301"
  },
  {
   "id": "2596001",
@@ -2683,36 +2698,6 @@
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2599101"
- },
- {
-  "id": "2770001",
-  "name": "IEC 61724-1:2021",
-  "title": "Photovoltaic system performance - Part 1: Monitoring",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2021-11-16",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2770001"
- },
- {
-  "id": "2770101",
-  "name": "IEC 61724-1:2021 RLV",
-  "title": "Photovoltaic system performance - Part 1: Monitoring",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2021-11-16",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2770101"
  },
  {
   "id": "2604501",
@@ -2865,49 +2850,19 @@
   "url": "https://elstandard.se/standard/2605501"
  },
  {
-  "id": "2621601",
-  "name": "IEC 62920:2017+AMD1:2021 CSV",
-  "title": "Photovoltaic power generating systems - EMC requirements and test methods for power conversion equipment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2621601"
- },
- {
-  "id": "2759801",
-  "name": "IEC 63112:2021",
-  "title": "Photovoltaic (PV) arrays - Earth fault protection equipment - Safety and safety-related functionality",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2022-02-15",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2759801"
- },
- {
-  "id": "3330001",
-  "name": "IEC 60891:2021/C1:2024",
-  "title": "Photovoltaic devices - Procedures for temperature and irradiance corrections to measured I-V characteristics",
+  "id": "2746701",
+  "name": "IEC 61215-1:2021/C1:2021",
+  "title": "Terrestrial photovoltaic (PV) modules - Design qualification and type approval - Part 1: Test requirements",
   "prefix": "IEC",
   "doc_type": "Corrigendum",
   "status": "publicerad",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
-  "determination_date": "2024-12-17",
+  "determination_date": "2021-09-21",
   "annulment_date": null,
-  "pub_year": 2022,
+  "pub_year": 2021,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/3330001"
+  "url": "https://elstandard.se/standard/2746701"
  },
  {
   "id": "2869001",
@@ -2955,19 +2910,19 @@
   "url": "https://elstandard.se/standard/2869401"
  },
  {
-  "id": "2746701",
-  "name": "IEC 61215-1:2021/C1:2021",
-  "title": "Terrestrial photovoltaic (PV) modules - Design qualification and type approval - Part 1: Test requirements",
+  "id": "3330001",
+  "name": "IEC 60891:2021/C1:2024",
+  "title": "Photovoltaic devices - Procedures for temperature and irradiance corrections to measured I-V characteristics",
   "prefix": "IEC",
   "doc_type": "Corrigendum",
   "status": "publicerad",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
-  "determination_date": "2021-09-21",
+  "determination_date": "2024-12-17",
   "annulment_date": null,
-  "pub_year": 2021,
+  "pub_year": 2022,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/2746701"
+  "url": "https://elstandard.se/standard/3330001"
  },
  {
   "id": "2603501",
@@ -2985,21 +2940,6 @@
   "url": "https://elstandard.se/standard/2603501"
  },
  {
-  "id": "2780301",
-  "name": "IEC/TS 63163:2021",
-  "title": "Terrestrial photovoltaic (PV) modules for consumer products - Design qualification and type approval",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2780301"
- },
- {
   "id": "2815701",
   "name": "IEC/TS 63217:2021",
   "title": "Utility-interconnected photovoltaic inverters - Test procedure for over voltage ride-through measurements",
@@ -3013,21 +2953,6 @@
   "pub_year": 2021,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2815701"
- },
- {
-  "id": "2596501",
-  "name": "IEC/TS 63156:2021",
-  "title": "Photovoltaic systems - Power conversion equipment performance - Energy evaluation method",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2596501"
  },
  {
   "id": "2830001",
@@ -3073,6 +2998,51 @@
   "pub_year": 2021,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2635001"
+ },
+ {
+  "id": "2780301",
+  "name": "IEC/TS 63163:2021",
+  "title": "Terrestrial photovoltaic (PV) modules for consumer products - Design qualification and type approval",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2780301"
+ },
+ {
+  "id": "2596501",
+  "name": "IEC/TS 63156:2021",
+  "title": "Photovoltaic systems - Power conversion equipment performance - Energy evaluation method",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2596501"
+ },
+ {
+  "id": "2225301",
+  "name": "IEC 62788-1-7:2020",
+  "title": "Measurement procedures for materials used in photovoltaic modules - Part 1-7: Encapsulants - Test procedure of optical durability",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2020-12-15",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2225301"
  },
  {
   "id": "2239001",
@@ -3330,21 +3300,6 @@
   "url": "https://elstandard.se/standard/2213501"
  },
  {
-  "id": "2225301",
-  "name": "IEC 62788-1-7:2020",
-  "title": "Measurement procedures for materials used in photovoltaic modules - Part 1-7: Encapsulants - Test procedure of optical durability",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2020-12-15",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2225301"
- },
- {
   "id": "2843301",
   "name": "IEC 62788-5-1:2020/A1:2022",
   "title": "Measurement procedures for materials used in photovoltaic modules - Part 5-1: Edge seals - Suggested test methods for use with edge seal materials",
@@ -3555,6 +3510,21 @@
   "url": "https://elstandard.se/standard/2062801"
  },
  {
+  "id": "2094401",
+  "name": "IEC 62892:2019",
+  "title": "Extended thermal cycling of PV modules - Test procedure",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2020-01-27",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2094401"
+ },
+ {
   "id": "2169801",
   "name": "IEC 60904-4:2019",
   "title": "Photovoltaic devices - Part 4: Reference solar devices - Procedures for establishing calibration traceability",
@@ -3645,21 +3615,6 @@
   "url": "https://elstandard.se/standard/2140001"
  },
  {
-  "id": "2094401",
-  "name": "IEC 62892:2019",
-  "title": "Extended thermal cycling of PV modules - Test procedure",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2020-01-27",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2094401"
- },
- {
   "id": "2284201",
   "name": "IEC 60904-4:2019/C1:2020",
   "title": "Photovoltaic devices - Part 4: Reference solar devices - Procedures for establishing calibration traceability",
@@ -3720,6 +3675,21 @@
   "url": "https://elstandard.se/standard/2055701"
  },
  {
+  "id": "2097401",
+  "name": "IEC/TS 63019:2019",
+  "title": "Information model for availability of photovoltaic (PV) power systems",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2019,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2097401"
+ },
+ {
   "id": "2173801",
   "name": "IEC/TS 63157:2019",
   "title": "Photovoltaic systems - Guidelines for effective quality assurance of power conversion equipment",
@@ -3763,36 +3733,6 @@
   "pub_year": 2019,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2150001"
- },
- {
-  "id": "2097401",
-  "name": "IEC/TS 63019:2019",
-  "title": "Information model for availability of photovoltaic (PV) power systems",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2097401"
- },
- {
-  "id": "2110501",
-  "name": "IEC/TS 62257-7-4:2019",
-  "title": "Recommendations for renewable energy and hybrid systems for rural electrification - Part 7-4: Generators - Integration of solar with other forms of power generation within hybrid power systems",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2110501"
  },
  {
   "id": "1997401",
@@ -3855,36 +3795,6 @@
   "url": "https://elstandard.se/standard/1999401"
  },
  {
-  "id": "1999601",
-  "name": "IEC/TS 62738:2018",
-  "title": "Ground-mounted photovoltaic power plants - Design guidelines and recommendations",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1999601"
- },
- {
-  "id": "2002601",
-  "name": "IEC/TS 60904-13:2018",
-  "title": "Photovoltaic devices - Part 13: Electroluminescence of photovoltaic modules",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2002601"
- },
- {
   "id": "1942601",
   "name": "IEC/TS 62989:2018",
   "title": "Primary optics for concentrator photovoltaic systems",
@@ -3915,79 +3825,34 @@
   "url": "https://elstandard.se/standard/1949301"
  },
  {
-  "id": "1783101",
-  "name": "IEC 62788-1-6:2017",
-  "title": "Measurement procedures for materials used in photovoltaic modules - Part 1-6: Encapsulants - Test methods for determining the degree of cure in Ethylene-Vinyl Acetate",
-  "prefix": "IEC",
-  "doc_type": "Standard",
+  "id": "1999601",
+  "name": "IEC/TS 62738:2018",
+  "title": "Ground-mounted photovoltaic power plants - Design guidelines and recommendations",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
   "status": "publicerad",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
-  "determination_date": "2017-11-22",
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1783101"
- },
- {
-  "id": "1789101",
-  "name": "IEC 62670-3:2017",
-  "title": "Photovoltaic concentrators (CPV) - Performance testing - Part 3: Performance measurements and power rating",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2017-11-22",
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1789101"
- },
- {
-  "id": "1832601",
-  "name": "IEC 60904-1-1:2017",
-  "title": "Photovoltaic devices - Part 1-1: Measurement of current-voltage characteristics of multi-junction photovoltaic (PV) devices",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2018-05-15",
+  "determination_date": null,
   "annulment_date": null,
   "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1832601"
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1999601"
  },
  {
-  "id": "1832701",
-  "name": "IEC 60904-8-1:2017",
-  "title": "Photovoltaic devices - Part 8-1: Measurement of spectral responsivity of multi-junction photovoltaic (PV) devices",
-  "prefix": "IEC",
-  "doc_type": "Standard",
+  "id": "2002601",
+  "name": "IEC/TS 60904-13:2018",
+  "title": "Photovoltaic devices - Part 13: Electroluminescence of photovoltaic modules",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
   "status": "publicerad",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
-  "determination_date": "2018-05-15",
+  "determination_date": null,
   "annulment_date": null,
   "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1832701"
- },
- {
-  "id": "1861401",
-  "name": "IEC 62920:2017",
-  "title": "Photovoltaic power generating systems - EMC requirements and test methods for power conversion equipment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2017-11-22",
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1861401"
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2002601"
  },
  {
   "id": "1863501",
@@ -4065,6 +3930,66 @@
   "url": "https://elstandard.se/standard/1887001"
  },
  {
+  "id": "1783101",
+  "name": "IEC 62788-1-6:2017",
+  "title": "Measurement procedures for materials used in photovoltaic modules - Part 1-6: Encapsulants - Test methods for determining the degree of cure in Ethylene-Vinyl Acetate",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2017-11-22",
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1783101"
+ },
+ {
+  "id": "1789101",
+  "name": "IEC 62670-3:2017",
+  "title": "Photovoltaic concentrators (CPV) - Performance testing - Part 3: Performance measurements and power rating",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2017-11-22",
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1789101"
+ },
+ {
+  "id": "1832601",
+  "name": "IEC 60904-1-1:2017",
+  "title": "Photovoltaic devices - Part 1-1: Measurement of current-voltage characteristics of multi-junction photovoltaic (PV) devices",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2018-05-15",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1832601"
+ },
+ {
+  "id": "1832701",
+  "name": "IEC 60904-8-1:2017",
+  "title": "Photovoltaic devices - Part 8-1: Measurement of spectral responsivity of multi-junction photovoltaic (PV) devices",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2018-05-15",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1832701"
+ },
+ {
   "id": "2240701",
   "name": "IEC 62788-1-6:2017/A1:2020",
   "title": "Measurement procedures for materials used in photovoltaic modules - Part 1-6: Encapsulants - Test methods for determining the degree of cure in Ethylene-Vinyl Acetate",
@@ -4078,36 +4003,6 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2240701"
- },
- {
-  "id": "2621501",
-  "name": "IEC 62920:2017/A1:2021",
-  "title": "Photovoltaic power generating systems - EMC requirements and test methods for power conversion equipment",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2021-12-14",
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2621501"
- },
- {
-  "id": "1816101",
-  "name": "IEC/TS 62916:2017",
-  "title": "Photovoltaic modules - Bypass diode electrostatic discharge susceptibility testing",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1816101"
  },
  {
   "id": "1845001",
@@ -4183,6 +4078,21 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1886301"
+ },
+ {
+  "id": "1816101",
+  "name": "IEC/TS 62916:2017",
+  "title": "Photovoltaic modules - Bypass diode electrostatic discharge susceptibility testing",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1816101"
  },
  {
   "id": "1867301",
@@ -4305,21 +4215,6 @@
   "url": "https://elstandard.se/standard/3829301"
  },
  {
-  "id": "2286901",
-  "name": "IEC 62788-1-4:2016/A1:2020",
-  "title": "Measurement procedures for materials used in photovoltaic modules - Part 1-4: Encapsulants - Measurement of optical transmittance and calculation of the solar-weighted photon transmittance, yellowness index, and UV cut-off wavelength",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2021-01-26",
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2286901"
- },
- {
   "id": "1861101",
   "name": "IEC 62788-1-5:2016/C1:2017",
   "title": "Measurement procedures for materials used in photovoltaic modules - Part 1-5: Encapsulants - Measurement of change in linear dimensions of sheet encapsulation material resulting from applied thermal conditions",
@@ -4333,6 +4228,21 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1861101"
+ },
+ {
+  "id": "2286901",
+  "name": "IEC 62788-1-4:2016/A1:2020",
+  "title": "Measurement procedures for materials used in photovoltaic modules - Part 1-4: Encapsulants - Measurement of optical transmittance and calculation of the solar-weighted photon transmittance, yellowness index, and UV cut-off wavelength",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2021-01-26",
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2286901"
  },
  {
   "id": "1997301",
@@ -4363,21 +4273,6 @@
   "pub_year": 2016,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1656601"
- },
- {
-  "id": "1704801",
-  "name": "IEC/TS 62257-9-5:2016 RLV",
-  "title": "Recommendations for renewable energy and hybrid systems for rural electrification - Part 9-5: Integrated systems - Selection of stand-alone lighting kits for rural electrification",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2016,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1704801"
  },
  {
   "id": "1709101",
@@ -4560,19 +4455,49 @@
   "url": "https://elstandard.se/standard/1625601"
  },
  {
-  "id": "1735201",
-  "name": "IEC/TS 62257-1:2015",
-  "title": "Recommendations for renewable energy and hybrid systems for rural electrification - Part 1: General introduction to IEC 62257 series and rural electrification",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
+  "id": "1476001",
+  "name": "IEC 62852:2014",
+  "title": "Connectors for DC-application in photovoltaic systems - Safety requirements and tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2019-03-12",
+  "annulment_date": null,
+  "pub_year": 2019,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1476001"
+ },
+ {
+  "id": "1498801",
+  "name": "IEC 62894:2014",
+  "title": "Photovoltaic inverters - Data sheet and name plate",
+  "prefix": "IEC",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
   "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2015,
+  "pub_year": 2014,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/1735201"
+  "url": "https://elstandard.se/standard/1498801"
+ },
+ {
+  "id": "1434701",
+  "name": "IEC 62817:2014",
+  "title": "Photovoltaic systems - Design qualification of solar trackers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2015-11-17",
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1434701"
  },
  {
   "id": "1368101",
@@ -4603,51 +4528,6 @@
   "pub_year": 2015,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1394501"
- },
- {
-  "id": "1434701",
-  "name": "IEC 62817:2014",
-  "title": "Photovoltaic systems - Design qualification of solar trackers",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2015-11-17",
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1434701"
- },
- {
-  "id": "1476001",
-  "name": "IEC 62852:2014",
-  "title": "Connectors for DC-application in photovoltaic systems - Safety requirements and tests",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2019-03-12",
-  "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1476001"
- },
- {
-  "id": "1498801",
-  "name": "IEC 62894:2014",
-  "title": "Photovoltaic inverters - Data sheet and name plate",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1498801"
  },
  {
   "id": "1863401",
@@ -4703,10 +4583,10 @@
   "status": "publicerad",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
-  "determination_date": null,
+  "determination_date": "2026-12-14",
   "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": false,
+  "pub_year": 2015,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3829201"
  },
  {
@@ -4770,36 +4650,6 @@
   "url": "https://elstandard.se/standard/1396101"
  },
  {
-  "id": "958401",
-  "name": "IEC 62109-2:2011",
-  "title": "Safety of power converters for use in photovoltaic power systems - Part 2: Particular requirements for inverters",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2012-02-14",
-  "annulment_date": null,
-  "pub_year": 2012,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/958401"
- },
- {
-  "id": "967501",
-  "name": "IEC 62253:2011",
-  "title": "Photovaltaic pumping systems - Design qualification and performance measurements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2012-02-14",
-  "annulment_date": null,
-  "pub_year": 2012,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/967501"
- },
- {
   "id": "920201",
   "name": "IEC 61853-1:2011",
   "title": "Photovoltaic (PV) module performance testing and energy rating - Part 1: Irradiance and temperature performance measurements and power rating",
@@ -4828,6 +4678,36 @@
   "pub_year": 2012,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/922501"
+ },
+ {
+  "id": "958401",
+  "name": "IEC 62109-2:2011",
+  "title": "Safety of power converters for use in photovoltaic power systems - Part 2: Particular requirements for inverters",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2012-02-14",
+  "annulment_date": null,
+  "pub_year": 2012,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/958401"
+ },
+ {
+  "id": "967501",
+  "name": "IEC 62253:2011",
+  "title": "Photovaltaic pumping systems - Design qualification and performance measurements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2012-02-14",
+  "annulment_date": null,
+  "pub_year": 2012,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/967501"
  },
  {
   "id": "2953401",
@@ -4873,36 +4753,6 @@
   "pub_year": 2011,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/904101"
- },
- {
-  "id": "864701",
-  "name": "IEC/TS 62257-7-1:2010",
-  "title": "Recommendations for small renewable energy and hybrid systems for rural electrification - Part 7-1: Generators - Photovoltaic generators",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2010,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/864701"
- },
- {
-  "id": "681201",
-  "name": "IEC 62124:2004",
-  "title": "Photovoltaic (PV) stand alone systems - Design verification",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2005-06-14",
-  "annulment_date": null,
-  "pub_year": 2005,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/681201"
  },
  {
   "id": "2121101",
@@ -5010,6 +4860,21 @@
   "url": "https://elstandard.se/standard/3757601"
  },
  {
+  "id": "2621601",
+  "name": "IEC 62920:2017+AMD1:2021 CSV",
+  "title": "Photovoltaic power generating systems - EMC requirements and test methods for power conversion equipment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2621601"
+ },
+ {
   "id": "2251001",
   "name": "IEC/TS 62257-9-8:2020",
   "title": "Renewable energy and hybrid systems for rural electrification - Part 9-8: Integrated systems - Quality standards for stand-alone renewable energy products with power ratings less than or equal to 350 W",
@@ -5055,6 +4920,21 @@
   "url": "https://elstandard.se/standard/2055601"
  },
  {
+  "id": "2110501",
+  "name": "IEC/TS 62257-7-4:2019",
+  "title": "Recommendations for renewable energy and hybrid systems for rural electrification - Part 7-4: Generators - Integration of solar with other forms of power generation within hybrid power systems",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2019,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2110501"
+ },
+ {
   "id": "2152301",
   "name": "IEC/TS 62257-9-7:2019",
   "title": "Renewable energy and hybrid systems for rural electrification - Part 9-7: Recommendations for selection of inverters",
@@ -5083,6 +4963,21 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1971601"
+ },
+ {
+  "id": "1962801",
+  "name": "IEC/TS 62257-8-1:2018",
+  "title": "Recommendations for small renewable energy and hybrid systems for rural electrification - Part 8-1: Selection of batteries and battery management systems for stand-alone electrification systems - Specific case of automotive flooded lead-acid batteries available in developing countries",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1962801"
  },
  {
   "id": "1967501",
@@ -5128,21 +5023,6 @@
   "pub_year": 2018,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1986401"
- },
- {
-  "id": "1962801",
-  "name": "IEC/TS 62257-8-1:2018",
-  "title": "Recommendations for small renewable energy and hybrid systems for rural electrification - Part 8-1: Selection of batteries and battery management systems for stand-alone electrification systems - Specific case of automotive flooded lead-acid batteries available in developing countries",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1962801"
  },
  {
   "id": "1895401",
@@ -5280,6 +5160,21 @@
   "url": "https://elstandard.se/standard/1777201"
  },
  {
+  "id": "1861401",
+  "name": "IEC 62920:2017",
+  "title": "Photovoltaic power generating systems - EMC requirements and test methods for power conversion equipment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2017-11-22",
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1861401"
+ },
+ {
   "id": "1800801",
   "name": "IEC 61724-1:2017",
   "title": "Photovoltaic system performance - Part 1: Monitoring",
@@ -5293,6 +5188,21 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1800801"
+ },
+ {
+  "id": "2621501",
+  "name": "IEC 62920:2017/A1:2021",
+  "title": "Photovoltaic power generating systems - EMC requirements and test methods for power conversion equipment",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2021-12-14",
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2621501"
  },
  {
   "id": "1869601",
@@ -5409,7 +5319,7 @@
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
   "determination_date": "2018-06-12",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1718601"
@@ -5424,7 +5334,7 @@
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
   "determination_date": "2018-06-12",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1718701"
@@ -5550,21 +5460,6 @@
   "url": "https://elstandard.se/standard/1942101"
  },
  {
-  "id": "1636501",
-  "name": "IEC/TS 62941:2016",
-  "title": "Terrestrial photovoltaic (PV) modules - Guidelines for increased confidence in PV module design qualification and type approval",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2016,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1636501"
- },
- {
   "id": "1704701",
   "name": "IEC/TS 62257-9-5:2016",
   "title": "Recommendations for renewable energy and hybrid systems for rural electrification - Part 9-5: Integrated systems - Selection of stand-alone lighting kits for rural electrification",
@@ -5580,6 +5475,21 @@
   "url": "https://elstandard.se/standard/1704701"
  },
  {
+  "id": "1704801",
+  "name": "IEC/TS 62257-9-5:2016 RLV",
+  "title": "Recommendations for renewable energy and hybrid systems for rural electrification - Part 9-5: Integrated systems - Selection of stand-alone lighting kits for rural electrification",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2016,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1704801"
+ },
+ {
   "id": "1736401",
   "name": "IEC/TS 61724-2:2016",
   "title": "Photovoltaic system performance - Part 2: Capacity evaluation method",
@@ -5593,6 +5503,21 @@
   "pub_year": 2016,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1736401"
+ },
+ {
+  "id": "1636501",
+  "name": "IEC/TS 62941:2016",
+  "title": "Terrestrial photovoltaic (PV) modules - Guidelines for increased confidence in PV module design qualification and type approval",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2016,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1636501"
  },
  {
   "id": "1766201",
@@ -5640,21 +5565,6 @@
   "url": "https://elstandard.se/standard/1564701"
  },
  {
-  "id": "1571801",
-  "name": "IEC 62759-1:2015",
-  "title": "Photovoltaic (PV) modules - Transportation testing - Part 1: Transportation and shipping of module package units",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2016-04-12",
-  "annulment_date": "2025-08-10",
-  "pub_year": 2016,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1571801"
- },
- {
   "id": "1701801",
   "name": "IEC 60904-2:2015 RLV",
   "title": "Photovoltaic devices - Part 2: Requirements for reference solar devices",
@@ -5668,6 +5578,21 @@
   "pub_year": 2015,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1701801"
+ },
+ {
+  "id": "1571801",
+  "name": "IEC 62759-1:2015",
+  "title": "Photovoltaic (PV) modules - Transportation testing - Part 1: Transportation and shipping of module package units",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2016-04-12",
+  "annulment_date": "2025-08-10",
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1571801"
  },
  {
   "id": "1507701",
@@ -5700,6 +5625,36 @@
   "url": "https://elstandard.se/standard/1580901"
  },
  {
+  "id": "1735201",
+  "name": "IEC/TS 62257-1:2015",
+  "title": "Recommendations for renewable energy and hybrid systems for rural electrification - Part 1: General introduction to IEC 62257 series and rural electrification",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1735201"
+ },
+ {
+  "id": "1625401",
+  "name": "IEC/TS 62257-4:2015",
+  "title": "Recommendations for small renewable energy and hybrid systems for rural electrification - Part 4: System selection and design",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1625401"
+ },
+ {
   "id": "1604801",
   "name": "IEC/TS 62910:2015",
   "title": "Utility-interconnected photovoltaic inverters - Test procedure for low voltage ride-through measurements",
@@ -5728,21 +5683,6 @@
   "pub_year": 2015,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1605701"
- },
- {
-  "id": "1625401",
-  "name": "IEC/TS 62257-4:2015",
-  "title": "Recommendations for small renewable energy and hybrid systems for rural electrification - Part 4: System selection and design",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1625401"
  },
  {
   "id": "1494101",
@@ -6060,6 +6000,21 @@
   "url": "https://elstandard.se/standard/72101"
  },
  {
+  "id": "864701",
+  "name": "IEC/TS 62257-7-1:2010",
+  "title": "Recommendations for small renewable energy and hybrid systems for rural electrification - Part 7-1: Generators - Photovoltaic generators",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2010,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/864701"
+ },
+ {
   "id": "250801",
   "name": "SS-EN 60904-7, utg 2:2009",
   "title": "Solceller - Del 7: Beräkning av spektral missanpassning introducerad vid provning",
@@ -6073,21 +6028,6 @@
   "pub_year": 2009,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/250801"
- },
- {
-  "id": "72001",
-  "name": "IEC 60904-4:2009",
-  "title": "Photovoltaic devices - Part 4: Reference solar devices - Procedures for establishing calibration traceability",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2010-01-24",
-  "annulment_date": "2022-12-16",
-  "pub_year": 2010,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/72001"
  },
  {
   "id": "386501",
@@ -6105,21 +6045,6 @@
   "url": "https://elstandard.se/standard/386501"
  },
  {
-  "id": "212001",
-  "name": "IEC 60904-10:2009",
-  "title": "Photovoltaic devices - Part 10: Methods of linearity measurement",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2010-08-22",
-  "annulment_date": "2023-10-22",
-  "pub_year": 2010,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/212001"
- },
- {
   "id": "114301",
   "name": "IEC 60891:2009",
   "title": "Photovoltaic devices - Procedures for temperature and irradiance corrections to measured I-V characteristics",
@@ -6133,6 +6058,36 @@
   "pub_year": 2010,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/114301"
+ },
+ {
+  "id": "72001",
+  "name": "IEC 60904-4:2009",
+  "title": "Photovoltaic devices - Part 4: Reference solar devices - Procedures for establishing calibration traceability",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2010-01-24",
+  "annulment_date": "2022-12-16",
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/72001"
+ },
+ {
+  "id": "212001",
+  "name": "IEC 60904-10:2009",
+  "title": "Photovoltaic devices - Part 10: Methods of linearity measurement",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2010-08-22",
+  "annulment_date": "2023-10-22",
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/212001"
  },
  {
   "id": "358401",
@@ -6195,19 +6150,19 @@
   "url": "https://elstandard.se/standard/451601"
  },
  {
-  "id": "250701",
-  "name": "IEC 60904-7:2008",
-  "title": "Photovoltaic devices - Part 7: Computation of the spectral mismatch correction for measurements of photovoltaic devices",
+  "id": "931901",
+  "name": "IEC 62116:2008",
+  "title": "Test procedure of islanding prevention measures for utility-interconnected photovoltaic inverters",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
-  "determination_date": "2009-08-23",
-  "annulment_date": "2022-09-23",
-  "pub_year": 2009,
+  "determination_date": "2011-12-06",
+  "annulment_date": "2017-04-01",
+  "pub_year": 2011,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/250701"
+  "url": "https://elstandard.se/standard/931901"
  },
  {
   "id": "358301",
@@ -6225,6 +6180,21 @@
   "url": "https://elstandard.se/standard/358301"
  },
  {
+  "id": "250701",
+  "name": "IEC 60904-7:2008",
+  "title": "Photovoltaic devices - Part 7: Computation of the spectral mismatch correction for measurements of photovoltaic devices",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2009-08-23",
+  "annulment_date": "2022-09-23",
+  "pub_year": 2009,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/250701"
+ },
+ {
   "id": "429401",
   "name": "IEC 60904-3:2008",
   "title": "Photovoltaic devices - Part 3: Measurement principles for terrestrial photovoltaic (PV) solar devices with reference spectral irradiance data",
@@ -6238,21 +6208,6 @@
   "pub_year": 2008,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/429401"
- },
- {
-  "id": "931901",
-  "name": "IEC 62116:2008",
-  "title": "Test procedure of islanding prevention measures for utility-interconnected photovoltaic inverters",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2011-12-06",
-  "annulment_date": "2017-04-01",
-  "pub_year": 2011,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/931901"
  },
  {
   "id": "1243401",
@@ -6330,21 +6285,6 @@
   "url": "https://elstandard.se/standard/525001"
  },
  {
-  "id": "543801",
-  "name": "SS-EN 61730-2, utg 1:2007",
-  "title": "Solceller - Säkerhetsfordringar på solcellsmoduler - Del 2: Provning",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2007-08-12",
-  "annulment_date": "2021-04-26",
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/543801"
- },
- {
   "id": "543601",
   "name": "SS-EN 61730-1, utg 1:2007",
   "title": "Solceller - Säkerhetsfordringar på solcellsmoduler - Del 1: Utförande",
@@ -6360,6 +6300,21 @@
   "url": "https://elstandard.se/standard/543601"
  },
  {
+  "id": "543801",
+  "name": "SS-EN 61730-2, utg 1:2007",
+  "title": "Solceller - Säkerhetsfordringar på solcellsmoduler - Del 2: Provning",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2007-08-12",
+  "annulment_date": "2021-04-26",
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/543801"
+ },
+ {
   "id": "551701",
   "name": "SS-EN 60904-1, utg 2:2007",
   "title": "Solceller - Del 1: Bestämning av förhållandet mellan ström och spänning",
@@ -6373,6 +6328,21 @@
   "pub_year": 2007,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/551701"
+ },
+ {
+  "id": "524901",
+  "name": "IEC 60904-2:2007",
+  "title": "Photovoltaic devices - Part 2: Requirements for reference solar devices",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2007-10-21",
+  "annulment_date": "2018-02-26",
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/524901"
  },
  {
   "id": "429601",
@@ -6403,21 +6373,6 @@
   "pub_year": 2008,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/451501"
- },
- {
-  "id": "524901",
-  "name": "IEC 60904-2:2007",
-  "title": "Photovoltaic devices - Part 2: Requirements for reference solar devices",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "2007-10-21",
-  "annulment_date": "2018-02-26",
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/524901"
  },
  {
   "id": "1243901",
@@ -6645,6 +6600,21 @@
   "url": "https://elstandard.se/standard/1243301"
  },
  {
+  "id": "543501",
+  "name": "IEC 61730-1:2004",
+  "title": "Photovoltaic (PV) module safety qualification - Part 1: Requirements for construction",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "2007-08-12",
+  "annulment_date": "2021-04-26",
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/543501"
+ },
+ {
   "id": "543701",
   "name": "IEC 61730-2:2004",
   "title": "Photovoltaic (PV) module safety qualification - Part 2: Requirements for testing",
@@ -6660,19 +6630,19 @@
   "url": "https://elstandard.se/standard/543701"
  },
  {
-  "id": "543501",
-  "name": "IEC 61730-1:2004",
-  "title": "Photovoltaic (PV) module safety qualification - Part 1: Requirements for construction",
+  "id": "681201",
+  "name": "IEC 62124:2004",
+  "title": "Photovoltaic (PV) stand alone systems - Design verification",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
-  "determination_date": "2007-08-12",
-  "annulment_date": "2021-04-26",
-  "pub_year": 2007,
+  "determination_date": "2005-06-14",
+  "annulment_date": null,
+  "pub_year": 2005,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/543501"
+  "url": "https://elstandard.se/standard/681201"
  },
  {
   "id": "997901",
@@ -6810,21 +6780,6 @@
   "url": "https://elstandard.se/standard/884501"
  },
  {
-  "id": "250601",
-  "name": "SS-EN 60904-7, utg 1:1998",
-  "title": "Solceller - Del 7: Beräkning av spektral missanpassning introducerad vid provning",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "1998-12-10",
-  "annulment_date": "2012-02-29",
-  "pub_year": 1998,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/250601"
- },
- {
   "id": "211601",
   "name": "SS-EN 60904-10, utg 1:1998",
   "title": "Solceller - Del 10: Mätning av linearitet",
@@ -6840,19 +6795,19 @@
   "url": "https://elstandard.se/standard/211601"
  },
  {
-  "id": "1223901",
-  "name": "SS-EN 60904-8, utg 1:1998",
-  "title": "Solceller - Del 8: Mätning av spektral känslighet",
+  "id": "250601",
+  "name": "SS-EN 60904-7, utg 1:1998",
+  "title": "Solceller - Del 7: Beräkning av spektral missanpassning introducerad vid provning",
   "prefix": "SS-EN",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
   "determination_date": "1998-12-10",
-  "annulment_date": "2017-06-11",
+  "annulment_date": "2012-02-29",
   "pub_year": 1998,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1223901"
+  "url": "https://elstandard.se/standard/250601"
  },
  {
   "id": "883301",
@@ -6870,19 +6825,19 @@
   "url": "https://elstandard.se/standard/883301"
  },
  {
-  "id": "250501",
-  "name": "IEC 60904-7:1998",
-  "title": "Photovoltaic devices - Part 7: Computation of spectral mismatch error introduced in the testing of a photovoltaic device",
-  "prefix": "IEC",
+  "id": "1223901",
+  "name": "SS-EN 60904-8, utg 1:1998",
+  "title": "Solceller - Del 8: Mätning av spektral känslighet",
+  "prefix": "SS-EN",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
   "determination_date": "1998-12-10",
-  "annulment_date": "2012-02-29",
+  "annulment_date": "2017-06-11",
   "pub_year": 1998,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/250501"
+  "url": "https://elstandard.se/standard/1223901"
  },
  {
   "id": "211501",
@@ -6900,19 +6855,19 @@
   "url": "https://elstandard.se/standard/211501"
  },
  {
-  "id": "1223801",
-  "name": "IEC 60904-8:1998",
-  "title": "Photovoltaic devices - Part 8: Measurement of spectral response of a photovoltaic (PV) device",
+  "id": "250501",
+  "name": "IEC 60904-7:1998",
+  "title": "Photovoltaic devices - Part 7: Computation of spectral mismatch error introduced in the testing of a photovoltaic device",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
   "determination_date": "1998-12-10",
-  "annulment_date": "2017-06-11",
+  "annulment_date": "2012-02-29",
   "pub_year": 1998,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1223801"
+  "url": "https://elstandard.se/standard/250501"
  },
  {
   "id": "883201",
@@ -6943,6 +6898,21 @@
   "pub_year": 1999,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/884001"
+ },
+ {
+  "id": "1223801",
+  "name": "IEC 60904-8:1998",
+  "title": "Photovoltaic devices - Part 8: Measurement of spectral response of a photovoltaic (PV) device",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "1998-12-10",
+  "annulment_date": "2017-06-11",
+  "pub_year": 1998,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1223801"
  },
  {
   "id": "358201",
@@ -7035,21 +7005,6 @@
   "url": "https://elstandard.se/standard/529101"
  },
  {
-  "id": "841101",
-  "name": "IEC 61727:1995",
-  "title": "Photovoltaic (PV) systems - Characteristics of the utility interface",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 82",
-  "committee_intl": "TC 82",
-  "determination_date": "1996-10-24",
-  "annulment_date": "2020-03-17",
-  "pub_year": 1996,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/841101"
- },
- {
   "id": "883601",
   "name": "IEC 61701:1995",
   "title": "Salt mist corrosion testing of photovoltaic (PV) modules",
@@ -7078,6 +7033,21 @@
   "pub_year": 1999,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/884401"
+ },
+ {
+  "id": "841101",
+  "name": "IEC 61727:1995",
+  "title": "Photovoltaic (PV) systems - Characteristics of the utility interface",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 82",
+  "committee_intl": "TC 82",
+  "determination_date": "1996-10-24",
+  "annulment_date": "2020-03-17",
+  "pub_year": 1996,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/841101"
  },
  {
   "id": "114101",
@@ -7245,11 +7215,11 @@
   "url": "https://elstandard.se/standard/187601"
  },
  {
-  "id": "4095801",
+  "id": "4117401",
   "name": null,
   "title": "",
   "prefix": null,
-  "doc_type": "Standard",
+  "doc_type": "TS",
   "status": "new_work_proposal",
   "committee_sek": "TK 82",
   "committee_intl": "TC 82",
@@ -7257,6 +7227,6 @@
   "annulment_date": null,
   "pub_year": null,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/4095801"
+  "url": "https://elstandard.se/standard/4117401"
  }
 ]

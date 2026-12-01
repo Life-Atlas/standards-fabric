@@ -255,21 +255,6 @@
   "url": "https://elstandard.se/standard/2755501"
  },
  {
-  "id": "2248801",
-  "name": "SS-EN IEC 61439-7, utg 1:2020",
-  "title": "Kopplingsutrustningar för högst 1000 V växelspänning eller 1500 V likspänning - Del 7: Särskilda fordringar på utrustning för småbåtshamnar, campingplatser, marknader och laddplatser för elfordon",
-  "prefix": "SS-EN IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 121/SC 121B",
-  "determination_date": "2020-06-09",
-  "annulment_date": "2026-09-05",
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2248801"
- },
- {
   "id": "3791701",
   "name": "SS-EN IEC 62683-2-2, utg 1:2026",
   "title": "Kopplingsutrustning för lågspänning - Produktdata och produktegenskaper för informationsutbyte - Konstruktionsdata - Del 2-2: Byggnadsinformationsmodellering för objekt i kopplingsutrustningar",
@@ -345,21 +330,6 @@
   "url": "https://elstandard.se/standard/2115001"
  },
  {
-  "id": "1517701",
-  "name": "SS-EN 61439-5, utg 2:2015",
-  "title": "Kopplingsutrustningar för högst 1000 V växelspänning eller 1500 V likspänning - Del 5: Särskilda fordringar på kabelskåp och lågspänningsfördelningar i nätstationer",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 17/SC 17D",
-  "determination_date": "2015-02-17",
-  "annulment_date": "2026-09-05",
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1517701"
- },
- {
   "id": "1287401",
   "name": "SS 436 21 31, utg 4:2013",
   "title": "Serviscentraler - Tilläggsfordringar till SS-EN 61439-serien",
@@ -384,7 +354,7 @@
   "committee_sek": "TK 121B",
   "committee_intl": "TC 17/SC 17D",
   "determination_date": "2013-04-11",
-  "annulment_date": null,
+  "annulment_date": "2029-10-30",
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1258801"
@@ -418,21 +388,6 @@
   "pub_year": 2012,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1074401"
- },
- {
-  "id": "1013201",
-  "name": "SS-EN 62208, utg 2:2012",
-  "title": "Tomkapslingar för kopplingsutrustningar för högst 1000 V AC eller 1500 V DC - Allmänna fordringar",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 17/SC 17D",
-  "determination_date": "2012-02-14",
-  "annulment_date": "2026-09-05",
-  "pub_year": 2012,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1013201"
  },
  {
   "id": "167501",
@@ -716,7 +671,7 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2023,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3069901"
  },
  {
@@ -731,7 +686,7 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2023,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3070001"
  },
  {
@@ -746,7 +701,7 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2023,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3070101"
  },
  {
@@ -761,7 +716,7 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2023,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3070201"
  },
  {
@@ -810,21 +765,6 @@
   "url": "https://elstandard.se/standard/2909401"
  },
  {
-  "id": "2912401",
-  "name": "IEC/TR 61439-0:2022",
-  "title": "Low-voltage switchgear and controlgear assemblies - Part 0: Guidance to specifying assemblies",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 121/SC 121B",
-  "determination_date": "2022-10-18",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2912401"
- },
- {
   "id": "2931301",
   "name": "IEC/TR 60890:2022",
   "title": "A method of temperature-rise verification of low-voltage switchgear and controlgear assemblies by calculation",
@@ -853,6 +793,21 @@
   "pub_year": 2022,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2931401"
+ },
+ {
+  "id": "2912401",
+  "name": "IEC/TR 61439-0:2022",
+  "title": "Low-voltage switchgear and controlgear assemblies - Part 0: Guidance to specifying assemblies",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 121/SC 121B",
+  "determination_date": "2022-10-18",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2912401"
  },
  {
   "id": "2230201",
@@ -900,21 +855,6 @@
   "url": "https://elstandard.se/standard/2266801"
  },
  {
-  "id": "3061901",
-  "name": "IEC 61439-1:2020/C2:2023",
-  "title": "Low-voltage switchgear and controlgear assemblies - Part 1: General rules",
-  "prefix": "IEC",
-  "doc_type": "Corrigendum",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 121/SC 121B",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3061901"
- },
- {
   "id": "2818901",
   "name": "IEC 61439-1:2020/C1:2021",
   "title": "Low-voltage switchgear and controlgear assemblies - Part 1: General rules",
@@ -930,6 +870,21 @@
   "url": "https://elstandard.se/standard/2818901"
  },
  {
+  "id": "3061901",
+  "name": "IEC 61439-1:2020/C2:2023",
+  "title": "Low-voltage switchgear and controlgear assemblies - Part 1: General rules",
+  "prefix": "IEC",
+  "doc_type": "Corrigendum",
+  "status": "publicerad",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 121/SC 121B",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3061901"
+ },
+ {
   "id": "3771801",
   "name": "IEC 62683-1:2026",
   "title": "Low-voltage switchgear and controlgear - Product data and properties for information exchange - Part 1: Catalogue data",
@@ -938,7 +893,7 @@
   "status": "publicerad",
   "committee_sek": "TK 121B",
   "committee_intl": "TC 121",
-  "determination_date": null,
+  "determination_date": "2027-01-26",
   "annulment_date": null,
   "pub_year": 2026,
   "is_swedish": true,
@@ -953,7 +908,7 @@
   "status": "publicerad",
   "committee_sek": "TK 121B",
   "committee_intl": "TC 121",
-  "determination_date": null,
+  "determination_date": "2027-01-26",
   "annulment_date": null,
   "pub_year": 2026,
   "is_swedish": true,
@@ -1095,6 +1050,21 @@
   "url": "https://elstandard.se/standard/1052101"
  },
  {
+  "id": "2248801",
+  "name": "SS-EN IEC 61439-7, utg 1:2020",
+  "title": "Kopplingsutrustningar för högst 1000 V växelspänning eller 1500 V likspänning - Del 7: Särskilda fordringar på utrustning för småbåtshamnar, campingplatser, marknader och laddplatser för elfordon",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 121/SC 121B",
+  "determination_date": "2020-06-09",
+  "annulment_date": "2026-09-05",
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2248801"
+ },
+ {
   "id": "2229401",
   "name": "IEC TS 63107:2020",
   "title": "Integration of internal arc-fault mitigation systems in power switchgear and controlgear assemblies (PSC ? Assemblies) according to IEC 61439-2",
@@ -1153,6 +1123,21 @@
   "pub_year": 2015,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1546601"
+ },
+ {
+  "id": "1517701",
+  "name": "SS-EN 61439-5, utg 2:2015",
+  "title": "Kopplingsutrustningar för högst 1000 V växelspänning eller 1500 V likspänning - Del 5: Särskilda fordringar på kabelskåp och lågspänningsfördelningar i nätstationer",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 17/SC 17D",
+  "determination_date": "2015-02-17",
+  "annulment_date": "2026-09-05",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1517701"
  },
  {
   "id": "1433801",
@@ -1275,6 +1260,21 @@
   "url": "https://elstandard.se/standard/1013101"
  },
  {
+  "id": "1013201",
+  "name": "SS-EN 62208, utg 2:2012",
+  "title": "Tomkapslingar för kopplingsutrustningar för högst 1000 V AC eller 1500 V DC - Allmänna fordringar",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 17/SC 17D",
+  "determination_date": "2012-02-14",
+  "annulment_date": "2026-09-05",
+  "pub_year": 2012,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1013201"
+ },
+ {
   "id": "1022301",
   "name": "IEC 61439-3:2012",
   "title": "Low-voltage switchgear and controlgear assemblies - Part 3: Distribution boards intended to be operated by ordinary persons (DBO)",
@@ -1299,7 +1299,7 @@
   "committee_sek": "TK 121B",
   "committee_intl": "TC 17/SC 17D",
   "determination_date": "2013-04-11",
-  "annulment_date": null,
+  "annulment_date": "2029-10-30",
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1112001"

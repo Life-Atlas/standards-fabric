@@ -1,10 +1,10 @@
 [
  {
-  "id": "4104601",
+  "id": "4117301",
   "name": null,
   "title": "",
   "prefix": null,
-  "doc_type": "Standard",
+  "doc_type": "Amendment",
   "status": "remiss",
   "committee_sek": "TK 215",
   "committee_intl": null,
@@ -12,7 +12,7 @@
   "annulment_date": null,
   "pub_year": null,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/4104601"
+  "url": "https://elstandard.se/standard/4117301"
  },
  {
   "id": "4101301",
@@ -795,21 +795,6 @@
   "url": "https://elstandard.se/standard/1599201"
  },
  {
-  "id": "1444501",
-  "name": "SS-EN 50700, utg 1:2014",
-  "title": "Områdesnät (PDAN) för anslutning av fiberoptisk bredbandsservis",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 215",
-  "committee_intl": null,
-  "determination_date": "2014-09-15",
-  "annulment_date": "2026-10-19",
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1444501"
- },
- {
   "id": "1335301",
   "name": "SS-EN 50174-3, utg 2:2013",
   "title": "Fastighetsnät för informationsöverföring - Installation av kablage - Del 3: Planering och genomförande av installation utomhus",
@@ -975,21 +960,6 @@
   "url": "https://elstandard.se/standard/1146401"
  },
  {
-  "id": "3766101",
-  "name": "ISO/IEC 15067-5:2026",
-  "title": "Information technology - Home Electronic System (HES) application model - Part 5: A safety framework and guidelines for control and data communication messages",
-  "prefix": "ISO/IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 215",
-  "committee_intl": "ISO/IEC JTC 1/SC 25",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3766101"
- },
- {
   "id": "3801201",
   "name": "ISO/IEC 14543-4-303:2026",
   "title": "Information technology – Home Electronic System (HES) architecture – Part-4-303 Application protocol for electric vehicle supply equipment (EVSE) chargers and controllers",
@@ -1020,9 +990,9 @@
   "url": "https://elstandard.se/standard/3801301"
  },
  {
-  "id": "3634001",
-  "name": "ISO/IEC 14763-5:2025",
-  "title": "Information technology – Implementation and operation of customer premises cabling –  Part 5: Sustainability",
+  "id": "3766101",
+  "name": "ISO/IEC 15067-5:2026",
+  "title": "Information technology - Home Electronic System (HES) application model - Part 5: A safety framework and guidelines for control and data communication messages",
   "prefix": "ISO/IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -1030,9 +1000,9 @@
   "committee_intl": "ISO/IEC JTC 1/SC 25",
   "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3634001"
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3766101"
  },
  {
   "id": "3657401",
@@ -1080,19 +1050,19 @@
   "url": "https://elstandard.se/standard/3657901"
  },
  {
-  "id": "3681101",
-  "name": "ISO/IEC TS 11801-9903:2025",
-  "title": "Information technology - Generic cabling for customer premises - Part 9903: Matrix modelling of channels and links",
-  "prefix": "ISO/IEC TS",
-  "doc_type": "TS",
+  "id": "3634001",
+  "name": "ISO/IEC 14763-5:2025",
+  "title": "Information technology – Implementation and operation of customer premises cabling –  Part 5: Sustainability",
+  "prefix": "ISO/IEC",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 215",
   "committee_intl": "ISO/IEC JTC 1/SC 25",
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2025,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3681101"
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3634001"
  },
  {
   "id": "3560901",
@@ -1108,6 +1078,66 @@
   "pub_year": 2025,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3560901"
+ },
+ {
+  "id": "3681101",
+  "name": "ISO/IEC TS 11801-9903:2025",
+  "title": "Information technology - Generic cabling for customer premises - Part 9903: Matrix modelling of channels and links",
+  "prefix": "ISO/IEC TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 215",
+  "committee_intl": "ISO/IEC JTC 1/SC 25",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3681101"
+ },
+ {
+  "id": "3104901",
+  "name": "ISO/IEC 14543-5-104:2024",
+  "title": "Information technology - Home Electronic System (HES) architecture - Part 5-104: Intelligent grouping and resource sharing for HES Class 2 and Class 3 - RA server-based smart lock application",
+  "prefix": "ISO/IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 215",
+  "committee_intl": "ISO/IEC JTC 1/SC 25",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3104901"
+ },
+ {
+  "id": "3332601",
+  "name": "ISO/IEC 15045-3-2:2024",
+  "title": "Information technology - Home Electronic System (HES) gateway - Part 3-2: Privacy, security, and safety - Privacy framework",
+  "prefix": "ISO/IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 215",
+  "committee_intl": "ISO/IEC JTC 1/SC 25",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3332601"
+ },
+ {
+  "id": "3545301",
+  "name": "ISO/IEC 15045-3-1:2024",
+  "title": "Information technology – Home Electronic System (HES) gateway – Part 3-1: Privacy, security, and safety – Introduction",
+  "prefix": "ISO/IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 215",
+  "committee_intl": "ISO/IEC JTC 1/SC 25",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3545301"
  },
  {
   "id": "3310701",
@@ -1140,9 +1170,9 @@
   "url": "https://elstandard.se/standard/3310801"
  },
  {
-  "id": "3332601",
-  "name": "ISO/IEC 15045-3-2:2024",
-  "title": "Information technology - Home Electronic System (HES) gateway - Part 3-2: Privacy, security, and safety - Privacy framework",
+  "id": "3811001",
+  "name": "ISO/IEC 15045-4-1:2024",
+  "title": "Information technology – Home Electronic System (HES) gateway – Part 4-1: Structure – Structural class and module requirements",
   "prefix": "ISO/IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -1152,12 +1182,12 @@
   "annulment_date": null,
   "pub_year": 2024,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/3332601"
+  "url": "https://elstandard.se/standard/3811001"
  },
  {
-  "id": "3545301",
-  "name": "ISO/IEC 15045-3-1:2024",
-  "title": "Information technology – Home Electronic System (HES) gateway – Part 3-1: Privacy, security, and safety – Introduction",
+  "id": "3811101",
+  "name": "ISO/IEC 15045-4-2:2024",
+  "title": "Information technology – Home Electronic System (HES) gateway – Part 4-2 : Structure – Simple gateway",
   "prefix": "ISO/IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -1167,7 +1197,7 @@
   "annulment_date": null,
   "pub_year": 2024,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/3545301"
+  "url": "https://elstandard.se/standard/3811101"
  },
  {
   "id": "3243001",
@@ -1228,51 +1258,6 @@
   "pub_year": 2024,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3285201"
- },
- {
-  "id": "3104901",
-  "name": "ISO/IEC 14543-5-104:2024",
-  "title": "Information technology - Home Electronic System (HES) architecture - Part 5-104: Intelligent grouping and resource sharing for HES Class 2 and Class 3 - RA server-based smart lock application",
-  "prefix": "ISO/IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 215",
-  "committee_intl": "ISO/IEC JTC 1/SC 25",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3104901"
- },
- {
-  "id": "3811001",
-  "name": "ISO/IEC 15045-4-1:2024",
-  "title": "Information technology – Home Electronic System (HES) gateway – Part 4-1: Structure – Structural class and module requirements",
-  "prefix": "ISO/IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 215",
-  "committee_intl": "ISO/IEC JTC 1/SC 25",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3811001"
- },
- {
-  "id": "3811101",
-  "name": "ISO/IEC 15045-4-2:2024",
-  "title": "Information technology – Home Electronic System (HES) gateway – Part 4-2 : Structure – Simple gateway",
-  "prefix": "ISO/IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 215",
-  "committee_intl": "ISO/IEC JTC 1/SC 25",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3811101"
  },
  {
   "id": "3333501",
@@ -1560,9 +1545,9 @@
   "url": "https://elstandard.se/standard/3107101"
  },
  {
-  "id": "2184501",
-  "name": "ISO/IEC 14763-2:2019",
-  "title": "Information technology - Implementation and operation of customer premises cabling - Part 2: Planning and installation",
+  "id": "2095101",
+  "name": "ISO/IEC 14543-5-12:2019",
+  "title": "Information technology - Home electronic system (HES) architecture - Part 5-12: Intelligent grouping and resource sharing for HES Class 2 and Class 3 - Remote access test and verification",
   "prefix": "ISO/IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -1572,22 +1557,7 @@
   "annulment_date": null,
   "pub_year": 2019,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/2184501"
- },
- {
-  "id": "2184601",
-  "name": "ISO/IEC 14776-415:2019",
-  "title": "Information technology - Small Computer System Interface (SCSI) - Part 415: SCSI Architecture Model - 5 (SAM-5)",
-  "prefix": "ISO/IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 215",
-  "committee_intl": "ISO/IEC JTC 1/SC 25",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2184601"
+  "url": "https://elstandard.se/standard/2095101"
  },
  {
   "id": "2160901",
@@ -1620,9 +1590,9 @@
   "url": "https://elstandard.se/standard/2161001"
  },
  {
-  "id": "2095101",
-  "name": "ISO/IEC 14543-5-12:2019",
-  "title": "Information technology - Home electronic system (HES) architecture - Part 5-12: Intelligent grouping and resource sharing for HES Class 2 and Class 3 - Remote access test and verification",
+  "id": "2184501",
+  "name": "ISO/IEC 14763-2:2019",
+  "title": "Information technology - Implementation and operation of customer premises cabling - Part 2: Planning and installation",
   "prefix": "ISO/IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -1632,7 +1602,22 @@
   "annulment_date": null,
   "pub_year": 2019,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/2095101"
+  "url": "https://elstandard.se/standard/2184501"
+ },
+ {
+  "id": "2184601",
+  "name": "ISO/IEC 14776-415:2019",
+  "title": "Information technology - Small Computer System Interface (SCSI) - Part 415: SCSI Architecture Model - 5 (SAM-5)",
+  "prefix": "ISO/IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 215",
+  "committee_intl": "ISO/IEC JTC 1/SC 25",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2019,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2184601"
  },
  {
   "id": "2118601",
@@ -1815,21 +1800,6 @@
   "url": "https://elstandard.se/standard/2624901"
  },
  {
-  "id": "3828101",
-  "name": "ISO/IEC 11801-6:2017/A1:2026",
-  "title": "Information technology - Generic cabling for customer premises - Part 6: Distributed building services",
-  "prefix": "ISO/IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 215",
-  "committee_intl": "ISO/IEC JTC 1/SC 25",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3828101"
- },
- {
   "id": "3726001",
   "name": "ISO/IEC 11801-1:2017/A1:2025",
   "title": "Information technology - Generic cabling for customer premises - Part 1: General requirements",
@@ -1843,6 +1813,21 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3726001"
+ },
+ {
+  "id": "3828101",
+  "name": "ISO/IEC 11801-6:2017/A1:2026",
+  "title": "Information technology - Generic cabling for customer premises - Part 6: Distributed building services",
+  "prefix": "ISO/IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 215",
+  "committee_intl": "ISO/IEC JTC 1/SC 25",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3828101"
  },
  {
   "id": "2161701",
@@ -1873,21 +1858,6 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2570501"
- },
- {
-  "id": "2239401",
-  "name": "ISO/IEC TS 29125:2017/A1:2020",
-  "title": "Information technology - Telecommunications cabling requirements for remote powering of terminal equipment",
-  "prefix": "ISO/IEC TS",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 215",
-  "committee_intl": "ISO/IEC JTC 1/SC 25",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2239401"
  },
  {
   "id": "3333401",
@@ -1933,6 +1903,21 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3810101"
+ },
+ {
+  "id": "2239401",
+  "name": "ISO/IEC TS 29125:2017/A1:2020",
+  "title": "Information technology - Telecommunications cabling requirements for remote powering of terminal equipment",
+  "prefix": "ISO/IEC TS",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 215",
+  "committee_intl": "ISO/IEC JTC 1/SC 25",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2239401"
  },
  {
   "id": "1929101",
@@ -2070,21 +2055,6 @@
   "url": "https://elstandard.se/standard/1976901"
  },
  {
-  "id": "2069101",
-  "name": "ISO/IEC 30129:2015/A1:2019",
-  "title": "Information technology - Telecommunications bonding networks for buildings and other structures",
-  "prefix": "ISO/IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 215",
-  "committee_intl": "ISO/IEC JTC 1/SC 25",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2069101"
- },
- {
   "id": "3659101",
   "name": "ISO/IEC 30129:2015/A2:2025",
   "title": "Information technology - Telecommunications bonding networks for buildings and other structures",
@@ -2098,6 +2068,21 @@
   "pub_year": 2015,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3659101"
+ },
+ {
+  "id": "2069101",
+  "name": "ISO/IEC 30129:2015/A1:2019",
+  "title": "Information technology - Telecommunications bonding networks for buildings and other structures",
+  "prefix": "ISO/IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 215",
+  "committee_intl": "ISO/IEC JTC 1/SC 25",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2069101"
  },
  {
   "id": "1988001",
@@ -2175,21 +2160,6 @@
   "url": "https://elstandard.se/standard/1929901"
  },
  {
-  "id": "2069201",
-  "name": "ISO/IEC 30129:2015+AMD1:2019 CSV",
-  "title": "Information technology - Telecommunications bonding networks for buildings and other structures",
-  "prefix": "ISO/IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 215",
-  "committee_intl": "ISO/IEC JTC 1/SC 25",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2069201"
- },
- {
   "id": "3659201",
   "name": "ISO/IEC 30129:2015+AMD1:2019+AMD2:2025 CSV",
   "title": "Information technology - Telecommunications bonding networks for buildings and other structures",
@@ -2205,9 +2175,9 @@
   "url": "https://elstandard.se/standard/3659201"
  },
  {
-  "id": "3828201",
-  "name": "ISO/IEC 11801-6:2017+AMD1:2026 CSV",
-  "title": "Information technology - Generic cabling for customer premises - Part 6: Distributed building services",
+  "id": "2069201",
+  "name": "ISO/IEC 30129:2015+AMD1:2019 CSV",
+  "title": "Information technology - Telecommunications bonding networks for buildings and other structures",
   "prefix": "ISO/IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -2215,9 +2185,9 @@
   "committee_intl": "ISO/IEC JTC 1/SC 25",
   "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2017,
+  "pub_year": 2015,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/3828201"
+  "url": "https://elstandard.se/standard/2069201"
  },
  {
   "id": "3726101",
@@ -2233,6 +2203,21 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3726101"
+ },
+ {
+  "id": "3828201",
+  "name": "ISO/IEC 11801-6:2017+AMD1:2026 CSV",
+  "title": "Information technology - Generic cabling for customer premises - Part 6: Distributed building services",
+  "prefix": "ISO/IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 215",
+  "committee_intl": "ISO/IEC JTC 1/SC 25",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3828201"
  },
  {
   "id": "2618601",
@@ -2518,6 +2503,21 @@
   "pub_year": 2009,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1483101"
+ },
+ {
+  "id": "1444501",
+  "name": "SS-EN 50700, utg 1:2014",
+  "title": "Områdesnät (PDAN) för anslutning av fiberoptisk bredbandsservis",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 215",
+  "committee_intl": null,
+  "determination_date": "2014-09-15",
+  "annulment_date": "2026-10-19",
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1444501"
  },
  {
   "id": "1386501",

@@ -228,5 +228,6 @@
  "https://github.com/home-assistant/core/releases/tag/2026.12.0b1": "2026-11-30",
  "https://github.com/home-assistant/core/releases/tag/2026.12.0b0": "2026-11-30",
  "https://github.com/home-assistant/core/releases/tag/2026.11.3": "2026-11-30",
- "https://github.com/openremote/core/releases/tag/1.35.0": "2026-11-30"
+ "https://github.com/openremote/core/releases/tag/1.35.0": "2026-11-30",
+ "https://github.com/openremote/core/releases/tag/1.35.1": "2026-12-01"
 }

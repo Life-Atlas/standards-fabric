@@ -1,33 +1,18 @@
 [
  {
-  "id": "4094101",
+  "id": "4116201",
   "name": null,
   "title": "",
   "prefix": null,
   "doc_type": "Standard",
   "status": "remiss",
   "committee_sek": "TK 14",
-  "committee_intl": "TC 14",
+  "committee_intl": null,
   "determination_date": null,
   "annulment_date": null,
   "pub_year": null,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/4094101"
- },
- {
-  "id": "4094201",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "remiss",
-  "committee_sek": "TK 14",
-  "committee_intl": "TC 14",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4094201"
+  "url": "https://elstandard.se/standard/4116201"
  },
  {
   "id": "3732901",
@@ -253,21 +238,6 @@
   "pub_year": 2016,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1760701"
- },
- {
-  "id": "1608301",
-  "name": "SS-EN 60076-19, utg 1:2015",
-  "title": "Krafttranformatorer - Del 19: Bestämning av mätosäkerhet vid mätning av förluster i transformatorer och reaktorer",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 14",
-  "committee_intl": "TC 14",
-  "determination_date": "2015-11-17",
-  "annulment_date": "2026-06-26",
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1608301"
  },
  {
   "id": "1465301",
@@ -1125,19 +1095,19 @@
   "url": "https://elstandard.se/standard/2117601"
  },
  {
-  "id": "2261201",
-  "name": "IEC 60076-11:2018/IS1:2020",
-  "title": "Power transformers - Part 11: Dry-type transformers",
+  "id": "1950601",
+  "name": "IEC 60076-3:2013+AMD1:2018 CSV",
+  "title": "Power transformers - Part 3: Insulation levels, dielectric tests and external clearances in air",
   "prefix": "IEC",
-  "doc_type": "IS",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 14",
   "committee_intl": "TC 14",
   "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2018,
+  "pub_year": 2013,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/2261201"
+  "url": "https://elstandard.se/standard/1950601"
  },
  {
   "id": "1998501",
@@ -1200,19 +1170,19 @@
   "url": "https://elstandard.se/standard/1916201"
  },
  {
-  "id": "1950601",
-  "name": "IEC 60076-3:2013+AMD1:2018 CSV",
-  "title": "Power transformers - Part 3: Insulation levels, dielectric tests and external clearances in air",
+  "id": "2261201",
+  "name": "IEC 60076-11:2018/IS1:2020",
+  "title": "Power transformers - Part 11: Dry-type transformers",
   "prefix": "IEC",
-  "doc_type": "Standard",
+  "doc_type": "IS",
   "status": "publicerad",
   "committee_sek": "TK 14",
   "committee_intl": "TC 14",
   "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2013,
+  "pub_year": 2018,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/1950601"
+  "url": "https://elstandard.se/standard/2261201"
  },
  {
   "id": "1915401",
@@ -1228,6 +1198,21 @@
   "pub_year": 2018,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1915401"
+ },
+ {
+  "id": "2037801",
+  "name": "IEC/IEEE 60076-21:2018",
+  "title": "Power transformers - Part 21: Standard requirements, terminology, and test code for step-voltage regulators",
+  "prefix": "IEC/IEEE",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 14",
+  "committee_intl": "TC 14",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2037801"
  },
  {
   "id": "2017701",
@@ -1258,21 +1243,6 @@
   "pub_year": 2018,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2017801"
- },
- {
-  "id": "2037801",
-  "name": "IEC/IEEE 60076-21:2018",
-  "title": "Power transformers - Part 21: Standard requirements, terminology, and test code for step-voltage regulators",
-  "prefix": "IEC/IEEE",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 14",
-  "committee_intl": "TC 14",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2037801"
  },
  {
   "id": "1784401",
@@ -1485,6 +1455,21 @@
   "url": "https://elstandard.se/standard/1063501"
  },
  {
+  "id": "923701",
+  "name": "IEC 60076-2:2011",
+  "title": "Power transformers - Part 2: Temperature rise for liquid-immersed transformers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 14",
+  "committee_intl": "TC 14",
+  "determination_date": "2011-05-03",
+  "annulment_date": null,
+  "pub_year": 2011,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/923701"
+ },
+ {
   "id": "939801",
   "name": "IEC 60076-1:2011",
   "title": "Power transformers - Part 1: General",
@@ -1513,21 +1498,6 @@
   "pub_year": 2012,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/969101"
- },
- {
-  "id": "923701",
-  "name": "IEC 60076-2:2011",
-  "title": "Power transformers - Part 2: Temperature rise for liquid-immersed transformers",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 14",
-  "committee_intl": "TC 14",
-  "determination_date": "2011-05-03",
-  "annulment_date": null,
-  "pub_year": 2011,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/923701"
  },
  {
   "id": "1263701",
@@ -1590,21 +1560,6 @@
   "url": "https://elstandard.se/standard/630801"
  },
  {
-  "id": "2117701",
-  "name": "IEC 60214-2:2004",
-  "title": "Tap-changers - Part 2: Application guide",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 14",
-  "committee_intl": "TC 14",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2117701"
- },
- {
   "id": "1854401",
   "name": "IEC/TR 60616:1978",
   "title": "Terminal and tapping markings for power transformers",
@@ -1633,6 +1588,21 @@
   "pub_year": 2011,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/942601"
+ },
+ {
+  "id": "1608301",
+  "name": "SS-EN 60076-19, utg 1:2015",
+  "title": "Krafttranformatorer - Del 19: Bestämning av mätosäkerhet vid mätning av förluster i transformatorer och reaktorer",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 14",
+  "committee_intl": "TC 14",
+  "determination_date": "2015-11-17",
+  "annulment_date": "2026-06-26",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1608301"
  },
  {
   "id": "1299101",
@@ -1800,6 +1770,21 @@
   "url": "https://elstandard.se/standard/712801"
  },
  {
+  "id": "2117701",
+  "name": "IEC 60214-2:2004",
+  "title": "Tap-changers - Part 2: Application guide",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 14",
+  "committee_intl": "TC 14",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2004,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2117701"
+ },
+ {
   "id": "794201",
   "name": "IEC/TS 60076-14:2004",
   "title": "Power transformers - Part 14: Design and application of liquid-immersed power transformers using high-temperature insulation materials",
@@ -1950,21 +1935,6 @@
   "url": "https://elstandard.se/standard/793801"
  },
  {
-  "id": "794501",
-  "name": "SS-EN 60076-1, utg 1:1998",
-  "title": "Krafttransformatorer - Del 1: Allmänt",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 14",
-  "committee_intl": "TC 14",
-  "determination_date": "1998-09-24",
-  "annulment_date": "2014-05-24",
-  "pub_year": 1998,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/794501"
- },
- {
   "id": "905001",
   "name": "SS-EN 60076-2, utg 1:1998",
   "title": "Krafttransformatorer - Del 2: Temperaturstegring",
@@ -1978,6 +1948,21 @@
   "pub_year": 1998,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/905001"
+ },
+ {
+  "id": "794501",
+  "name": "SS-EN 60076-1, utg 1:1998",
+  "title": "Krafttransformatorer - Del 1: Allmänt",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 14",
+  "committee_intl": "TC 14",
+  "determination_date": "1998-09-24",
+  "annulment_date": "2014-05-24",
+  "pub_year": 1998,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/794501"
  },
  {
   "id": "402801",
@@ -1995,21 +1980,6 @@
   "url": "https://elstandard.se/standard/402801"
  },
  {
-  "id": "794401",
-  "name": "IEC 60076-1:1993",
-  "title": "Power transformers - Part 1: General",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 14",
-  "committee_intl": "TC 14",
-  "determination_date": "1998-09-24",
-  "annulment_date": "2014-05-24",
-  "pub_year": 1998,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/794401"
- },
- {
   "id": "905101",
   "name": "IEC 60076-2:1993",
   "title": "Power transformers - Part 2: Temperature rise",
@@ -2023,6 +1993,21 @@
   "pub_year": 1998,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/905101"
+ },
+ {
+  "id": "794401",
+  "name": "IEC 60076-1:1993",
+  "title": "Power transformers - Part 1: General",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 14",
+  "committee_intl": "TC 14",
+  "determination_date": "1998-09-24",
+  "annulment_date": "2014-05-24",
+  "pub_year": 1998,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/794401"
  },
  {
   "id": "811101",

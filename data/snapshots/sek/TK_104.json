@@ -1,5 +1,50 @@
 [
  {
+  "id": "4112801",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Standard",
+  "status": "remiss",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4112801"
+ },
+ {
+  "id": "3853701",
+  "name": "SS-EN IEC 60721-3-5, utg 2:2026",
+  "title": "Miljöklassificering - Del 3-5: Grupper av miljöfaktorer och deras strängheter - Markfordonsmiljö",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2026-11-17",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3853701"
+ },
+ {
+  "id": "3853801",
+  "name": "SS-EN IEC 60721-3-3, utg 2:2019/A1:2026",
+  "title": "Miljöklassificering - Del 3-3: Grupper av miljöfaktorer och deras strängheter - Väderskyddad driftmiljö för stationär utrustning",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2026-11-17",
+  "annulment_date": null,
+  "pub_year": 2019,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3853801"
+ },
+ {
   "id": "3818601",
   "name": "SS-EN IEC 60068-3-14, utg 1:2026",
   "title": "Miljötålighetsprovning - Del 3-14: Bakgrundsinformation och vägledning - Framtagning av ett klimatiskt sekvensprov",
@@ -930,21 +975,6 @@
   "url": "https://elstandard.se/standard/1028301"
  },
  {
-  "id": "1028401",
-  "name": "SS-EN 60068-3-1, utg 2:2012",
-  "title": "Miljötålighetsprovning - Del 3-1: Bakgrundsinformation - Kyla och värme",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2012-03-13",
-  "annulment_date": "2026-08-02",
-  "pub_year": 2012,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1028401"
- },
- {
   "id": "898701",
   "name": "SS-EN 60068-2-53, utg 1:2010",
   "title": "Miljötålighetsprovning - Del 2-53: Provningsmetoder - Vägledning för sinusvibrationsprovning i kyla/värme, Z/AFc och Z/BFc",
@@ -958,21 +988,6 @@
   "pub_year": 2010,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/898701"
- },
- {
-  "id": "153801",
-  "name": "SS-EN 60068-2-14, utg 2:2009",
-  "title": "Miljötålighetsprovning - Del 2-14: Provningsmetoder - N: Temperaturändring",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2009-11-15",
-  "annulment_date": "2026-08-30",
-  "pub_year": 2009,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/153801"
  },
  {
   "id": "277601",
@@ -1335,6 +1350,21 @@
   "url": "https://elstandard.se/standard/1281201"
  },
  {
+  "id": "873701",
+  "name": "SS-EN 60068-2-40, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 2-40: Provningsmetoder - Z/AM: Kyla kombinerad med lågt lufttryck",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": null,
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/873701"
+ },
+ {
   "id": "828401",
   "name": "SS-EN 60068-5-2, utg 1:2001",
   "title": "Miljötålighetsprovning - Del 5-2: Vägledning vid specificering av provningsmetoder - Termer och definitioner",
@@ -1348,21 +1378,6 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/828401"
- },
- {
-  "id": "828801",
-  "name": "SS-EN 60068-3-4, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 3-4: Bakgrundsinformation och vägledning - Fuktprovning",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2026-08-02",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/828801"
  },
  {
   "id": "829201",
@@ -1530,21 +1545,6 @@
   "url": "https://elstandard.se/standard/833801"
  },
  {
-  "id": "834501",
-  "name": "SS-EN 60068-2-17, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 2-17: Provningsmetoder - Q: Täthet",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2026-08-01",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/834501"
- },
- {
   "id": "835301",
   "name": "SS-EN 60068-2-7, utg 1:2001",
   "title": "Miljötålighetsprovning - Del 2-7: Provningsmetoder - Ga: Konstantacceleration",
@@ -1558,21 +1558,6 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/835301"
- },
- {
-  "id": "873701",
-  "name": "SS-EN 60068-2-40, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 2-40: Provningsmetoder - Z/AM: Kyla kombinerad med lågt lufttryck",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": null,
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/873701"
  },
  {
   "id": "833401",
@@ -1663,6 +1648,51 @@
   "pub_year": 2008,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2150301"
+ },
+ {
+  "id": "1924601",
+  "name": "IEC 60068-3-5:2018",
+  "title": "Environmental testing - Part 3-5: Supporting documentation and guidance - Confirmation of the performance of temperature chambers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2018-09-11",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1924601"
+ },
+ {
+  "id": "1924701",
+  "name": "IEC 60068-3-5:2018 RLV",
+  "title": "Environmental testing - Part 3-5: Supporting documentation and guidance - Confirmation of the performance of temperature chambers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2018-09-11",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1924701"
+ },
+ {
+  "id": "1028401",
+  "name": "SS-EN 60068-3-1, utg 2:2012",
+  "title": "Miljötålighetsprovning - Del 3-1: Bakgrundsinformation - Kyla och värme",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2012-03-13",
+  "annulment_date": "2026-08-02",
+  "pub_year": 2012,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1028401"
  },
  {
   "id": "1103501",
@@ -1785,6 +1815,21 @@
   "url": "https://elstandard.se/standard/867701"
  },
  {
+  "id": "153801",
+  "name": "SS-EN 60068-2-14, utg 2:2009",
+  "title": "Miljötålighetsprovning - Del 2-14: Provningsmetoder - N: Temperaturändring",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2009-11-15",
+  "annulment_date": "2026-08-30",
+  "pub_year": 2009,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/153801"
+ },
+ {
   "id": "308901",
   "name": "SS-EN 60068-2-20, utg 1:2009",
   "title": "Miljötålighetsprovning - Del 2-20: Provningsmetoder - T: Lödbarhet och lödtålighet",
@@ -1800,21 +1845,6 @@
   "url": "https://elstandard.se/standard/308901"
  },
  {
-  "id": "48101",
-  "name": "IEC 60068-2-38:2009",
-  "title": "Environmental testing - Part 2-38: Tests - Test Z/AD: Composite temperature/humidity cyclic test",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2010-03-28",
-  "annulment_date": "2024-04-28",
-  "pub_year": 2010,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/48101"
- },
- {
   "id": "153301",
   "name": "IEC 60068-2-14:2009",
   "title": "Environmental testing - Part 2: Tests - Test N: Change of temperature",
@@ -1828,6 +1858,21 @@
   "pub_year": 2009,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/153301"
+ },
+ {
+  "id": "48101",
+  "name": "IEC 60068-2-38:2009",
+  "title": "Environmental testing - Part 2-38: Tests - Test Z/AD: Composite temperature/humidity cyclic test",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2010-03-28",
+  "annulment_date": "2024-04-28",
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/48101"
  },
  {
   "id": "493901",
@@ -1920,21 +1965,6 @@
   "url": "https://elstandard.se/standard/583501"
  },
  {
-  "id": "511001",
-  "name": "IEC 60068-2-2:2007",
-  "title": "Environmental testing - Part 2-2: Tests - Test B: Dry heat",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2007-12-16",
-  "annulment_date": "2028-11-29",
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/511001"
- },
- {
   "id": "493801",
   "name": "IEC 60068-2-82:2007",
   "title": "Environmental testing - Part 2-82: Tests - Test TX: Whisker test methods for electronic and electric components",
@@ -1950,6 +1980,21 @@
   "url": "https://elstandard.se/standard/493801"
  },
  {
+  "id": "511001",
+  "name": "IEC 60068-2-2:2007",
+  "title": "Environmental testing - Part 2-2: Tests - Test B: Dry heat",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2007-12-16",
+  "annulment_date": "2028-11-29",
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/511001"
+ },
+ {
   "id": "615101",
   "name": "SS-EN 60068-2-21, utg 2:2006",
   "title": "Miljötålighetsprovning - Del 2-21: Provningsmetoder - U: Hållfasthet hos anslutningar och fästdetaljer",
@@ -1963,6 +2008,21 @@
   "pub_year": 2006,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/615101"
+ },
+ {
+  "id": "466501",
+  "name": "IEC 60068-2-54:2006",
+  "title": "Environmental testing - Part 2-54: Tests - Test Ta: Solderability testing of electronic components by the wetting balance method",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2007-04-22",
+  "annulment_date": "2020-04-10",
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/466501"
  },
  {
   "id": "615001",
@@ -1993,6 +2053,21 @@
   "pub_year": 2006,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/639401"
+ },
+ {
+  "id": "2832801",
+  "name": "IEC/TR 60721-4-2:2001+AMD1:2003 CSV",
+  "title": "Classification of environmental conditions - Part 4-2: Guidance for the correlation and transformation of the environmental condition classes of IEC 60721-3 to the environmental tests of IEC 60068 - Transportation",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2001,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2832801"
  },
  {
   "id": "2895201",
@@ -2190,6 +2265,21 @@
   "url": "https://elstandard.se/standard/891101"
  },
  {
+  "id": "889401",
+  "name": "SS-IEC 60721-2-3, utg 1:2001",
+  "title": "Miljöklassificering - Del 2-3: Miljöförhållanden i naturen - Lufttryck",
+  "prefix": "SS-IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-12-18",
+  "annulment_date": "2016-07-23",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/889401"
+ },
+ {
   "id": "1280601",
   "name": "SS-IEC 60721-2-8, utg 1:2001",
   "title": "Miljöklassificering - Del 2-8: Miljöförhållanden i naturen - Brandexponering",
@@ -2280,79 +2370,34 @@
   "url": "https://elstandard.se/standard/1281801"
  },
  {
-  "id": "889401",
-  "name": "SS-IEC 60721-2-3, utg 1:2001",
-  "title": "Miljöklassificering - Del 2-3: Miljöförhållanden i naturen - Lufttryck",
-  "prefix": "SS-IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-12-18",
-  "annulment_date": "2016-07-23",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/889401"
- },
- {
-  "id": "277401",
-  "name": "SS-EN 60068-2-27, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 2-27: Provningsmetoder - Ea: Stöt, med vägledning",
+  "id": "153201",
+  "name": "SS-EN 60068-2-14, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 2-14: Provningsmetoder - N: Temperaturändring",
   "prefix": "SS-EN",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 104",
   "committee_intl": "TC 104",
   "determination_date": "2001-11-29",
-  "annulment_date": "2012-04-30",
+  "annulment_date": "2012-06-30",
   "pub_year": 2001,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/277401"
+  "url": "https://elstandard.se/standard/153201"
  },
  {
-  "id": "307901",
-  "name": "SS-EN 60068-2-64, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 2-64: Provningsmetoder - Fh: Bredbandig brusvibration (digital styrning), med vägledning",
+  "id": "153701",
+  "name": "SS-EN 60068-2-33, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 2-33: Provningsmetoder - Vägledning vid temperaturändringsprovning",
   "prefix": "SS-EN",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 104",
   "committee_intl": "TC 104",
   "determination_date": "2001-11-29",
-  "annulment_date": "2011-06-30",
+  "annulment_date": "2012-06-30",
   "pub_year": 2001,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/307901"
- },
- {
-  "id": "308301",
-  "name": "SS-EN 60068-2-31, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 2-31: Provningsmetoder - Ec: Fall och vältning",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2011-06-30",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/308301"
- },
- {
-  "id": "308401",
-  "name": "SS-EN 60068-2-32, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 2-32: Provningsmetoder - Ed: Fritt fall",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2011-06-30",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/308401"
+  "url": "https://elstandard.se/standard/153701"
  },
  {
   "id": "47801",
@@ -2430,6 +2475,21 @@
   "url": "https://elstandard.se/standard/387201"
  },
  {
+  "id": "277401",
+  "name": "SS-EN 60068-2-27, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 2-27: Provningsmetoder - Ea: Stöt, med vägledning",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2012-04-30",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/277401"
+ },
+ {
   "id": "472901",
   "name": "SS-EN 60068-2-6, utg 1:2001",
   "title": "Miljötålighetsprovning - Del 2-6: Provningsmetoder - Fc: Sinusvibration",
@@ -2445,34 +2505,64 @@
   "url": "https://elstandard.se/standard/472901"
  },
  {
-  "id": "153201",
-  "name": "SS-EN 60068-2-14, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 2-14: Provningsmetoder - N: Temperaturändring",
+  "id": "307901",
+  "name": "SS-EN 60068-2-64, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 2-64: Provningsmetoder - Fh: Bredbandig brusvibration (digital styrning), med vägledning",
   "prefix": "SS-EN",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 104",
   "committee_intl": "TC 104",
   "determination_date": "2001-11-29",
-  "annulment_date": "2012-06-30",
+  "annulment_date": "2011-06-30",
   "pub_year": 2001,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/153201"
+  "url": "https://elstandard.se/standard/307901"
  },
  {
-  "id": "153701",
-  "name": "SS-EN 60068-2-33, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 2-33: Provningsmetoder - Vägledning vid temperaturändringsprovning",
+  "id": "308301",
+  "name": "SS-EN 60068-2-31, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 2-31: Provningsmetoder - Ec: Fall och vältning",
   "prefix": "SS-EN",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 104",
   "committee_intl": "TC 104",
   "determination_date": "2001-11-29",
-  "annulment_date": "2012-06-30",
+  "annulment_date": "2011-06-30",
   "pub_year": 2001,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/153701"
+  "url": "https://elstandard.se/standard/308301"
+ },
+ {
+  "id": "308401",
+  "name": "SS-EN 60068-2-32, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 2-32: Provningsmetoder - Ed: Fritt fall",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2011-06-30",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/308401"
+ },
+ {
+  "id": "873601",
+  "name": "SS-EN 60068-2-39, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 2-39: Provningsmetoder - Z/AMD: Kyla kombinerad med lågt lufttryck i sekvens med fukt",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2019-01-21",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/873601"
  },
  {
   "id": "828601",
@@ -2488,6 +2578,21 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/828601"
+ },
+ {
+  "id": "828801",
+  "name": "SS-EN 60068-3-4, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 3-4: Bakgrundsinformation och vägledning - Fuktprovning",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2026-08-02",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/828801"
  },
  {
   "id": "829001",
@@ -2685,6 +2790,21 @@
   "url": "https://elstandard.se/standard/834301"
  },
  {
+  "id": "834501",
+  "name": "SS-EN 60068-2-17, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 2-17: Provningsmetoder - Q: Täthet",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2026-08-01",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/834501"
+ },
+ {
   "id": "834701",
   "name": "SS-EN 60068-2-13, utg 1:2001",
   "title": "Miljötålighetsprovning - Del 2-13: Provningsmetoder - M: Lågt lufttryck",
@@ -2760,21 +2880,6 @@
   "url": "https://elstandard.se/standard/835701"
  },
  {
-  "id": "873601",
-  "name": "SS-EN 60068-2-39, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 2-39: Provningsmetoder - Z/AMD: Kyla kombinerad med lågt lufttryck i sekvens med fukt",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2019-01-21",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/873601"
- },
- {
   "id": "48601",
   "name": "SS-EN 60068-2-1, utg 1:2001/A1:2001",
   "title": "Miljötålighetsprovning - Del 2-1: Provningsmetoder - A: Kyla, stationärt tillstånd",
@@ -2820,21 +2925,6 @@
   "url": "https://elstandard.se/standard/836101"
  },
  {
-  "id": "308801",
-  "name": "SS-IEC 60068-2-20, utg 1:2001",
-  "title": "Miljötålighetsprovning - Del 2-20: Provningsmetoder - T: Lödbarhet och lödtålighet",
-  "prefix": "SS-IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2011-07-31",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/308801"
- },
- {
   "id": "387401",
   "name": "SS-IEC 60068-2-53, utg 1:2001",
   "title": "Miljötålighetsprovning - Del 2-53: Provningsmetoder - Vägledning för sinusvibrationsprovning i kyla/värme, Z/AFc och Z/BFc",
@@ -2850,34 +2940,19 @@
   "url": "https://elstandard.se/standard/387401"
  },
  {
-  "id": "828701",
-  "name": "IEC 60068-3-4:2001",
-  "title": "Environmental testing - Part 3-4: Supporting documentation and guidance - Damp heat tests",
-  "prefix": "IEC",
+  "id": "308801",
+  "name": "SS-IEC 60068-2-20, utg 1:2001",
+  "title": "Miljötålighetsprovning - Del 2-20: Provningsmetoder - T: Lödbarhet och lödtålighet",
+  "prefix": "SS-IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 104",
   "committee_intl": "TC 104",
   "determination_date": "2001-11-29",
-  "annulment_date": "2026-08-02",
+  "annulment_date": "2011-07-31",
   "pub_year": 2001,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/828701"
- },
- {
-  "id": "829501",
-  "name": "IEC 60068-2-78:2001",
-  "title": "Environmental testing - Part 2-78: Tests - Test Cab: Damp heat, steady state",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2015-12-02",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/829501"
+  "url": "https://elstandard.se/standard/308801"
  },
  {
   "id": "885601",
@@ -2925,6 +3000,51 @@
   "url": "https://elstandard.se/standard/886001"
  },
  {
+  "id": "828701",
+  "name": "IEC 60068-3-4:2001",
+  "title": "Environmental testing - Part 3-4: Supporting documentation and guidance - Damp heat tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2026-08-02",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/828701"
+ },
+ {
+  "id": "829501",
+  "name": "IEC 60068-2-78:2001",
+  "title": "Environmental testing - Part 2-78: Tests - Test Cab: Damp heat, steady state",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2015-12-02",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/829501"
+ },
+ {
+  "id": "2832601",
+  "name": "IEC/TR 60721-4-2:2001",
+  "title": "Classification of environmental conditions - Part 4-2: Guidance for the correlation and transformation of the environmental condition classes of IEC 60721-3 to the environmental tests of IEC 60068 - Transportation",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2001,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2832601"
+ },
+ {
   "id": "2895001",
   "name": "IEC/TR 60721-4-3:2001",
   "title": "Classification of environmental conditions - Part 4-3: Guidance for the correlation and transformation of the environmental condition classes of IEC 60721-3 to the environmental tests of IEC 60068 - Stationary use at weatherprotected locations",
@@ -2938,6 +3058,21 @@
   "pub_year": 2001,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2895001"
+ },
+ {
+  "id": "2832701",
+  "name": "IEC/TR 60721-4-2:2001/A1:2003",
+  "title": "Classification of environmental conditions - Part 4-2: Guidance for the correlation and transformation of the environmental condition classes of IEC 60721-3 to the environmental tests of IEC 60068 - Transportation",
+  "prefix": "IEC/TR",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2001,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2832701"
  },
  {
   "id": "2895101",
@@ -2970,6 +3105,21 @@
   "url": "https://elstandard.se/standard/834201"
  },
  {
+  "id": "829701",
+  "name": "IEC 60068-2-77:1999",
+  "title": "Environmental testing - Part 2-77: Tests - Test 77: Body strength and impact shock",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": null,
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/829701"
+ },
+ {
   "id": "831901",
   "name": "IEC 60068-2-57:1999",
   "title": "Environmental testing - Part 2-57: Tests - Test Ff: Vibration - Time-history method",
@@ -2983,21 +3133,6 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/831901"
- },
- {
-  "id": "829901",
-  "name": "IEC 60068-2-75:1997",
-  "title": "Environmental testing - Part 2-75: Tests - Test Eh: Hammer tests",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2017-10-07",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/829901"
  },
  {
   "id": "889901",
@@ -3045,6 +3180,21 @@
   "url": "https://elstandard.se/standard/891201"
  },
  {
+  "id": "829901",
+  "name": "IEC 60068-2-75:1997",
+  "title": "Environmental testing - Part 2-75: Tests - Test Eh: Hammer tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2017-10-07",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/829901"
+ },
+ {
   "id": "832301",
   "name": "IEC 60068-2-52:1996",
   "title": "Environmental testing - Part 2: Tests - Test Kb: Salt mist, cyclic (sodium chloride solution)",
@@ -3073,36 +3223,6 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/472801"
- },
- {
-  "id": "831501",
-  "name": "IEC 60068-2-60:1995",
-  "title": "Environmental testing - Part 2: Tests - Test Ke: Flowing mixed gas corrosion test",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2018-07-22",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/831501"
- },
- {
-  "id": "833501",
-  "name": "IEC 60068-2-44:1995",
-  "title": "Environmental testing - Part 2: Tests - Guidance on test T:  Soldering",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2019-06-16",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/833501"
  },
  {
   "id": "890801",
@@ -3135,6 +3255,36 @@
   "url": "https://elstandard.se/standard/891801"
  },
  {
+  "id": "831501",
+  "name": "IEC 60068-2-60:1995",
+  "title": "Environmental testing - Part 2: Tests - Test Ke: Flowing mixed gas corrosion test",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2018-07-22",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/831501"
+ },
+ {
+  "id": "833501",
+  "name": "IEC 60068-2-44:1995",
+  "title": "Environmental testing - Part 2: Tests - Guidance on test T:  Soldering",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2019-06-16",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/833501"
+ },
+ {
   "id": "891001",
   "name": "IEC 60721-3-4:1995/A1:1996",
   "title": "Classification of environmental conditions - Part 3: Classification of groups of environmental parameters and their severities - Section 4: Stationary use at non-weatherprotected locations",
@@ -3165,6 +3315,21 @@
   "url": "https://elstandard.se/standard/892001"
  },
  {
+  "id": "890301",
+  "name": "IEC 60721-3-3:1994+AMD1:1995+AMD2:1996 CSV",
+  "title": "Classification of environmental conditions - Part 3: Classification of groups of environmental parameters and their severities - Section 3: Stationary use at weather protected locations",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-12-18",
+  "annulment_date": "2022-06-25",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/890301"
+ },
+ {
   "id": "834401",
   "name": "IEC 60068-2-17:1994",
   "title": "Environmental testing - Part 2: Tests - Test Q: Sealing",
@@ -3193,21 +3358,6 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1280501"
- },
- {
-  "id": "890301",
-  "name": "IEC 60721-3-3:1994+AMD1:1995+AMD2:1996 CSV",
-  "title": "Classification of environmental conditions - Part 3: Classification of groups of environmental parameters and their severities - Section 3: Stationary use at weather protected locations",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-12-18",
-  "annulment_date": "2022-06-25",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/890301"
  },
  {
   "id": "890501",
@@ -3255,21 +3405,6 @@
   "url": "https://elstandard.se/standard/307801"
  },
  {
-  "id": "831101",
-  "name": "IEC 60068-2-65:1993",
-  "title": "Environmental testing - Part 2: Methods of test - Test Fg: Vibration, acoustically induced",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2016-03-12",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/831101"
- },
- {
   "id": "892201",
   "name": "IEC 60721-3-9:1993",
   "title": "Classification of environmental conditions - Part 3: Classification of groups of environmental parameters and their severities - Section 9: Microclimates inside products",
@@ -3283,6 +3418,21 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/892201"
+ },
+ {
+  "id": "831101",
+  "name": "IEC 60068-2-65:1993",
+  "title": "Environmental testing - Part 2: Methods of test - Test Fg: Vibration, acoustically induced",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2016-03-12",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/831101"
  },
  {
   "id": "892401",
@@ -3313,6 +3463,21 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/828901"
+ },
+ {
+  "id": "831301",
+  "name": "IEC 60068-2-61:1991",
+  "title": "Environmental testing - Part 2: Test methods - Test Z/ABDM: Climatic sequence",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": null,
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/831301"
  },
  {
   "id": "48301",
@@ -3435,6 +3600,51 @@
   "url": "https://elstandard.se/standard/277301"
  },
  {
+  "id": "889301",
+  "name": "IEC 60721-2-3:1987",
+  "title": "Classification of environmental conditions - Part 2: Environmental conditions appearing in nature - Air pressure",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-12-18",
+  "annulment_date": "2016-07-23",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/889301"
+ },
+ {
+  "id": "889801",
+  "name": "IEC 60721-3-6:1987/A1:1991",
+  "title": "Classification of environmental conditions - Part 3: Classification of groups of environmental parameters and their severities - Section 6: Ship environment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 1987,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/889801"
+ },
+ {
+  "id": "891401",
+  "name": "IEC 60721-3-6:1987",
+  "title": "Classification of environmental conditions - Part 3: Classification of groups of environmental parameters and their severities - Section 6: Ship environment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-12-18",
+  "annulment_date": "2028-09-29",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/891401"
+ },
+ {
   "id": "828501",
   "name": "IEC 60068-4:1987",
   "title": "Environmental testing - Part 4: Information for specific writers - Test summaries",
@@ -3495,51 +3705,6 @@
   "url": "https://elstandard.se/standard/1280701"
  },
  {
-  "id": "889301",
-  "name": "IEC 60721-2-3:1987",
-  "title": "Classification of environmental conditions - Part 2: Environmental conditions appearing in nature - Air pressure",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-12-18",
-  "annulment_date": "2016-07-23",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/889301"
- },
- {
-  "id": "889801",
-  "name": "IEC 60721-3-6:1987/A1:1991",
-  "title": "Classification of environmental conditions - Part 3: Classification of groups of environmental parameters and their severities - Section 6: Ship environment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 1987,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/889801"
- },
- {
-  "id": "891401",
-  "name": "IEC 60721-3-6:1987",
-  "title": "Classification of environmental conditions - Part 3: Classification of groups of environmental parameters and their severities - Section 6: Ship environment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-12-18",
-  "annulment_date": "2028-09-29",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/891401"
- },
- {
   "id": "891601",
   "name": "IEC 60721-3-6:1987/A2:1996",
   "title": "Classification of environmental conditions - Part 3: Classification of groups of environmental parameters and their severities - Section 6: Ship environment",
@@ -3555,21 +3720,6 @@
   "url": "https://elstandard.se/standard/891601"
  },
  {
-  "id": "387301",
-  "name": "IEC 60068-2-53:1984",
-  "title": "Environmental testing - Part 2: Tests - Guidance to tests Z/AFc and Z/BFc: Combined temperature (cold and dry heat) and vibration (sinusoidal) tests",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2013-04-30",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/387301"
- },
- {
   "id": "153101",
   "name": "IEC 60068-2-14:1984",
   "title": "Environmental testing - Part 2: Tests - Test N: Change of temperature",
@@ -3583,6 +3733,21 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/153101"
+ },
+ {
+  "id": "387301",
+  "name": "IEC 60068-2-53:1984",
+  "title": "Environmental testing - Part 2: Tests - Guidance to tests Z/AFc and Z/BFc: Combined temperature (cold and dry heat) and vibration (sinusoidal) tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2013-04-30",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/387301"
  },
  {
   "id": "889501",
@@ -3735,6 +3900,66 @@
   "url": "https://elstandard.se/standard/873501"
  },
  {
+  "id": "829101",
+  "name": "IEC 60068-3-2:1976",
+  "title": "Environmental testing - Part 3: Background information - Section 2: Combined temperature/low air pressure tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": null,
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/829101"
+ },
+ {
+  "id": "833701",
+  "name": "IEC 60068-2-41:1976",
+  "title": "Environmental testing - Part 2: Tests - Test Z/MB: Combined dry heat/low air pressure tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": null,
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/833701"
+ },
+ {
+  "id": "833901",
+  "name": "IEC 60068-2-40:1976",
+  "title": "Environmental testing - Part 2: Tests - Test Z/AM: Combined cold/low air pressure tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": null,
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/833901"
+ },
+ {
+  "id": "863001",
+  "name": "IEC 60068-2-32:1975",
+  "title": "Environmental testing - Part 2: Tests - Test Ed: Free fall",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 104",
+  "committee_intl": "TC 104",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2011-06-30",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/863001"
+ },
+ {
   "id": "835001",
   "name": "IEC 60068-2-9:1975",
   "title": "Environmental testing - Part 2: Tests - Guidance for solar radiation testing",
@@ -3763,21 +3988,6 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/835401"
- },
- {
-  "id": "863001",
-  "name": "IEC 60068-2-32:1975",
-  "title": "Environmental testing - Part 2: Tests - Test Ed: Free fall",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 104",
-  "committee_intl": "TC 104",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2011-06-30",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/863001"
  },
  {
   "id": "877501",

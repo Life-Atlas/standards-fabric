@@ -4,7 +4,7 @@
   "now": 2026,
   "future": 2036
  },
- "docs": 15533,
+ "docs": 15534,
  "curated": 144,
  "realities": [
   {
@@ -13,25 +13,25 @@
    "kind": "commercial-building",
    "totals": {
     "past": {
-     "sek": 6863,
-     "swedish": 5582,
+     "sek": 6859,
+     "swedish": 5578,
      "curated": 67,
      "pipeline": 0,
-     "total": 6930
+     "total": 6926
     },
     "now": {
-     "sek": 8856,
-     "swedish": 6985,
+     "sek": 8751,
+     "swedish": 6939,
      "curated": 83,
      "pipeline": 0,
-     "total": 8939
+     "total": 8834
     },
     "future": {
-     "sek": 8944,
-     "swedish": 6986,
+     "sek": 8843,
+     "swedish": 6940,
      "curated": 83,
-     "pipeline": 88,
-     "total": 9027
+     "pipeline": 92,
+     "total": 8926
     }
    }
   },
@@ -41,25 +41,25 @@
    "kind": "datacenter",
    "totals": {
     "past": {
-     "sek": 6502,
-     "swedish": 5303,
+     "sek": 6513,
+     "swedish": 5310,
      "curated": 71,
      "pipeline": 0,
-     "total": 6573
+     "total": 6584
     },
     "now": {
-     "sek": 8305,
-     "swedish": 6688,
+     "sek": 8206,
+     "swedish": 6650,
      "curated": 93,
      "pipeline": 0,
-     "total": 8398
+     "total": 8299
     },
     "future": {
-     "sek": 8353,
-     "swedish": 6688,
+     "sek": 8246,
+     "swedish": 6650,
      "curated": 93,
-     "pipeline": 48,
-     "total": 8446
+     "pipeline": 40,
+     "total": 8339
     }
    }
   },
@@ -69,25 +69,25 @@
    "kind": "critical-infrastructure",
    "totals": {
     "past": {
-     "sek": 7419,
-     "swedish": 6158,
+     "sek": 7428,
+     "swedish": 6162,
      "curated": 83,
      "pipeline": 0,
-     "total": 7502
+     "total": 7511
     },
     "now": {
-     "sek": 9386,
-     "swedish": 7727,
+     "sek": 9272,
+     "swedish": 7682,
      "curated": 103,
      "pipeline": 0,
-     "total": 9489
+     "total": 9375
     },
     "future": {
-     "sek": 9437,
-     "swedish": 7727,
+     "sek": 9315,
+     "swedish": 7682,
      "curated": 103,
-     "pipeline": 51,
-     "total": 9540
+     "pipeline": 43,
+     "total": 9418
     }
    }
   },
@@ -97,25 +97,25 @@
    "kind": "residential-rental",
    "totals": {
     "past": {
-     "sek": 6324,
-     "swedish": 5177,
+     "sek": 6313,
+     "swedish": 5167,
      "curated": 63,
      "pipeline": 0,
-     "total": 6387
+     "total": 6376
     },
     "now": {
-     "sek": 8348,
-     "swedish": 6576,
+     "sek": 8245,
+     "swedish": 6529,
      "curated": 82,
      "pipeline": 0,
-     "total": 8430
+     "total": 8327
     },
     "future": {
-     "sek": 8431,
-     "swedish": 6577,
+     "sek": 8334,
+     "swedish": 6530,
      "curated": 82,
-     "pipeline": 83,
-     "total": 8513
+     "pipeline": 89,
+     "total": 8416
     }
    }
   },
@@ -125,25 +125,25 @@
    "kind": "factory",
    "totals": {
     "past": {
-     "sek": 6010,
-     "swedish": 4981,
+     "sek": 6023,
+     "swedish": 4989,
      "curated": 70,
      "pipeline": 0,
-     "total": 6080
+     "total": 6093
     },
     "now": {
-     "sek": 7487,
-     "swedish": 6144,
+     "sek": 7390,
+     "swedish": 6102,
      "curated": 90,
      "pipeline": 0,
-     "total": 7577
+     "total": 7480
     },
     "future": {
-     "sek": 7524,
-     "swedish": 6144,
+     "sek": 7425,
+     "swedish": 6102,
      "curated": 90,
-     "pipeline": 37,
-     "total": 7614
+     "pipeline": 35,
+     "total": 7515
     }
    }
   },
@@ -153,25 +153,25 @@
    "kind": "underground-lab",
    "totals": {
     "past": {
-     "sek": 6037,
-     "swedish": 4964,
+     "sek": 6049,
+     "swedish": 4972,
      "curated": 70,
      "pipeline": 0,
-     "total": 6107
+     "total": 6119
     },
     "now": {
-     "sek": 7592,
-     "swedish": 6175,
+     "sek": 7486,
+     "swedish": 6131,
      "curated": 86,
      "pipeline": 0,
-     "total": 7678
+     "total": 7572
     },
     "future": {
-     "sek": 7632,
-     "swedish": 6175,
+     "sek": 7520,
+     "swedish": 6131,
      "curated": 86,
-     "pipeline": 40,
-     "total": 7718
+     "pipeline": 34,
+     "total": 7606
     }
    }
   }

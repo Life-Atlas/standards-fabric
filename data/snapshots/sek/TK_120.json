@@ -210,21 +210,6 @@
   "url": "https://elstandard.se/standard/2086201"
  },
  {
-  "id": "2037101",
-  "name": "SEK TS 62933-4-1, utg 1:2018",
-  "title": "Elektriska energilagringssystem (EES) - Del 4-1: Vägledning beträffande miljöfrågor - Allmänt",
-  "prefix": "SEK TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 120",
-  "committee_intl": "TC 120",
-  "determination_date": "2018-12-11",
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2037101"
- },
- {
   "id": "2037201",
   "name": "SEK TS 62933-5-1, utg 1:2018",
   "title": "Elektriska energilagringssystem (EES) - Del 5-1: Säkerhetsöverväganden beträffande elektriska energilagringssystem i elnätet - Allmänt",
@@ -238,6 +223,21 @@
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2037201"
+ },
+ {
+  "id": "2037101",
+  "name": "SEK TS 62933-4-1, utg 1:2018",
+  "title": "Elektriska energilagringssystem (EES) - Del 4-1: Vägledning beträffande miljöfrågor - Allmänt",
+  "prefix": "SEK TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 120",
+  "committee_intl": "TC 120",
+  "determination_date": "2018-12-11",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2037101"
  },
  {
   "id": "1984601",
@@ -283,6 +283,21 @@
   "pub_year": 2020,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2222801"
+ },
+ {
+  "id": "2037001",
+  "name": "SEK TS 62933-3-1, utg 1:2018",
+  "title": "Elektriska energilagringssystem (EES) - Del 3-1: Planering och bedömning av elektriska energilagringssystem - Allmänt",
+  "prefix": "SEK TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 120",
+  "committee_intl": "TC 120",
+  "determination_date": "2018-12-11",
+  "annulment_date": "2026-09-22",
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2037001"
  },
  {
   "id": "1962601",

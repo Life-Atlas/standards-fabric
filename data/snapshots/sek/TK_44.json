@@ -375,6 +375,21 @@
   "url": "https://elstandard.se/standard/38601"
  },
  {
+  "id": "481701",
+  "name": "SS-EN 61310-3, utg 2:2008",
+  "title": "Maskinsäkerhet - Principer för indikering, märkning och manövrering - Del 3: Manöverdons placering och funktion",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 44",
+  "committee_intl": "TC 44",
+  "determination_date": "2008-04-27",
+  "annulment_date": null,
+  "pub_year": 2008,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/481701"
+ },
+ {
   "id": "47501",
   "name": "SS-EN 61310-2, utg 2:2008",
   "title": "Maskinsäkerhet - Principer för indikering, märkning och manövrering - Del 2: Märkning",
@@ -403,21 +418,6 @@
   "pub_year": 2008,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/49401"
- },
- {
-  "id": "481701",
-  "name": "SS-EN 61310-3, utg 2:2008",
-  "title": "Maskinsäkerhet - Principer för indikering, märkning och manövrering - Del 3: Manöverdons placering och funktion",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 44",
-  "committee_intl": "TC 44",
-  "determination_date": "2008-04-27",
-  "annulment_date": null,
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/481701"
  },
  {
   "id": "3612601",
@@ -705,21 +705,6 @@
   "url": "https://elstandard.se/standard/2931201"
  },
  {
-  "id": "2780601",
-  "name": "IEC 60204-1:2016+AMD1:2021 CSV",
-  "title": "Safety of machinery - Electrical equipment of machines - Part 1: General requirements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 44",
-  "committee_intl": "TC 44",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2016,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2780601"
- },
- {
   "id": "2619701",
   "name": "IEC 62061:2021",
   "title": "Safety of machinery - Functional safety of safety-related control systems",
@@ -735,19 +720,19 @@
   "url": "https://elstandard.se/standard/2619701"
  },
  {
-  "id": "3763701",
-  "name": "IEC 62061:2021/A2:2026",
-  "title": "Maskinsäkerhet - Funktionssäkerhet hos säkerhetskritiska styrsystem",
+  "id": "2780601",
+  "name": "IEC 60204-1:2016+AMD1:2021 CSV",
+  "title": "Safety of machinery - Electrical equipment of machines - Part 1: General requirements",
   "prefix": "IEC",
-  "doc_type": "Amendment",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 44",
   "committee_intl": "TC 44",
-  "determination_date": "2026-09-22",
+  "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3763701"
+  "pub_year": 2016,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2780601"
  },
  {
   "id": "3253501",
@@ -763,6 +748,21 @@
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3253501"
+ },
+ {
+  "id": "3763701",
+  "name": "IEC 62061:2021/A2:2026",
+  "title": "Maskinsäkerhet - Funktionssäkerhet hos säkerhetskritiska styrsystem",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 44",
+  "committee_intl": "TC 44",
+  "determination_date": "2026-09-22",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3763701"
  },
  {
   "id": "2263301",
@@ -990,6 +990,21 @@
   "url": "https://elstandard.se/standard/1469301"
  },
  {
+  "id": "481601",
+  "name": "IEC 61310-3:2007",
+  "title": "Safety of machinery - Indication, marking and actuation - Part 3: Requirements for the location and operation of actuators",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 44",
+  "committee_intl": "TC 44",
+  "determination_date": "2008-04-27",
+  "annulment_date": null,
+  "pub_year": 2008,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/481601"
+ },
+ {
   "id": "47301",
   "name": "IEC 61310-2:2007",
   "title": "Safety of machinery - Indication, marking and actuation - Part 2: Requirements for marking",
@@ -1020,21 +1035,6 @@
   "url": "https://elstandard.se/standard/49301"
  },
  {
-  "id": "481601",
-  "name": "IEC 61310-3:2007",
-  "title": "Safety of machinery - Indication, marking and actuation - Part 3: Requirements for the location and operation of actuators",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 44",
-  "committee_intl": "TC 44",
-  "determination_date": "2008-04-27",
-  "annulment_date": null,
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/481601"
- },
- {
   "id": "3763801",
   "name": "IEC 62061:2021+AMD1:2024+AMD2:2026 CSV",
   "title": "Safety of machinery - Functional safety of safety-related control systems",
@@ -1048,6 +1048,21 @@
   "pub_year": 2021,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3763801"
+ },
+ {
+  "id": "1952601",
+  "name": "IEC 62046:2018",
+  "title": "Safety of machinery - Application of protective equipment to detect the presence of persons",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 44",
+  "committee_intl": "TC 44",
+  "determination_date": "2018-12-11",
+  "annulment_date": "2029-09-29",
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1952601"
  },
  {
   "id": "2038001",
@@ -1078,21 +1093,6 @@
   "pub_year": 2019,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2038201"
- },
- {
-  "id": "1952601",
-  "name": "IEC 62046:2018",
-  "title": "Safety of machinery - Application of protective equipment to detect the presence of persons",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 44",
-  "committee_intl": "TC 44",
-  "determination_date": "2018-12-11",
-  "annulment_date": "2029-09-29",
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1952601"
  },
  {
   "id": "1739201",
@@ -1560,21 +1560,6 @@
   "url": "https://elstandard.se/standard/53901"
  },
  {
-  "id": "1571201",
-  "name": "IEC 62061:2005/A2:2015",
-  "title": "Safety of machinery - Functional safety of safety-related electrical, electronic and programmable electronic control systems",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK 44",
-  "committee_intl": "TC 44",
-  "determination_date": "2015-12-15",
-  "annulment_date": "2024-04-25",
-  "pub_year": 2005,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1571201"
- },
- {
   "id": "1113201",
   "name": "IEC 62061:2005/A1:2012",
   "title": "Safety of machinery - Functional safety of safety-related electrical, electronic and programmable electronic control systems",
@@ -1588,6 +1573,21 @@
   "pub_year": 2005,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1113201"
+ },
+ {
+  "id": "1571201",
+  "name": "IEC 62061:2005/A2:2015",
+  "title": "Safety of machinery - Functional safety of safety-related electrical, electronic and programmable electronic control systems",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 44",
+  "committee_intl": "TC 44",
+  "determination_date": "2015-12-15",
+  "annulment_date": "2024-04-25",
+  "pub_year": 2005,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1571201"
  },
  {
   "id": "37701",
@@ -1680,21 +1680,6 @@
   "url": "https://elstandard.se/standard/47001"
  },
  {
-  "id": "816301",
-  "name": "IEC 61496-3:2001",
-  "title": "Safety of machinery - Electro-sensitive protective equipment - Part 3: Particular requirements for Active Optoelectronic Protective Devices responsive to Diffuse Reflection (AOPDDR)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 44",
-  "committee_intl": "TC 44",
-  "determination_date": "2001-08-27",
-  "annulment_date": "2022-01-10",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/816301"
- },
- {
   "id": "2876501",
   "name": "IEC 60204-31:2001",
   "title": "Safety of machinery - Electrical equipment of machines - Part 31: Particular safety and EMC requirements for sewing machines, units and systems",
@@ -1708,6 +1693,21 @@
   "pub_year": 2001,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2876501"
+ },
+ {
+  "id": "816301",
+  "name": "IEC 61496-3:2001",
+  "title": "Safety of machinery - Electro-sensitive protective equipment - Part 3: Particular requirements for Active Optoelectronic Protective Devices responsive to Diffuse Reflection (AOPDDR)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 44",
+  "committee_intl": "TC 44",
+  "determination_date": "2001-08-27",
+  "annulment_date": "2022-01-10",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/816301"
  },
  {
   "id": "46701",
