@@ -153,6 +153,13 @@
    "url": "https://github.com/Life-Atlas/standards-fabric/actions/runs/46763793352",
    "at": "2026-12-01T23:08:42+00:00",
    "minutes": 18.0
+  },
+  {
+   "cadence": "weekly",
+   "run_id": "47874425493",
+   "url": "https://github.com/Life-Atlas/standards-fabric/actions/runs/47874425493",
+   "at": "2026-12-07T17:09:50+00:00",
+   "minutes": 4.0
   }
  ]
 }

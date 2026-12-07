@@ -1,0 +1,412 @@
+{
+ "period": "2026-W50",
+ "cadence": "weekly",
+ "generated": "2026-12-07",
+ "agents": [
+  {
+   "name": "standards_watch",
+   "activity": "Standardisation",
+   "stats": {
+    "watchlist": 19,
+    "docs_tracked": 4713,
+    "baseline_run": false,
+    "pipeline_open": 18
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61784-2-19, utg 1:2023 — publicerad",
+     "source": "https://elstandard.se/standard/3082301",
+     "date": "2026-12-07",
+     "detail": "Industriell processtyrning - Profiler - Del 2-19: Kompletterande fältbussprofiler för realtidsnät baserade på ISO/IEC 8802-3 - CPF 19",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61784-1-22, utg 1:2023 — publicerad",
+     "source": "https://elstandard.se/standard/3082401",
+     "date": "2026-12-07",
+     "detail": "Industriell processtyrning - Profiler - Del 1-22: Fältbussprofiler - Kommunikationsprofilfamilj 22",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61784-1-5, utg 1:2023 — publicerad",
+     "source": "https://elstandard.se/standard/3082501",
+     "date": "2026-12-07",
+     "detail": "Industriell processtyrning - Profiler - Del 1-5: Fältbussprofiler - Kommunikationsprofilfamilj 5",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61784-1-6, utg 1:2023 — publicerad",
+     "source": "https://elstandard.se/standard/3082601",
+     "date": "2026-12-07",
+     "detail": "Industriell processtyrning - Profiler - Del 1-6: Fältbussprofiler - Kommunikationsprofilfamilj 6",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61784-1-8, utg 1:2023 — publicerad",
+     "source": "https://elstandard.se/standard/3082701",
+     "date": "2026-12-07",
+     "detail": "Industriell processtyrning - Profiler - Del 1-8: Fältbussprofiler - Kommunikationsprofilfamilj 8",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61784-1-1, utg 1:2023 — publicerad",
+     "source": "https://elstandard.se/standard/3082801",
+     "date": "2026-12-07",
+     "detail": "Industriell processtyrning - Profiler - Del 1-1: Fältbussprofiler - Kommunikationsprofilfamilj 1",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61784-1-2, utg 1:2023 — publicerad",
+     "source": "https://elstandard.se/standard/3082901",
+     "date": "2026-12-07",
+     "detail": "Industriell processtyrning - Profiler - Del 1-2: Fältbussprofiler - Kommunikationsprofilfamilj 2",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61784-1-3, utg 1:2023 — publicerad",
+     "source": "https://elstandard.se/standard/3083001",
+     "date": "2026-12-07",
+     "detail": "Industriell processtyrning - Profiler - Del 1-3: Fältbussprofiler - Kommunikationsprofilfamilj 3",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61918:2018+AMD1:2022 CSV — publicerad",
+     "source": "https://elstandard.se/standard/2860601",
+     "date": "2026-12-07",
+     "detail": "Industrial communication networks - Installation of communication networks in industrial premises",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 62714-5:2022 — publicerad",
+     "source": "https://elstandard.se/standard/2861501",
+     "date": "2026-12-07",
+     "detail": "Engineering data exchange format for use in industrial automation systems engineering - Automation Markup Language - Part 5: Communication",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65E"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC/TR 62453-51-90:2017 — publicerad",
+     "source": "https://elstandard.se/standard/1845501",
+     "date": "2026-12-07",
+     "detail": "Field device tool (FDT) interface specification - Part 51-90: Communication implementation for common object model - IEC 61784 CPF 9",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65E"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "remiss",
+     "title": "(draft)  — remiss",
+     "source": "https://elstandard.se/standard/4125301",
+     "date": "2026-12-07",
+     "detail": "",
+     "tags": [
+      "TK 64",
+      "TC 64"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61000-6-3:2026/C1:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3859001",
+     "date": "2026-12-07",
+     "detail": "Electromagnetic compatibility (EMC) - Part 6-3: Generic standards - Emission standard for equipment in residential locations",
+     "tags": [
+      "TK EMC",
+      "CISPR/CIS/H"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-4-2:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-07",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-5-23:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-07",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-5-24:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-07",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC/TR 61131-8:2017 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-07",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "CISPR 16-1-1:2010/A1:2010 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-07",
+     "detail": "",
+     "tags": [
+      "TK EMC"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "platforms_overview",
+   "activity": "Standards & Platforms working group",
+   "stats": {
+    "repos": 20
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "FIWARE/context.Orion-LD — Orion-LD version 1.14.0",
+     "source": "https://github.com/FIWARE/context.Orion-LD/releases/tag/1.14.0",
+     "date": "2026-12-07T09:25:41Z",
+     "detail": "NGSI-LD context broker (MIM1)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "eclipse-ditto/ditto — 3.9.11",
+     "source": "https://github.com/eclipse-ditto/ditto/releases/tag/3.9.11",
+     "date": "2026-12-04T16:15:40Z",
+     "detail": "Digital twin framework",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "home-assistant/core — 2026.12.0",
+     "source": "https://github.com/home-assistant/core/releases/tag/2026.12.0",
+     "date": "2026-12-02T18:57:16Z",
+     "detail": "Home automation (Matter/Thread adoption signal)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "home-assistant/core — 2026.12.0b7",
+     "source": "https://github.com/home-assistant/core/releases/tag/2026.12.0b7",
+     "date": "2026-12-02T16:16:15Z",
+     "detail": "Home automation (Matter/Thread adoption signal)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "home-assistant/core — 2026.12.0b6",
+     "source": "https://github.com/home-assistant/core/releases/tag/2026.12.0b6",
+     "date": "2026-12-02T11:49:44Z",
+     "detail": "Home automation (Matter/Thread adoption signal)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "home-assistant/core — 2026.12.0b5",
+     "source": "https://github.com/home-assistant/core/releases/tag/2026.12.0b5",
+     "date": "2026-12-02T00:35:39Z",
+     "detail": "Home automation (Matter/Thread adoption signal)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "home-assistant/core — 2026.12.0b4",
+     "source": "https://github.com/home-assistant/core/releases/tag/2026.12.0b4",
+     "date": "2026-12-01T23:54:35Z",
+     "detail": "Home automation (Matter/Thread adoption signal)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "openhab/openhab-core — 5.3.0.M6",
+     "source": "https://github.com/openhab/openhab-core/releases/tag/5.3.0.M6",
+     "date": "2026-12-04T22:21:34Z",
+     "detail": "Home/building automation",
+     "tags": [
+      "platform"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "eu_monitor",
+   "activity": "EU engagement and monitoring",
+   "stats": {
+    "queries": 6
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "eu_monitor",
+     "kind": "funding-call",
+     "title": "43152860101226211nl: Local Digital Twins for Smart and Sustainable Communities",
+     "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/43152860101226211nl",
+     "date": null,
+     "detail": "status Ongoing; query '\"local digital twins\"'",
+     "tags": [
+      "funding"
+     ]
+    },
+    {
+     "agent": "eu_monitor",
+     "kind": "funding-call",
+     "title": "43108390101135988nl: AI-Enabled Data Lifecycles Optimization and Data Spaces Integration for Increased Efficiency and Interoperability",
+     "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/43108390101135988nl",
+     "date": null,
+     "detail": "status Ongoing; query 'interoperability data spaces'",
+     "tags": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "county_iot",
+   "activity": "County-wide IoT",
+   "stats": {
+    "ted_total": 0
+   },
+   "errors": [],
+   "findings": []
+  },
+  {
+   "name": "municipal_iot",
+   "activity": "Municipal IoT",
+   "stats": {},
+   "errors": [],
+   "findings": [
+    {
+     "agent": "municipal_iot",
+     "kind": "note",
+     "title": "OASC Welcomes New Members and Partners",
+     "source": "https://oascities.org/oasc-welcomes-new-members-and-partners/",
+     "date": "Thu, 03 Dec 2026 10:50:33 +0000",
+     "detail": "",
+     "tags": [
+      "OASC"
+     ]
+    },
+    {
+     "agent": "municipal_iot",
+     "kind": "note",
+     "title": "How ready is your city? Understanding the capabilities behind digital transformation",
+     "source": "https://oascities.org/how-ready-is-your-city-understanding-the-capabilities-behind-digital-transformation/",
+     "date": "Thu, 03 Dec 2026 10:25:49 +0000",
+     "detail": "",
+     "tags": [
+      "OASC"
+     ]
+    },
+    {
+     "agent": "municipal_iot",
+     "kind": "note",
+     "title": "Playbook link not answering: https://www.iso.org/standard/88800.html",
+     "source": "https://www.iso.org/standard/88800.html",
+     "date": "2026-12-07",
+     "detail": "",
+     "tags": [
+      "playbook",
+      "dead-link"
+     ]
+    }
+   ]
+  }
+ ]
+}
