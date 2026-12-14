@@ -1,0 +1,549 @@
+{
+ "period": "2026-W51",
+ "cadence": "weekly",
+ "generated": "2026-12-14",
+ "agents": [
+  {
+   "name": "standards_watch",
+   "activity": "Standardisation",
+   "stats": {
+    "watchlist": 19,
+    "docs_tracked": 4694,
+    "baseline_run": false,
+    "pipeline_open": 17
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "standards_watch",
+     "kind": "nwp",
+     "title": "(draft)  — new_work_proposal",
+     "source": "https://elstandard.se/standard/4127901",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "SK 1",
+      "SyC Smart Energy"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-4-2:2023 — publicerad",
+     "source": "https://elstandard.se/standard/2983401",
+     "date": "2026-12-14",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 4-2: Data-link layer protocol specification - Type 2 elements",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-5-23:2023 — publicerad",
+     "source": "https://elstandard.se/standard/2983501",
+     "date": "2026-12-14",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 5-23: Application layer service definition - Type 23 elements",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-5-24:2023 — publicerad",
+     "source": "https://elstandard.se/standard/2983601",
+     "date": "2026-12-14",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 5-24: Application layer service definition - Type 24 elements",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC/TR 61131-8:2017 — publicerad",
+     "source": "https://elstandard.se/standard/1902201",
+     "date": "2026-12-14",
+     "detail": "Industrial-process measurement and control - Programmable controllers - Part 8: Guidelines for the application and implementation of programming languages",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65B"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "CISPR 16-1-1:2010/A1:2010 — upphavd",
+     "source": "https://elstandard.se/standard/874001",
+     "date": "2026-12-14",
+     "detail": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
+     "tags": [
+      "TK EMC",
+      "CISPR"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "nwp",
+     "title": "(draft)  — new_work_proposal",
+     "source": "https://elstandard.se/standard/4126301",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 69",
+      "TC 69"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": " — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK IoT"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-5-28:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-1:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-3-24:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-3-4:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-5-26:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-27:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61784-1-4:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-14:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-15:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-18:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-19:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-2:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-20:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-3:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-4:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-5:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-6-9:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 62264-3:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-4-1:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-4-11:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-4-12:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-4-13:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-4-14:2007 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": " — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 215"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": " — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "TK 8"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "platforms_overview",
+   "activity": "Standards & Platforms working group",
+   "stats": {
+    "repos": 20
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "thingsboard/thingsboard — ThingsBoard 4.4.2 Release",
+     "source": "https://github.com/thingsboard/thingsboard/releases/tag/v4.4.2",
+     "date": "2026-12-09T09:20:55Z",
+     "detail": "IoT platform",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "home-assistant/core — 2026.12.2",
+     "source": "https://github.com/home-assistant/core/releases/tag/2026.12.2",
+     "date": "2026-12-10T20:30:43Z",
+     "detail": "Home automation (Matter/Thread adoption signal)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "home-assistant/core — 2026.12.1",
+     "source": "https://github.com/home-assistant/core/releases/tag/2026.12.1",
+     "date": "2026-12-07T18:38:25Z",
+     "detail": "Home automation (Matter/Thread adoption signal)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "edgexfoundry/edgex-go — v4.1.0-dev.146",
+     "source": "https://github.com/edgexfoundry/edgex-go/releases/tag/v4.1.0-dev.146",
+     "date": "2026-12-10T00:08:45Z",
+     "detail": "Edge platform (LF Edge)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "edgexfoundry/edgex-go — v4.1.0-dev.145",
+     "source": "https://github.com/edgexfoundry/edgex-go/releases/tag/v4.1.0-dev.145",
+     "date": "2026-12-08T10:36:27Z",
+     "detail": "Edge platform (LF Edge)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "edgexfoundry/edgex-go — v4.1.0-dev.144",
+     "source": "https://github.com/edgexfoundry/edgex-go/releases/tag/v4.1.0-dev.144",
+     "date": "2026-12-08T07:12:26Z",
+     "detail": "Edge platform (LF Edge)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "openremote/openremote — 1.36.0",
+     "source": "https://github.com/openremote/core/releases/tag/1.36.0",
+     "date": "2026-12-14T15:43:00Z",
+     "detail": "Open IoT platform",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "openhab/openhab-core — 5.3.0.M7",
+     "source": "https://github.com/openhab/openhab-core/releases/tag/5.3.0.M7",
+     "date": "2026-12-13T14:22:31Z",
+     "detail": "Home/building automation",
+     "tags": [
+      "platform"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "eu_monitor",
+   "activity": "EU engagement and monitoring",
+   "stats": {
+    "queries": 6
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "eu_monitor",
+     "kind": "funding-call",
+     "title": "43108390101135988hu: AI-Enabled Data Lifecycles Optimization and Data Spaces Integration for Increased Efficiency and Interoperability",
+     "source": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/43108390101135988hu",
+     "date": null,
+     "detail": "status Ongoing; query 'interoperability data spaces'",
+     "tags": [
+      "funding"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "county_iot",
+   "activity": "County-wide IoT",
+   "stats": {
+    "ted_total": 0
+   },
+   "errors": [],
+   "findings": []
+  },
+  {
+   "name": "municipal_iot",
+   "activity": "Municipal IoT",
+   "stats": {},
+   "errors": [],
+   "findings": [
+    {
+     "agent": "municipal_iot",
+     "kind": "note",
+     "title": "OASC Joins the European Laboratory for Artificial Intelligence (ELAI) as a Supporter",
+     "source": "https://oascities.org/oasc-joins-the-european-laboratory-for-artificial-intelligence-elai-as-a-supporter/",
+     "date": "Tue, 17 Nov 2026 14:06:18 +0000",
+     "detail": "",
+     "tags": [
+      "OASC"
+     ]
+    },
+    {
+     "agent": "municipal_iot",
+     "kind": "note",
+     "title": "Playbook link not answering: https://www.iso.org/standard/88800.html",
+     "source": "https://www.iso.org/standard/88800.html",
+     "date": "2026-12-14",
+     "detail": "",
+     "tags": [
+      "playbook",
+      "dead-link"
+     ]
+    }
+   ]
+  }
+ ]
+}
