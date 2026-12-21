@@ -245,5 +245,16 @@
  "https://github.com/edgexfoundry/edgex-go/releases/tag/v4.1.0-dev.145": "2026-12-14",
  "https://github.com/edgexfoundry/edgex-go/releases/tag/v4.1.0-dev.144": "2026-12-14",
  "https://github.com/openremote/core/releases/tag/1.36.0": "2026-12-14",
- "https://github.com/openhab/openhab-core/releases/tag/5.3.0.M7": "2026-12-14"
+ "https://github.com/openhab/openhab-core/releases/tag/5.3.0.M7": "2026-12-14",
+ "https://github.com/stellio-hub/stellio-context-broker/releases/tag/2.40.0": "2026-12-21",
+ "https://github.com/OS2iot/OS2iot-backend/releases/tag/v1.13.0": "2026-12-21",
+ "https://github.com/eclipse-ditto/ditto/releases/tag/3.9.12": "2026-12-21",
+ "https://github.com/eclipse-ditto/ditto/releases/tag/3.8.17": "2026-12-21",
+ "https://github.com/home-assistant/core/releases/tag/2026.12.3": "2026-12-21",
+ "https://github.com/node-red/node-red/releases/tag/5.0.12": "2026-12-21",
+ "https://github.com/node-red/node-red/releases/tag/4.1.20": "2026-12-21",
+ "https://github.com/node-red/node-red/releases/tag/5.0.11": "2026-12-21",
+ "https://github.com/node-red/node-red/releases/tag/4.1.19": "2026-12-21",
+ "https://github.com/edgexfoundry/edgex-go/releases/tag/v4.1.0-dev.147": "2026-12-21",
+ "https://github.com/openhab/openhab-core/releases/tag/5.3.0.RC1": "2026-12-21"
 }

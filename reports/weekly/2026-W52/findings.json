@@ -1,0 +1,813 @@
+{
+ "period": "2026-W52",
+ "cadence": "weekly",
+ "generated": "2026-12-21",
+ "agents": [
+  {
+   "name": "standards_watch",
+   "activity": "Standardisation",
+   "stats": {
+    "watchlist": 19,
+    "docs_tracked": 4725,
+    "baseline_run": false,
+    "pipeline_open": 20
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "standards_watch",
+     "kind": "nwp",
+     "title": "(draft)  — new_work_proposal",
+     "source": "https://elstandard.se/standard/4131701",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "SK 1",
+      "SyC Smart Energy"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "nwp",
+     "title": "(draft)  — new_work_proposal",
+     "source": "https://elstandard.se/standard/4132501",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "SK 1",
+      "SyC Smart Energy"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61512-1, utg 2:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3864301",
+     "date": "2026-12-21",
+     "detail": "Satsstyrning - Del 1: Modeller och terminologi",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65A"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 62541-100, utg 2:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3864401",
+     "date": "2026-12-21",
+     "detail": "OPC unified architecture - Del 100: Gränssnitt för utrustning",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65E"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 62541-4, utg 4:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3864501",
+     "date": "2026-12-21",
+     "detail": "OPC unified architecture - Del 4: Tjänster",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65E"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 62541-4, utg 4:2026 RLV — publicerad",
+     "source": "https://elstandard.se/standard/3864601",
+     "date": "2026-12-21",
+     "detail": "OPC unified architecture - Del 4: Tjänster",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65E"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 62541-8, utg 4:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3864701",
+     "date": "2026-12-21",
+     "detail": "OPC unified architecture - Del 8: Dataåtkomst",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65E"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 62541-8, utg 4:2026 RLV — publicerad",
+     "source": "https://elstandard.se/standard/3864801",
+     "date": "2026-12-21",
+     "detail": "OPC unified architecture - Del 8: Dataåtkomst",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65E"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 62541-12, utg 2:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3864901",
+     "date": "2026-12-21",
+     "detail": "OPC Unified architecture - Del 12: Upptäcktsprocess och globala tjänster",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65E"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 62541-2, utg 1:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3865001",
+     "date": "2026-12-21",
+     "detail": "OPC unified architecture - Del 2: Säkerhetsmodell",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65E"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 62541-17, utg 1:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3865101",
+     "date": "2026-12-21",
+     "detail": "OPC unified arcitecture – Del 17: Aliasnamn",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65E"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-5-28:2023 — publicerad",
+     "source": "https://elstandard.se/standard/2983901",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 5-28: Application layer service definition - Type 28 elements",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-1:2023 — publicerad",
+     "source": "https://elstandard.se/standard/2984801",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 1: Overview and guidance for the IEC 61158 and IEC 61784 series",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-3-24:2023 — publicerad",
+     "source": "https://elstandard.se/standard/2984901",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 3-24: Data-link layer service definition - Type 24 elements",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-3-4:2023 — publicerad",
+     "source": "https://elstandard.se/standard/2985001",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 3-4: Data-link layer service definition - Type 4 elements",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-5-26:2023 — publicerad",
+     "source": "https://elstandard.se/standard/2985101",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 5-26: Application layer service definition - Type 26 elements",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-27:2023 — publicerad",
+     "source": "https://elstandard.se/standard/2985201",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-27: Application layer protocol specification - Type 27 elements",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61784-1-4:2023 — publicerad",
+     "source": "https://elstandard.se/standard/2986301",
+     "date": "2026-12-21",
+     "detail": "Industrial networks - Profiles - Part 1-4: Fieldbus profiles - Communication Profile Family 4",
+     "tags": [
+      "TK 65",
+      "TC 65/SC 65C"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-4-1:2007 — upphavd",
+     "source": "https://elstandard.se/standard/422101",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 4-1: Data-link layer protocol specification - Type 1 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-4-11:2007 — upphavd",
+     "source": "https://elstandard.se/standard/422301",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 4-11: Data-link layer protocol specification - Type 11 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-4-12:2007 — upphavd",
+     "source": "https://elstandard.se/standard/422501",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 4-12: Data-link layer protocol specification - Type 12 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-4-13:2007 — upphavd",
+     "source": "https://elstandard.se/standard/422701",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 4-13: Data-link layer protocol specification - Type 13 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-4-14:2007 — upphavd",
+     "source": "https://elstandard.se/standard/422901",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 4-14: Data-link layer protocol specification - Type 14 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-14:2007 — upphavd",
+     "source": "https://elstandard.se/standard/411101",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-14: Application layer protocol specification - Type 14 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-15:2007 — upphavd",
+     "source": "https://elstandard.se/standard/411301",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-15: Application layer protocol specification - Type 15 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-18:2007 — upphavd",
+     "source": "https://elstandard.se/standard/411901",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-18: Application layer protocol specification - Type 18 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-19:2007 — upphavd",
+     "source": "https://elstandard.se/standard/412101",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-19: Application layer protocol specification - Type 19 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-2:2007 — upphavd",
+     "source": "https://elstandard.se/standard/412301",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-2: Application layer protocol specification - Type 2 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-20:2007 — upphavd",
+     "source": "https://elstandard.se/standard/412501",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-20: Application layer protocol specification - Type 20 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-3:2007 — upphavd",
+     "source": "https://elstandard.se/standard/412701",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-3: Application layer protocol specification - Type 3 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-4:2007 — upphavd",
+     "source": "https://elstandard.se/standard/412901",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-4: Application layer protocol specification - Type 4 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-5:2007 — upphavd",
+     "source": "https://elstandard.se/standard/413101",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-5: Application layer protocol specification - Type 5 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 61158-6-9:2007 — upphavd",
+     "source": "https://elstandard.se/standard/413701",
+     "date": "2026-12-21",
+     "detail": "Industrial communication networks - Fieldbus specifications - Part 6-9: Application layer protocol specification - Type 9 elements",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "IEC 62264-3:2007 — upphavd",
+     "source": "https://elstandard.se/standard/414301",
+     "date": "2026-12-21",
+     "detail": "Enterprise-control system integration - Part 3: Activity models of manufacturing operations management",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "nwp",
+     "title": "(draft)  — new_work_proposal",
+     "source": "https://elstandard.se/standard/4132401",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 65",
+      "TC 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "remiss",
+     "title": "(draft)  — remiss",
+     "source": "https://elstandard.se/standard/4134401",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 64",
+      "TC 64"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "remiss",
+     "title": "(draft)  — remiss",
+     "source": "https://elstandard.se/standard/4134501",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 64",
+      "TC 64"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61000-4-29, utg 2:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3867901",
+     "date": "2026-12-21",
+     "detail": "Elektromagnetisk kompatibilitet (EMC) - Del 4-29: Mät- och provningsmetoder - Provning av immunitet mot kortvariga spänningssänkningar, spänningsavbrott och spänningsvariationer vid likströmsmatning",
+     "tags": [
+      "TK EMC",
+      "TC 77/SC 77A"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN IEC 61000-4-29, utg 2:2026 RLV — publicerad",
+     "source": "https://elstandard.se/standard/3868001",
+     "date": "2026-12-21",
+     "detail": "Elektromagnetisk kompatibilitet (EMC) - Del 4-29: Mät- och provningsmetoder - Provning av immunitet mot kortvariga spänningssänkningar, spänningsavbrott och spänningsvariationer vid likströmsmatning",
+     "tags": [
+      "TK EMC",
+      "TC 77/SC 77A"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN 50600-3-1, utg 2:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3867701",
+     "date": "2026-12-21",
+     "detail": "Datahallsutrymmen och tillhörande system - Del 3-1: Information för förvaltning och drift",
+     "tags": [
+      "TK 215",
+      ""
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "new-doc",
+     "title": "SS-EN 50600-1, utg 3:2026 — publicerad",
+     "source": "https://elstandard.se/standard/3867801",
+     "date": "2026-12-21",
+     "detail": "Datahallsutrymmen och tillhörande system - Del 1: Allmänt",
+     "tags": [
+      "TK 215",
+      ""
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": " — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK IoT"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": " — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61158-3-28:2023 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61131-9:2022 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 62657-3:2022 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 61918:2018+AMD1:2022 CSV — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 62714-5:2022 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 60751:2022 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 62541-10:2020 — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    },
+    {
+     "agent": "standards_watch",
+     "kind": "withdrawn",
+     "title": "IEC 62541-10:2020 RLV — no longer in catalogue",
+     "source": "https://elstandard.se/",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "TK 65"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "platforms_overview",
+   "activity": "Standards & Platforms working group",
+   "stats": {
+    "repos": 20
+   },
+   "errors": [],
+   "findings": [
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "stellio-hub/stellio-context-broker — 2.40.0 🌈",
+     "source": "https://github.com/stellio-hub/stellio-context-broker/releases/tag/2.40.0",
+     "date": "2026-12-21T06:57:52Z",
+     "detail": "NGSI-LD broker (EGM)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "OS2iot/OS2IoT-backend — v1.13.0 - Data target restructure",
+     "source": "https://github.com/OS2iot/OS2iot-backend/releases/tag/v1.13.0",
+     "date": "2026-12-18T13:43:20Z",
+     "detail": "Danish municipal shared IoT platform",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "eclipse-ditto/ditto — 3.9.12",
+     "source": "https://github.com/eclipse-ditto/ditto/releases/tag/3.9.12",
+     "date": "2026-12-18T20:16:16Z",
+     "detail": "Digital twin framework",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "eclipse-ditto/ditto — 3.8.17",
+     "source": "https://github.com/eclipse-ditto/ditto/releases/tag/3.8.17",
+     "date": "2026-12-18T20:16:09Z",
+     "detail": "Digital twin framework",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "home-assistant/core — 2026.12.3",
+     "source": "https://github.com/home-assistant/core/releases/tag/2026.12.3",
+     "date": "2026-12-19T21:13:25Z",
+     "detail": "Home automation (Matter/Thread adoption signal)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "node-red/node-red — 5.0.12: Maintenance Release",
+     "source": "https://github.com/node-red/node-red/releases/tag/5.0.12",
+     "date": "2026-12-18T11:07:31Z",
+     "detail": "Flow tooling",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "node-red/node-red — 4.1.20: Maintenance Release",
+     "source": "https://github.com/node-red/node-red/releases/tag/4.1.20",
+     "date": "2026-12-18T11:22:38Z",
+     "detail": "Flow tooling",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "node-red/node-red — 5.0.11",
+     "source": "https://github.com/node-red/node-red/releases/tag/5.0.11",
+     "date": "2026-12-16T15:51:40Z",
+     "detail": "Flow tooling",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "node-red/node-red — 4.1.19: Maintenance Release",
+     "source": "https://github.com/node-red/node-red/releases/tag/4.1.19",
+     "date": "2026-12-16T16:27:10Z",
+     "detail": "Flow tooling",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "edgexfoundry/edgex-go — v4.1.0-dev.147",
+     "source": "https://github.com/edgexfoundry/edgex-go/releases/tag/v4.1.0-dev.147",
+     "date": "2026-12-21T02:42:45Z",
+     "detail": "Edge platform (LF Edge)",
+     "tags": [
+      "platform"
+     ]
+    },
+    {
+     "agent": "platforms_overview",
+     "kind": "market",
+     "title": "openhab/openhab-core — 5.3.0.RC1",
+     "source": "https://github.com/openhab/openhab-core/releases/tag/5.3.0.RC1",
+     "date": "2026-12-18T15:00:03Z",
+     "detail": "Home/building automation",
+     "tags": [
+      "platform"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "eu_monitor",
+   "activity": "EU engagement and monitoring",
+   "stats": {
+    "queries": 6
+   },
+   "errors": [],
+   "findings": []
+  },
+  {
+   "name": "county_iot",
+   "activity": "County-wide IoT",
+   "stats": {
+    "ted_total": 0
+   },
+   "errors": [],
+   "findings": []
+  },
+  {
+   "name": "municipal_iot",
+   "activity": "Municipal IoT",
+   "stats": {},
+   "errors": [],
+   "findings": [
+    {
+     "agent": "municipal_iot",
+     "kind": "note",
+     "title": "Editorial | December 2026",
+     "source": "https://oascities.org/editorial-december-2026-2/",
+     "date": "Wed, 16 Dec 2026 17:21:06 +0000",
+     "detail": "",
+     "tags": [
+      "OASC"
+     ]
+    },
+    {
+     "agent": "municipal_iot",
+     "kind": "note",
+     "title": "OASC Joins the European Laboratory for Artificial Intelligence (ELAI) as a Partner",
+     "source": "https://oascities.org/oasc-joins-the-european-laboratory-for-artificial-intelligence-elai-as-a-partner/",
+     "date": "Tue, 17 Nov 2026 14:06:18 +0000",
+     "detail": "",
+     "tags": [
+      "OASC"
+     ]
+    },
+    {
+     "agent": "municipal_iot",
+     "kind": "note",
+     "title": "Playbook link not answering: https://www.iso.org/standard/88800.html",
+     "source": "https://www.iso.org/standard/88800.html",
+     "date": "2026-12-21",
+     "detail": "",
+     "tags": [
+      "playbook",
+      "dead-link"
+     ]
+    }
+   ]
+  }
+ ]
+}
