@@ -1,5 +1,35 @@
 [
  {
+  "id": "3867901",
+  "name": "SS-EN IEC 61000-4-29, utg 2:2026",
+  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-29: Mät- och provningsmetoder - Provning av immunitet mot kortvariga spänningssänkningar, spänningsavbrott och spänningsvariationer vid likströmsmatning",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77A",
+  "determination_date": "2026-12-14",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3867901"
+ },
+ {
+  "id": "3868001",
+  "name": "SS-EN IEC 61000-4-29, utg 2:2026 RLV",
+  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-29: Mät- och provningsmetoder - Provning av immunitet mot kortvariga spänningssänkningar, spänningsavbrott och spänningsvariationer vid likströmsmatning",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77A",
+  "determination_date": "2026-12-14",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3868001"
+ },
+ {
   "id": "3854101",
   "name": "SS-EN IEC 61000-6-3, utg 4:2026",
   "title": "Elektromagnetisk kompatibilitet (EMC) - Del 6-3: Generella fordringar - Emission från utrustning i bostäder och liknande miljöer",
@@ -150,6 +180,21 @@
   "url": "https://elstandard.se/standard/3704301"
  },
  {
+  "id": "3690401",
+  "name": "SS-EN IEC 61000-4-41, utg 1:2025",
+  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-41: Mät- och provningsmetoder - Provning av immunitet mot bredbandiga utstrålade störningar",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77B",
+  "determination_date": "2025-10-21",
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3690401"
+ },
+ {
   "id": "3687301",
   "name": "SS-EN IEC 55011, utg 6:2025 CMV",
   "title": "Utrustning för industriellt, vetenskapligt och medicinskt bruk (ISM-utrustning) - Radiostörningar - Gränsvärden och mätmetoder",
@@ -178,21 +223,6 @@
   "pub_year": 2025,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3687401"
- },
- {
-  "id": "3690401",
-  "name": "SS-EN IEC 61000-4-41, utg 1:2025",
-  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-41: Mät- och provningsmetoder - Provning av immunitet mot bredbandiga utstrålade störningar",
-  "prefix": "SS-EN IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77/SC 77B",
-  "determination_date": "2025-10-21",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3690401"
  },
  {
   "id": "3637601",
@@ -2235,21 +2265,6 @@
   "url": "https://elstandard.se/standard/199901"
  },
  {
-  "id": "334201",
-  "name": "SS-EN 61000-4-17, utg 1:1999/A1:2004",
-  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-17: Mät- och provningsmetoder - Provning av immunitet mot rippel på likspänningsingång",
-  "prefix": "SS-EN",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77",
-  "determination_date": "2004-06-27",
-  "annulment_date": null,
-  "pub_year": 1999,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/334201"
- },
- {
   "id": "245801",
   "name": "SS-EN 61000-4-14, utg 1:1999/A1:2004",
   "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-14: Mät- och provningsmetoder - Provning av immunitet mot spänningsvariationer",
@@ -2263,6 +2278,21 @@
   "pub_year": 1999,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/245801"
+ },
+ {
+  "id": "334201",
+  "name": "SS-EN 61000-4-17, utg 1:1999/A1:2004",
+  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-17: Mät- och provningsmetoder - Provning av immunitet mot rippel på likspänningsingång",
+  "prefix": "SS-EN",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77",
+  "determination_date": "2004-06-27",
+  "annulment_date": null,
+  "pub_year": 1999,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/334201"
  },
  {
   "id": "278601",
@@ -2593,6 +2623,21 @@
   "pub_year": 2026,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3806601"
+ },
+ {
+  "id": "3859001",
+  "name": "IEC 61000-6-3:2026/C1:2026",
+  "title": "Electromagnetic compatibility (EMC) - Part 6-3: Generic standards - Emission standard for equipment in residential locations",
+  "prefix": "IEC",
+  "doc_type": "Corrigendum",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/H",
+  "determination_date": "2027-01-26",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3859001"
  },
  {
   "id": "3756201",
@@ -2985,21 +3030,6 @@
   "url": "https://elstandard.se/standard/3013201"
  },
  {
-  "id": "3020601",
-  "name": "IEC/TR 61000-2-15:2023",
-  "title": "Electromagnetic compatibility - Part 2-15: Description of the characteristics of networks with high penetration of power electronics equipment",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77/SC 77A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3020601"
- },
- {
   "id": "2975101",
   "name": "IEC/TR 61000-1-1:2023",
   "title": "Electromagnetic compatibility (EMC) - Part 1-1: General - Application and interpretation of fundamental definitions and terms",
@@ -3013,6 +3043,21 @@
   "pub_year": 2023,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2975101"
+ },
+ {
+  "id": "3020601",
+  "name": "IEC/TR 61000-2-15:2023",
+  "title": "Electromagnetic compatibility - Part 2-15: Description of the characteristics of networks with high penetration of power electronics equipment",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3020601"
  },
  {
   "id": "3078001",
@@ -3345,36 +3390,6 @@
   "url": "https://elstandard.se/standard/3003501"
  },
  {
-  "id": "2230901",
-  "name": "CISPR/TR 29:2020",
-  "title": "Television broadcast receivers and associated equipment - Immunity characteristics - Methods of objective picture assessment",
-  "prefix": "CISPR/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/I",
-  "determination_date": "2024-03-17",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2230901"
- },
- {
-  "id": "2231001",
-  "name": "CISPR/TR 29:2020 RLV",
-  "title": "Television broadcast receivers and associated equipment - Immunity characteristics - Methods of objective picture assessment",
-  "prefix": "CISPR/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/I",
-  "determination_date": "2024-03-17",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2231001"
- },
- {
   "id": "2294901",
   "name": "CISPR/TR 16-3:2020",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 3: CISPR technical reports",
@@ -3403,6 +3418,36 @@
   "pub_year": 2024,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2295001"
+ },
+ {
+  "id": "2230901",
+  "name": "CISPR/TR 29:2020",
+  "title": "Television broadcast receivers and associated equipment - Immunity characteristics - Methods of objective picture assessment",
+  "prefix": "CISPR/TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/I",
+  "determination_date": "2024-03-17",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2230901"
+ },
+ {
+  "id": "2231001",
+  "name": "CISPR/TR 29:2020 RLV",
+  "title": "Television broadcast receivers and associated equipment - Immunity characteristics - Methods of objective picture assessment",
+  "prefix": "CISPR/TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/I",
+  "determination_date": "2024-03-17",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2231001"
  },
  {
   "id": "2102401",
@@ -3450,21 +3495,6 @@
   "url": "https://elstandard.se/standard/2046401"
  },
  {
-  "id": "2149301",
-  "name": "CISPR 32:2015+AMD1:2019 CSV",
-  "title": "Electromagnetic compatibility of multimedia equipment - Emission requirements",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/I",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2149301"
- },
- {
   "id": "2107801",
   "name": "CISPR 16-1-1:2019",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
@@ -3495,19 +3525,19 @@
   "url": "https://elstandard.se/standard/2118801"
  },
  {
-  "id": "2775301",
-  "name": "IEC 61000-3-2:2018/A1:2020/IS1:2021",
-  "title": "Electromagnetic compatibility (EMC) - Part 3-2: Limits - Limits for harmonic current emissions (equipment input current ≤ 16 A per phase)",
-  "prefix": "IEC",
-  "doc_type": "IS",
+  "id": "2149301",
+  "name": "CISPR 32:2015+AMD1:2019 CSV",
+  "title": "Electromagnetic compatibility of multimedia equipment - Emission requirements",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK EMC",
-  "committee_intl": "TC 77/SC 77A",
+  "committee_intl": "CISPR/CIS/I",
   "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2018,
+  "pub_year": 2015,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/2775301"
+  "url": "https://elstandard.se/standard/2149301"
  },
  {
   "id": "1926701",
@@ -3583,6 +3613,21 @@
   "pub_year": 2002,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1974601"
+ },
+ {
+  "id": "2775301",
+  "name": "IEC 61000-3-2:2018/A1:2020/IS1:2021",
+  "title": "Electromagnetic compatibility (EMC) - Part 3-2: Limits - Limits for harmonic current emissions (equipment input current ≤ 16 A per phase)",
+  "prefix": "IEC",
+  "doc_type": "IS",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2775301"
  },
  {
   "id": "3611701",
@@ -3675,51 +3720,6 @@
   "url": "https://elstandard.se/standard/3286201"
  },
  {
-  "id": "1849701",
-  "name": "IEC 61000-2-2:2002+AMD1:2017 CSV",
-  "title": "Electromagnetic compatibility (EMC) - Part 2-2: Environment - Compatibility levels for low-frequency conducted disturbances and signalling in public low-voltage power supply systems",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2002,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1849701"
- },
- {
-  "id": "1855701",
-  "name": "IEC 61000-4-12:2017",
-  "title": "Electromagnetic compatibility (EMC) - Part 4-12: Testing and measurement techniques - Ring wave immunity test",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77/SC 77B",
-  "determination_date": "2018-01-23",
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1855701"
- },
- {
-  "id": "1855801",
-  "name": "IEC 61000-4-12:2017 RLV",
-  "title": "Electromagnetic compatibility (EMC) - Part 4-12: Testing and measurement techniques - Ring wave immunity test",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77/SC 77B",
-  "determination_date": "2018-01-23",
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1855801"
- },
- {
   "id": "1802901",
   "name": "IEC 61000-4-39:2017",
   "title": "Electromagnetic compatibility (EMC) - Part 4-39: Testing and measurement techniques - Radiated fields in close proximity - Immunity test",
@@ -3780,6 +3780,51 @@
   "url": "https://elstandard.se/standard/1832901"
  },
  {
+  "id": "1849701",
+  "name": "IEC 61000-2-2:2002+AMD1:2017 CSV",
+  "title": "Electromagnetic compatibility (EMC) - Part 2-2: Environment - Compatibility levels for low-frequency conducted disturbances and signalling in public low-voltage power supply systems",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2002,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1849701"
+ },
+ {
+  "id": "1855701",
+  "name": "IEC 61000-4-12:2017",
+  "title": "Electromagnetic compatibility (EMC) - Part 4-12: Testing and measurement techniques - Ring wave immunity test",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77B",
+  "determination_date": "2018-01-23",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1855701"
+ },
+ {
+  "id": "1855801",
+  "name": "IEC 61000-4-12:2017 RLV",
+  "title": "Electromagnetic compatibility (EMC) - Part 4-12: Testing and measurement techniques - Ring wave immunity test",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77B",
+  "determination_date": "2018-01-23",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1855801"
+ },
+ {
   "id": "1779301",
   "name": "IEC/TR 61000-2-5:2017",
   "title": "Electromagnetic compatibility (EMC) - Part 2-5: Environment - Description and classification of electromagnetic environments",
@@ -3810,6 +3855,21 @@
   "url": "https://elstandard.se/standard/1779401"
  },
  {
+  "id": "1779101",
+  "name": "CISPR 16-1-6:2014+AMD1:2017 CSV",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-6: Radio disturbance and immunity measuring apparatus - EMC antenna calibration",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1779101"
+ },
+ {
   "id": "1850701",
   "name": "CISPR 16-2-1:2014+AMD1:2017 CSV",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 2-1: Methods of measurement of disturbances and immunity - Conducted disturbance measurements",
@@ -3838,21 +3898,6 @@
   "pub_year": 2014,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1892901"
- },
- {
-  "id": "1779101",
-  "name": "CISPR 16-1-6:2014+AMD1:2017 CSV",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-6: Radio disturbance and immunity measuring apparatus - EMC antenna calibration",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1779101"
  },
  {
   "id": "1890301",
@@ -4140,36 +4185,6 @@
   "url": "https://elstandard.se/standard/1671001"
  },
  {
-  "id": "1657401",
-  "name": "CISPR 16-1-3:2004+AMD1:2016 CSV",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-3: Radio disturbance and immunity measuring apparatus - Ancillary equipment - Disturbance power",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1657401"
- },
- {
-  "id": "1713901",
-  "name": "CISPR 35:2016",
-  "title": "Electromagnetic compatibility of multimedia equipment - Immunity requirements",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": "2017-09-05",
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1713901"
- },
- {
   "id": "1730301",
   "name": "CISPR 16-2-3:2016",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 2-3: Methods of measurement of disturbances and immunity - Radiated disturbance measurements",
@@ -4215,19 +4230,34 @@
   "url": "https://elstandard.se/standard/1769501"
  },
  {
-  "id": "3014901",
-  "name": "CISPR 16-2-3:2016/A2:2023",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 2-3: Methods of measurement of disturbances and immunity - Radiated disturbance measurements",
+  "id": "1657401",
+  "name": "CISPR 16-1-3:2004+AMD1:2016 CSV",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-3: Radio disturbance and immunity measuring apparatus - Ancillary equipment - Disturbance power",
   "prefix": "CISPR",
-  "doc_type": "Amendment",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/A",
-  "determination_date": "2024-03-19",
+  "committee_intl": "CISPR",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2004,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1657401"
+ },
+ {
+  "id": "1713901",
+  "name": "CISPR 35:2016",
+  "title": "Electromagnetic compatibility of multimedia equipment - Immunity requirements",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": "2017-09-05",
   "annulment_date": null,
   "pub_year": 2017,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/3014901"
+  "url": "https://elstandard.se/standard/1713901"
  },
  {
   "id": "2118701",
@@ -4245,34 +4275,19 @@
   "url": "https://elstandard.se/standard/2118701"
  },
  {
-  "id": "1702201",
-  "name": "IEC 61000-4-16:2015 RLV",
-  "title": "Electromagnetic compatibility (EMC) - Part 4-16: Testing and measurement techniques - Test for immunity to conducted, common mode disturbances in the frequency range 0 Hz to 150 kHz",
-  "prefix": "IEC",
-  "doc_type": "Standard",
+  "id": "3014901",
+  "name": "CISPR 16-2-3:2016/A2:2023",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 2-3: Methods of measurement of disturbances and immunity - Radiated disturbance measurements",
+  "prefix": "CISPR",
+  "doc_type": "Amendment",
   "status": "publicerad",
   "committee_sek": "TK EMC",
-  "committee_intl": "TC 77/SC 77A",
-  "determination_date": "2016-04-12",
+  "committee_intl": "CISPR/CIS/A",
+  "determination_date": "2024-03-19",
   "annulment_date": null,
-  "pub_year": 2016,
+  "pub_year": 2017,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1702201"
- },
- {
-  "id": "1588601",
-  "name": "IEC 61000-6-5:2015",
-  "title": "Electromagnetic compatibility (EMC) - Part 6-5: Generic standards - Immunity for equipment used in power station and substation environment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77",
-  "determination_date": "2016-01-12",
-  "annulment_date": null,
-  "pub_year": 2016,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1588601"
+  "url": "https://elstandard.se/standard/3014901"
  },
  {
   "id": "1624801",
@@ -4305,6 +4320,36 @@
   "url": "https://elstandard.se/standard/1624901"
  },
  {
+  "id": "1588601",
+  "name": "IEC 61000-6-5:2015",
+  "title": "Electromagnetic compatibility (EMC) - Part 6-5: Generic standards - Immunity for equipment used in power station and substation environment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77",
+  "determination_date": "2016-01-12",
+  "annulment_date": null,
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1588601"
+ },
+ {
+  "id": "1702201",
+  "name": "IEC 61000-4-16:2015 RLV",
+  "title": "Electromagnetic compatibility (EMC) - Part 4-16: Testing and measurement techniques - Test for immunity to conducted, common mode disturbances in the frequency range 0 Hz to 150 kHz",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77A",
+  "determination_date": "2016-04-12",
+  "annulment_date": null,
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1702201"
+ },
+ {
   "id": "1903101",
   "name": "IEC 61000-6-5:2015/C1:2017",
   "title": "Electromagnetic compatibility (EMC) - Part 6-5: Generic standards - Immunity for equipment used in power station and substation environment",
@@ -4335,21 +4380,6 @@
   "url": "https://elstandard.se/standard/1589201"
  },
  {
-  "id": "1699101",
-  "name": "CISPR 32:2015 RLV",
-  "title": "Electromagnetic compatibility of multimedia equipment - Emission requirements",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/I",
-  "determination_date": "2015-08-18",
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1699101"
- },
- {
   "id": "1539101",
   "name": "CISPR 32:2015",
   "title": "Electromagnetic compatibility of multimedia equipment - Emission requirements",
@@ -4363,6 +4393,21 @@
   "pub_year": 2015,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1539101"
+ },
+ {
+  "id": "1699101",
+  "name": "CISPR 32:2015 RLV",
+  "title": "Electromagnetic compatibility of multimedia equipment - Emission requirements",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/I",
+  "determination_date": "2015-08-18",
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1699101"
  },
  {
   "id": "1698301",
@@ -4395,21 +4440,6 @@
   "url": "https://elstandard.se/standard/2149201"
  },
  {
-  "id": "1462501",
-  "name": "IEC 61000-6-7:2014",
-  "title": "Electromagnetic compatibility (EMC) - Part 6-7: Generic standards - Immunity requirements for equipment intended to perform functions in a safety-related system (functional safety) in industrial locations",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77",
-  "determination_date": "2015-10-20",
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1462501"
- },
- {
   "id": "1394701",
   "name": "IEC 61000-4-19:2014",
   "title": "Electromagnetic compatibility (EMC) - Part 4-19: Testing and measurement techniques - Test for immunity to conducted, differential mode disturbances and signalling in the frequency range from 2 kHz to 150 kHz at a.c. power ports",
@@ -4440,6 +4470,21 @@
   "url": "https://elstandard.se/standard/1400801"
  },
  {
+  "id": "1462501",
+  "name": "IEC 61000-6-7:2014",
+  "title": "Electromagnetic compatibility (EMC) - Part 6-7: Generic standards - Immunity requirements for equipment intended to perform functions in a safety-related system (functional safety) in industrial locations",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77",
+  "determination_date": "2015-10-20",
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1462501"
+ },
+ {
   "id": "1865101",
   "name": "IEC 61000-4-5:2014/A1:2017",
   "title": "Electromagnetic compatibility (EMC) - Part 4-5: Testing and measurement techniques - Surge immunity test",
@@ -4453,51 +4498,6 @@
   "pub_year": 2014,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1865101"
- },
- {
-  "id": "1495901",
-  "name": "CISPR 16-1-5:2014",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-5: Radio disturbance and immunity measuring apparatus - Antenna calibration sites and reference test sites for 5 MHz to 18 GHz",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/A",
-  "determination_date": "2015-04-14",
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1495901"
- },
- {
-  "id": "1496001",
-  "name": "CISPR 16-1-6:2014",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-6: Radio disturbance and immunity measuring apparatus - EMC antenna calibration",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/A",
-  "determination_date": "2015-04-14",
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1496001"
- },
- {
-  "id": "1698701",
-  "name": "CISPR 16-1-2:2014 RLV",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-2: Radio disturbance and immunity measuring apparatus - Coupling devices for conducted disturbance measurements",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": "2014-11-18",
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1698701"
  },
  {
   "id": "1353001",
@@ -4545,49 +4545,49 @@
   "url": "https://elstandard.se/standard/1380501"
  },
  {
-  "id": "2858801",
-  "name": "CISPR 16-1-6:2014/A2:2022",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-6: Radio disturbance and immunity measuring apparatus - EMC antenna calibration",
+  "id": "1495901",
+  "name": "CISPR 16-1-5:2014",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-5: Radio disturbance and immunity measuring apparatus - Antenna calibration sites and reference test sites for 5 MHz to 18 GHz",
   "prefix": "CISPR",
-  "doc_type": "Amendment",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK EMC",
   "committee_intl": "CISPR/CIS/A",
-  "determination_date": "2022-05-17",
+  "determination_date": "2015-04-14",
   "annulment_date": null,
   "pub_year": 2015,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/2858801"
+  "url": "https://elstandard.se/standard/1495901"
  },
  {
-  "id": "1850601",
-  "name": "CISPR 16-2-1:2014/A1:2017",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 2-1: Methods of measurement of disturbances and immunity - Conducted disturbance measurements",
+  "id": "1496001",
+  "name": "CISPR 16-1-6:2014",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-6: Radio disturbance and immunity measuring apparatus - EMC antenna calibration",
   "prefix": "CISPR",
-  "doc_type": "Amendment",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK EMC",
   "committee_intl": "CISPR/CIS/A",
-  "determination_date": "2018-01-23",
+  "determination_date": "2015-04-14",
   "annulment_date": null,
-  "pub_year": 2014,
+  "pub_year": 2015,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1850601"
+  "url": "https://elstandard.se/standard/1496001"
  },
  {
-  "id": "1892801",
-  "name": "CISPR 16-1-2:2014/A1:2017",
+  "id": "1698701",
+  "name": "CISPR 16-1-2:2014 RLV",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-2: Radio disturbance and immunity measuring apparatus - Coupling devices for conducted disturbance measurements",
   "prefix": "CISPR",
-  "doc_type": "Amendment",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/A",
-  "determination_date": "2018-03-13",
+  "committee_intl": "CISPR",
+  "determination_date": "2014-11-18",
   "annulment_date": null,
   "pub_year": 2014,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1892801"
+  "url": "https://elstandard.se/standard/1698701"
  },
  {
   "id": "1769401",
@@ -4650,6 +4650,51 @@
   "url": "https://elstandard.se/standard/2272401"
  },
  {
+  "id": "1850601",
+  "name": "CISPR 16-2-1:2014/A1:2017",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 2-1: Methods of measurement of disturbances and immunity - Conducted disturbance measurements",
+  "prefix": "CISPR",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/A",
+  "determination_date": "2018-01-23",
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1850601"
+ },
+ {
+  "id": "1892801",
+  "name": "CISPR 16-1-2:2014/A1:2017",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-2: Radio disturbance and immunity measuring apparatus - Coupling devices for conducted disturbance measurements",
+  "prefix": "CISPR",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/A",
+  "determination_date": "2018-03-13",
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1892801"
+ },
+ {
+  "id": "2858801",
+  "name": "CISPR 16-1-6:2014/A2:2022",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-6: Radio disturbance and immunity measuring apparatus - EMC antenna calibration",
+  "prefix": "CISPR",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/A",
+  "determination_date": "2022-05-17",
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2858801"
+ },
+ {
   "id": "1418201",
   "name": "CISPR/TR 16-4-5:2006+AMD1:2014 CSV",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 4-5: Uncertainties, statistics and limit modelling - Conditions for the use of alternative test methods",
@@ -4695,19 +4740,19 @@
   "url": "https://elstandard.se/standard/3611801"
  },
  {
-  "id": "2833201",
-  "name": "IEC 61000-3-3:2013/A2:2021/C1:2022",
+  "id": "1832801",
+  "name": "IEC 61000-3-3:2013/A1:2017",
   "title": "Electromagnetic compatibility (EMC) - Part 3-3: Limits - Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems, for equipment with rated current ? 16 A per phase and not subject to conditional connection",
   "prefix": "IEC",
-  "doc_type": "Corrigendum",
+  "doc_type": "Amendment",
   "status": "publicerad",
   "committee_sek": "TK EMC",
   "committee_intl": "TC 77/SC 77A",
-  "determination_date": "2022-02-15",
+  "determination_date": "2019-10-22",
   "annulment_date": null,
   "pub_year": 2013,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/2833201"
+  "url": "https://elstandard.se/standard/1832801"
  },
  {
   "id": "2620601",
@@ -4725,19 +4770,19 @@
   "url": "https://elstandard.se/standard/2620601"
  },
  {
-  "id": "1832801",
-  "name": "IEC 61000-3-3:2013/A1:2017",
+  "id": "2833201",
+  "name": "IEC 61000-3-3:2013/A2:2021/C1:2022",
   "title": "Electromagnetic compatibility (EMC) - Part 3-3: Limits - Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems, for equipment with rated current ? 16 A per phase and not subject to conditional connection",
   "prefix": "IEC",
-  "doc_type": "Amendment",
+  "doc_type": "Corrigendum",
   "status": "publicerad",
   "committee_sek": "TK EMC",
   "committee_intl": "TC 77/SC 77A",
-  "determination_date": "2019-10-22",
+  "determination_date": "2022-02-15",
   "annulment_date": null,
   "pub_year": 2013,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1832801"
+  "url": "https://elstandard.se/standard/2833201"
  },
  {
   "id": "1329101",
@@ -5235,21 +5280,6 @@
   "url": "https://elstandard.se/standard/1418001"
  },
  {
-  "id": "2802401",
-  "name": "CISPR/TR 16-4-5:2006/A2:2021",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 4-5: Uncertainties, statistics and limit modelling - Conditions for the use of alternative test methods",
-  "prefix": "CISPR/TR",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2006,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2802401"
- },
- {
   "id": "1418101",
   "name": "CISPR/TR 16-4-5:2006/A1:2014",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 4-5: Uncertainties, statistics and limit modelling - Conditions for the use of alternative test methods",
@@ -5263,6 +5293,21 @@
   "pub_year": 2006,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1418101"
+ },
+ {
+  "id": "2802401",
+  "name": "CISPR/TR 16-4-5:2006/A2:2021",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 4-5: Uncertainties, statistics and limit modelling - Conditions for the use of alternative test methods",
+  "prefix": "CISPR/TR",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2006,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2802401"
  },
  {
   "id": "246101",
@@ -5505,21 +5550,6 @@
   "url": "https://elstandard.se/standard/263601"
  },
  {
-  "id": "1849601",
-  "name": "IEC 61000-2-2:2002/A1:2017",
-  "title": "Electromagnetic compatibility (EMC) - Part 2-2: Environment - Compatibility levels for low-frequency conducted disturbances and signalling in public low-voltage power supply systems",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77/SC 77A",
-  "determination_date": "2017-12-19",
-  "annulment_date": null,
-  "pub_year": 2003,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1849601"
- },
- {
   "id": "1624701",
   "name": "IEC 61000-4-13:2002/A2:2015",
   "title": "Electromagnetic compatibility (EMC) - Part 4-13: Testing and measurement techniques - Harmonics and interharmonics including mains signalling at a.c. power port, low frequency immunity tests",
@@ -5533,6 +5563,21 @@
   "pub_year": 2002,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1624701"
+ },
+ {
+  "id": "1849601",
+  "name": "IEC 61000-2-2:2002/A1:2017",
+  "title": "Electromagnetic compatibility (EMC) - Part 2-2: Environment - Compatibility levels for low-frequency conducted disturbances and signalling in public low-voltage power supply systems",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77A",
+  "determination_date": "2017-12-19",
+  "annulment_date": null,
+  "pub_year": 2003,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1849601"
  },
  {
   "id": "1974501",
@@ -5835,21 +5880,6 @@
   "url": "https://elstandard.se/standard/3679301"
  },
  {
-  "id": "3806401",
-  "name": "IEC TR 61000-1-9:2024+AMD1:2026 CSV",
-  "title": "Electromagnetic compatibility (EMC) - Part 1-9: General - Evaluation of uncertainty for the measurement of harmonic current emissions",
-  "prefix": "IEC TR",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77/SC 77A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3806401"
- },
- {
   "id": "2150101",
   "name": "CISPR/TR 16-4-3:2004+AMD1:2006 CSV",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 4-3: Uncertainties, statistics and limit modelling - Statistical considerations in the determination of EMC compliance of mass-produced products",
@@ -5863,6 +5893,21 @@
   "pub_year": 2024,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2150101"
+ },
+ {
+  "id": "3806401",
+  "name": "IEC TR 61000-1-9:2024+AMD1:2026 CSV",
+  "title": "Electromagnetic compatibility (EMC) - Part 1-9: General - Evaluation of uncertainty for the measurement of harmonic current emissions",
+  "prefix": "IEC TR",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3806401"
  },
  {
   "id": "2998201",
@@ -6165,36 +6210,6 @@
   "url": "https://elstandard.se/standard/1653401"
  },
  {
-  "id": "1690801",
-  "name": "CISPR 11:2015+AMD1:2016 CSV",
-  "title": "Industrial, scientific and medical equipment - Radio-frequency disturbance characteristics - Limits and methods of measurement",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1690801"
- },
- {
-  "id": "1713801",
-  "name": "CISPR 14-1:2016",
-  "title": "Electromagnetic compatibility - Requirements for household appliances, electric tools and similar apparatus - Part 1: Emission",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": "2017-05-16",
-  "annulment_date": "2023-10-11",
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1713801"
- },
- {
   "id": "1744301",
   "name": "CISPR 25:2016",
   "title": "Vehicles, boats, and internal combustion engines - Radio disturbance characteristics - Limits and methods of measurement for the protection of on-board receivers",
@@ -6238,6 +6253,36 @@
   "pub_year": 2016,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1834801"
+ },
+ {
+  "id": "1690801",
+  "name": "CISPR 11:2015+AMD1:2016 CSV",
+  "title": "Industrial, scientific and medical equipment - Radio-frequency disturbance characteristics - Limits and methods of measurement",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1690801"
+ },
+ {
+  "id": "1713801",
+  "name": "CISPR 14-1:2016",
+  "title": "Electromagnetic compatibility - Requirements for household appliances, electric tools and similar apparatus - Part 1: Emission",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": "2017-05-16",
+  "annulment_date": "2023-10-11",
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1713801"
  },
  {
   "id": "1884301",
@@ -6300,21 +6345,6 @@
   "url": "https://elstandard.se/standard/1556201"
  },
  {
-  "id": "1702301",
-  "name": "IEC 61000-4-30:2015 RLV",
-  "title": "Electromagnetic compatibility (EMC) - Part 4-30: Testing and measurement techniques - Power quality measurement methods",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77/SC 77A",
-  "determination_date": "2015-05-12",
-  "annulment_date": "2028-12-30",
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1702301"
- },
- {
   "id": "1521901",
   "name": "IEC 61000-4-30:2015",
   "title": "Electromagnetic compatibility (EMC) - Part 4-30: Testing and measurement techniques - Power quality measurement methods",
@@ -6328,6 +6358,21 @@
   "pub_year": 2015,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1521901"
+ },
+ {
+  "id": "1702301",
+  "name": "IEC 61000-4-30:2015 RLV",
+  "title": "Electromagnetic compatibility (EMC) - Part 4-30: Testing and measurement techniques - Power quality measurement methods",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77A",
+  "determination_date": "2015-05-12",
+  "annulment_date": "2028-12-30",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1702301"
  },
  {
   "id": "1766101",
@@ -6360,39 +6405,9 @@
   "url": "https://elstandard.se/standard/2608501"
  },
  {
-  "id": "1698401",
-  "name": "CISPR 11:2015 RLV",
-  "title": "Industrial, scientific and medical equipment - Radio-frequency disturbance characteristics - Limits and methods of measurement",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": "2016-05-10",
-  "annulment_date": "2028-07-30",
-  "pub_year": 2016,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1698401"
- },
- {
-  "id": "1698501",
-  "name": "CISPR 14-2:2015 RLV",
-  "title": "Electromagnetic compatibility - Requirements for household appliances, electric tools and similar apparatus - Part 2: Immunity - Product family standard",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/F",
-  "determination_date": "2015-05-12",
-  "annulment_date": "2023-10-04",
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1698501"
- },
- {
-  "id": "1698601",
-  "name": "CISPR 16-1-1:2015 RLV",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
+  "id": "1507601",
+  "name": "CISPR 13:2009+AMD1:2015 CSV",
+  "title": "Sound and television broadcast receivers and associated equipment - Radio disturbance characteristics - Limits and methods of measurement",
   "prefix": "CISPR",
   "doc_type": "Standard",
   "status": "upphavd",
@@ -6400,9 +6415,9 @@
   "committee_intl": "CISPR",
   "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2015,
+  "pub_year": 2009,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/1698601"
+  "url": "https://elstandard.se/standard/1507601"
  },
  {
   "id": "1521401",
@@ -6465,21 +6480,6 @@
   "url": "https://elstandard.se/standard/1565301"
  },
  {
-  "id": "1507601",
-  "name": "CISPR 13:2009+AMD1:2015 CSV",
-  "title": "Sound and television broadcast receivers and associated equipment - Radio disturbance characteristics - Limits and methods of measurement",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2009,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1507601"
- },
- {
   "id": "1599501",
   "name": "CISPR 16-1-1:2015",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
@@ -6493,6 +6493,51 @@
   "pub_year": 2015,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1599501"
+ },
+ {
+  "id": "1698401",
+  "name": "CISPR 11:2015 RLV",
+  "title": "Industrial, scientific and medical equipment - Radio-frequency disturbance characteristics - Limits and methods of measurement",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": "2016-05-10",
+  "annulment_date": "2028-07-30",
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1698401"
+ },
+ {
+  "id": "1698501",
+  "name": "CISPR 14-2:2015 RLV",
+  "title": "Electromagnetic compatibility - Requirements for household appliances, electric tools and similar apparatus - Part 2: Immunity - Product family standard",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/F",
+  "determination_date": "2015-05-12",
+  "annulment_date": "2023-10-04",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1698501"
+ },
+ {
+  "id": "1698601",
+  "name": "CISPR 16-1-1:2015 RLV",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1698601"
  },
  {
   "id": "1690701",
@@ -6630,21 +6675,6 @@
   "url": "https://elstandard.se/standard/1402701"
  },
  {
-  "id": "1415001",
-  "name": "CISPR 16-1-1:2010+AMD1:2010+AMD2:2014 CSV",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2010,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1415001"
- },
- {
   "id": "1374501",
   "name": "CISPR 16-2-3:2010+AMD1:2010+AMD2:2014 CSV",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 2-3: Methods of measurement of disturbances and immunity - Radiated disturbance measurements",
@@ -6658,6 +6688,21 @@
   "pub_year": 2010,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1374501"
+ },
+ {
+  "id": "1415001",
+  "name": "CISPR 16-1-1:2010+AMD1:2010+AMD2:2014 CSV",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2010,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1415001"
  },
  {
   "id": "1323601",
@@ -7290,21 +7335,6 @@
   "url": "https://elstandard.se/standard/1063401"
  },
  {
-  "id": "850001",
-  "name": "CISPR 24:2010",
-  "title": "Information technology equipment - Immunity characteristics - Limits and methods of measurement",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": "2011-01-25",
-  "annulment_date": "2022-07-27",
-  "pub_year": 2011,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/850001"
- },
- {
   "id": "463101",
   "name": "CISPR 16-1-4:2010",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-4: Radio disturbance and immunity measuring apparatus - Antennas and test sites for radiated disturbance measurements",
@@ -7350,6 +7380,21 @@
   "url": "https://elstandard.se/standard/211001"
  },
  {
+  "id": "850001",
+  "name": "CISPR 24:2010",
+  "title": "Information technology equipment - Immunity characteristics - Limits and methods of measurement",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": "2011-01-25",
+  "annulment_date": "2022-07-27",
+  "pub_year": 2011,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/850001"
+ },
+ {
   "id": "874001",
   "name": "CISPR 16-1-1:2010/A1:2010",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
@@ -7380,21 +7425,6 @@
   "url": "https://elstandard.se/standard/874101"
  },
  {
-  "id": "1414901",
-  "name": "CISPR 16-1-1:2010/A2:2014",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
-  "prefix": "CISPR",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR/CIS/A",
-  "determination_date": "2014-10-14",
-  "annulment_date": "2022-06-25",
-  "pub_year": 2010,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1414901"
- },
- {
   "id": "1374401",
   "name": "CISPR 16-2-3:2010/A2:2014",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 2-3: Methods of measurement of disturbances and immunity - Radiated disturbance measurements",
@@ -7408,6 +7438,36 @@
   "pub_year": 2010,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1374401"
+ },
+ {
+  "id": "1778801",
+  "name": "CISPR 16-1-4:2010/A2:2017",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-4: Radio disturbance and immunity measuring apparatus - Antennas and test sites for radiated disturbance measurements",
+  "prefix": "CISPR",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/A",
+  "determination_date": "2017-09-05",
+  "annulment_date": "2022-02-11",
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1778801"
+ },
+ {
+  "id": "1063301",
+  "name": "CISPR 16-1-4:2010/A1:2012",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-4: Radio disturbance and immunity measuring apparatus - Antennas and test sites for radiated disturbance measurements",
+  "prefix": "CISPR",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR/CIS/A",
+  "determination_date": "2013-01-21",
+  "annulment_date": "2022-02-11",
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1063301"
  },
  {
   "id": "1546801",
@@ -7425,19 +7485,19 @@
   "url": "https://elstandard.se/standard/1546801"
  },
  {
-  "id": "1778801",
-  "name": "CISPR 16-1-4:2010/A2:2017",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-4: Radio disturbance and immunity measuring apparatus - Antennas and test sites for radiated disturbance measurements",
+  "id": "1414901",
+  "name": "CISPR 16-1-1:2010/A2:2014",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
   "prefix": "CISPR",
   "doc_type": "Amendment",
   "status": "upphavd",
   "committee_sek": "TK EMC",
   "committee_intl": "CISPR/CIS/A",
-  "determination_date": "2017-09-05",
-  "annulment_date": "2022-02-11",
+  "determination_date": "2014-10-14",
+  "annulment_date": "2022-06-25",
   "pub_year": 2010,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1778801"
+  "url": "https://elstandard.se/standard/1414901"
  },
  {
   "id": "558301",
@@ -7575,6 +7635,21 @@
   "url": "https://elstandard.se/standard/200801"
  },
  {
+  "id": "964901",
+  "name": "SS-EN 55020, utg 4:2007/IS1:2009",
+  "title": "Rundradiomottagare, TV-mottagare och tillhörande utrustning - Immunitet mot elektromagnetiska störningar - Gränsvärden och mätmetoder",
+  "prefix": "SS-EN",
+  "doc_type": "IS",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": null,
+  "determination_date": "2009-08-23",
+  "annulment_date": "2022-07-27",
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/964901"
+ },
+ {
   "id": "254001",
   "name": "SS-EN 55013, utg 2:2001/IS1:2009",
   "title": "Rundradiomottagare, TV-mottagare och tillhörande utrustning - Radiostörningar - Gränsvärden och mätmetoder",
@@ -7618,21 +7693,6 @@
   "pub_year": 2007,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/255601"
- },
- {
-  "id": "964901",
-  "name": "SS-EN 55020, utg 4:2007/IS1:2009",
-  "title": "Rundradiomottagare, TV-mottagare och tillhörande utrustning - Immunitet mot elektromagnetiska störningar - Gränsvärden och mätmetoder",
-  "prefix": "SS-EN",
-  "doc_type": "IS",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": null,
-  "determination_date": "2009-08-23",
-  "annulment_date": "2022-07-27",
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/964901"
  },
  {
   "id": "199201",
@@ -7905,19 +7965,19 @@
   "url": "https://elstandard.se/standard/37201"
  },
  {
-  "id": "400901",
-  "name": "IEC 61000-3-3:2008",
-  "title": "Electromagnetic compatibility (EMC) - Part 3-3: Limits - Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems, for equipment with rated current < 16 A per phase and not subject to conditional connection",
+  "id": "298401",
+  "name": "IEC 61000-4-30:2008",
+  "title": "Electromagnetic compatibility (EMC) - Part 4-30: Testing and measurement techniques - Power quality measurement methods",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK EMC",
   "committee_intl": "TC 77",
-  "determination_date": "2008-11-16",
-  "annulment_date": "2016-06-17",
-  "pub_year": 2008,
+  "determination_date": "2009-03-29",
+  "annulment_date": "2018-03-26",
+  "pub_year": 2009,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/400901"
+  "url": "https://elstandard.se/standard/298401"
  },
  {
   "id": "255701",
@@ -7935,19 +7995,19 @@
   "url": "https://elstandard.se/standard/255701"
  },
  {
-  "id": "298401",
-  "name": "IEC 61000-4-30:2008",
-  "title": "Electromagnetic compatibility (EMC) - Part 4-30: Testing and measurement techniques - Power quality measurement methods",
+  "id": "400901",
+  "name": "IEC 61000-3-3:2008",
+  "title": "Electromagnetic compatibility (EMC) - Part 3-3: Limits - Limitation of voltage changes, voltage fluctuations and flicker in public low-voltage supply systems, for equipment with rated current < 16 A per phase and not subject to conditional connection",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK EMC",
   "committee_intl": "TC 77",
-  "determination_date": "2009-03-29",
-  "annulment_date": "2018-03-26",
-  "pub_year": 2009,
+  "determination_date": "2008-11-16",
+  "annulment_date": "2016-06-17",
+  "pub_year": 2008,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/298401"
+  "url": "https://elstandard.se/standard/400901"
  },
  {
   "id": "1080601",
@@ -7980,21 +8040,6 @@
   "url": "https://elstandard.se/standard/333801"
  },
  {
-  "id": "620301",
-  "name": "CISPR 22:2008",
-  "title": "Information technology equipment - Radio disturbance characteristics - Limits and methods of measurement",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": "2011-12-06",
-  "annulment_date": "2017-03-04",
-  "pub_year": 2011,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/620301"
- },
- {
   "id": "1399701",
   "name": "CISPR 25:2008",
   "title": "Vehicles, boats, and internal combustion engines - Radio disturbance characteristics - Limits and methods of measurement for the protection of on-board receivers",
@@ -8008,6 +8053,21 @@
   "pub_year": 2008,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1399701"
+ },
+ {
+  "id": "620301",
+  "name": "CISPR 22:2008",
+  "title": "Information technology equipment - Radio disturbance characteristics - Limits and methods of measurement",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": "2011-12-06",
+  "annulment_date": "2017-03-04",
+  "pub_year": 2011,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/620301"
  },
  {
   "id": "873101",
@@ -8145,21 +8205,6 @@
   "url": "https://elstandard.se/standard/557201"
  },
  {
-  "id": "400801",
-  "name": "SS-EN 61000-3-3, utg 1:1995/IS1:2007",
-  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 3: Gränsvärden - Begränsning av spänningsfluktuationer och flimmer i lågspänningsdistributionssystem förorsakade av apparater med märkström högst 16A",
-  "prefix": "SS-EN",
-  "doc_type": "IS",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": null,
-  "determination_date": "2007-06-24",
-  "annulment_date": "2011-08-31",
-  "pub_year": 1995,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/400801"
- },
- {
   "id": "254801",
   "name": "SS-EN 55014-2, utg 1:1997/IS1:2007",
   "title": "Elektriska hushållsapparater, elverktyg och liknande bruksföremål - Elektromagnetisk kompatibilitet (EMC) - Del 2: Immunitet",
@@ -8173,6 +8218,21 @@
   "pub_year": 1997,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/254801"
+ },
+ {
+  "id": "400801",
+  "name": "SS-EN 61000-3-3, utg 1:1995/IS1:2007",
+  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 3: Gränsvärden - Begränsning av spänningsfluktuationer och flimmer i lågspänningsdistributionssystem förorsakade av apparater med märkström högst 16A",
+  "prefix": "SS-EN",
+  "doc_type": "IS",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": null,
+  "determination_date": "2007-06-24",
+  "annulment_date": "2011-08-31",
+  "pub_year": 1995,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/400801"
  },
  {
   "id": "198101",
@@ -8775,21 +8835,6 @@
   "url": "https://elstandard.se/standard/902501"
  },
  {
-  "id": "584001",
-  "name": "CISPR 16-1-1:2006",
-  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
-  "prefix": "CISPR",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": "2007-06-24",
-  "annulment_date": "2013-02-28",
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/584001"
- },
- {
   "id": "463201",
   "name": "CISPR 16-2-3:2006",
   "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 2-3: Methods of measurement of disturbances and immunity - Radiated disturbance measurements",
@@ -8803,6 +8848,21 @@
   "pub_year": 2007,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/463201"
+ },
+ {
+  "id": "584001",
+  "name": "CISPR 16-1-1:2006",
+  "title": "Specification for radio disturbance and immunity measuring apparatus and methods - Part 1-1: Radio disturbance and immunity measuring apparatus - Measuring apparatus",
+  "prefix": "CISPR",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": "2007-06-24",
+  "annulment_date": "2013-02-28",
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/584001"
  },
  {
   "id": "1329001",
@@ -8865,21 +8925,6 @@
   "url": "https://elstandard.se/standard/38801"
  },
  {
-  "id": "199801",
-  "name": "SS-EN 55016-2-2, utg 1:2005/A2:2005",
-  "title": "EMC - Utrustning och metoder för mätning av radiostörningar och immunitet - Del 2-2: Mätning av störningseffekt",
-  "prefix": "SS-EN",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": "2005-09-25",
-  "annulment_date": "2014-01-01",
-  "pub_year": 2005,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/199801"
- },
- {
   "id": "333701",
   "name": "SS-EN 55016-2-1, utg 1:2005/A1:2005",
   "title": "EMC - Utrustning och metoder för mätning av radiostörningar och immunitet - Del 2-1: Mätning av ledningsbundna störningar",
@@ -8893,6 +8938,21 @@
   "pub_year": 2005,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/333701"
+ },
+ {
+  "id": "199801",
+  "name": "SS-EN 55016-2-2, utg 1:2005/A2:2005",
+  "title": "EMC - Utrustning och metoder för mätning av radiostörningar och immunitet - Del 2-2: Mätning av störningseffekt",
+  "prefix": "SS-EN",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": "2005-09-25",
+  "annulment_date": "2014-01-01",
+  "pub_year": 2005,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/199801"
  },
  {
   "id": "685601",
@@ -8955,6 +9015,36 @@
   "url": "https://elstandard.se/standard/199701"
  },
  {
+  "id": "333501",
+  "name": "SS-EN 55016-2-1, utg 1:2005",
+  "title": "EMC - Utrustning och metoder för mätning av radiostörningar och immunitet - Del 2-1: Mätning av ledningsbundna störningar",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "CISPR",
+  "determination_date": "2005-01-23",
+  "annulment_date": "2012-02-29",
+  "pub_year": 2005,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/333501"
+ },
+ {
+  "id": "372601",
+  "name": "SS-EN 61000-4-4, utg 2:2005",
+  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-4: Mät- och provningsmetoder - Provning av immunitet mot snabba transienter och pulsskurar",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77",
+  "determination_date": "2005-01-23",
+  "annulment_date": "2015-06-03",
+  "pub_year": 2005,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/372601"
+ },
+ {
   "id": "198601",
   "name": "SS-EN 55016-1-2, utg 1:2005",
   "title": "EMC - Utrustning och metoder för mätning av radiostörningar och immunitet - Del 1-2: Ledningsbundna störningar",
@@ -9015,34 +9105,19 @@
   "url": "https://elstandard.se/standard/200001"
  },
  {
-  "id": "333501",
-  "name": "SS-EN 55016-2-1, utg 1:2005",
-  "title": "EMC - Utrustning och metoder för mätning av radiostörningar och immunitet - Del 2-1: Mätning av ledningsbundna störningar",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "CISPR",
-  "determination_date": "2005-01-23",
-  "annulment_date": "2012-02-29",
-  "pub_year": 2005,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/333501"
- },
- {
-  "id": "372601",
-  "name": "SS-EN 61000-4-4, utg 2:2005",
-  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-4: Mät- och provningsmetoder - Provning av immunitet mot snabba transienter och pulsskurar",
-  "prefix": "SS-EN",
+  "id": "225901",
+  "name": "IEC 61000-3-2:2005",
+  "title": "Electromagnetic compatibility (EMC) - Part 3-2: Limits - Limits for harmonic currents emissions (Equipment input current up to and including 16A per phase)",
+  "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK EMC",
   "committee_intl": "TC 77",
-  "determination_date": "2005-01-23",
-  "annulment_date": "2015-06-03",
-  "pub_year": 2005,
+  "determination_date": "2006-05-28",
+  "annulment_date": "2017-06-29",
+  "pub_year": 2006,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/372601"
+  "url": "https://elstandard.se/standard/225901"
  },
  {
   "id": "38701",
@@ -9060,19 +9135,19 @@
   "url": "https://elstandard.se/standard/38701"
  },
  {
-  "id": "225901",
-  "name": "IEC 61000-3-2:2005",
-  "title": "Electromagnetic compatibility (EMC) - Part 3-2: Limits - Limits for harmonic currents emissions (Equipment input current up to and including 16A per phase)",
+  "id": "600901",
+  "name": "IEC 61000-6-1:2005",
+  "title": "Electromagnetic compatibility (EMC) - Part 6-1: Generic standards - Immunity for residential, commercial and light-industrial environments",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK EMC",
   "committee_intl": "TC 77",
-  "determination_date": "2006-05-28",
-  "annulment_date": "2017-06-29",
-  "pub_year": 2006,
+  "determination_date": "2007-02-25",
+  "annulment_date": "2022-02-21",
+  "pub_year": 2007,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/225901"
+  "url": "https://elstandard.se/standard/600901"
  },
  {
   "id": "607901",
@@ -9088,21 +9163,6 @@
   "pub_year": 2006,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/607901"
- },
- {
-  "id": "600901",
-  "name": "IEC 61000-6-1:2005",
-  "title": "Electromagnetic compatibility (EMC) - Part 6-1: Generic standards - Immunity for residential, commercial and light-industrial environments",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77",
-  "determination_date": "2007-02-25",
-  "annulment_date": "2022-02-21",
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/600901"
  },
  {
   "id": "226201",
@@ -9480,21 +9540,6 @@
   "url": "https://elstandard.se/standard/200501"
  },
  {
-  "id": "545501",
-  "name": "IEC 61000-4-20:2003",
-  "title": "Electromagnetic compatibility (EMC) - Part 4-20: Testing and measurement techniques - Emission and immunity testing in transverse electromagnetic (TEM) waveguides",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77/SC 77C",
-  "determination_date": "2003-08-25",
-  "annulment_date": "2013-09-30",
-  "pub_year": 2003,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/545501"
- },
- {
   "id": "255401",
   "name": "IEC 61000-4-6:2003+AMD1:2004+AMD2:2006 CSV",
   "title": "Electromagnetic compatibility (EMC) - Part 4-6: Testing and measurement techniques - Immunity to conducted disturbances, induced by radio-frequency fields",
@@ -9508,6 +9553,21 @@
   "pub_year": 2007,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/255401"
+ },
+ {
+  "id": "545501",
+  "name": "IEC 61000-4-20:2003",
+  "title": "Electromagnetic compatibility (EMC) - Part 4-20: Testing and measurement techniques - Emission and immunity testing in transverse electromagnetic (TEM) waveguides",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77/SC 77C",
+  "determination_date": "2003-08-25",
+  "annulment_date": "2013-09-30",
+  "pub_year": 2003,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/545501"
  },
  {
   "id": "298201",
@@ -10125,21 +10185,6 @@
   "url": "https://elstandard.se/standard/780001"
  },
  {
-  "id": "37001",
-  "name": "SS-EN 61000-4-2, utg 1:1995/A1:1998",
-  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-2: Mät- och provningsmetoder - Provning av immunitet mot elektrostatiska urladdningar",
-  "prefix": "SS-EN",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77",
-  "determination_date": "1998-06-25",
-  "annulment_date": "2012-02-29",
-  "pub_year": 1995,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/37001"
- },
- {
   "id": "254701",
   "name": "SS-EN 55014-2, utg 1:1997/C1:1998",
   "title": "Elektriska hushållsapparater, elverktyg och liknande bruksföremål - Elektromagnetisk kompatibilitet (EMC) - Del 2: Immunitet",
@@ -10153,6 +10198,21 @@
   "pub_year": 1997,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/254701"
+ },
+ {
+  "id": "37001",
+  "name": "SS-EN 61000-4-2, utg 1:1995/A1:1998",
+  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4-2: Mät- och provningsmetoder - Provning av immunitet mot elektrostatiska urladdningar",
+  "prefix": "SS-EN",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77",
+  "determination_date": "1998-06-25",
+  "annulment_date": "2012-02-29",
+  "pub_year": 1995,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/37001"
  },
  {
   "id": "727801",
@@ -10395,6 +10455,21 @@
   "url": "https://elstandard.se/standard/37501"
  },
  {
+  "id": "39101",
+  "name": "SS-EN 61000-4-8, utg 1:1994",
+  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4: Mät- och provningsmetoder - Provning av immunitet mot kraftfrekventa magnetiska fält",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77",
+  "determination_date": "1994-01-02",
+  "annulment_date": "2013-01-31",
+  "pub_year": 1994,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/39101"
+ },
+ {
   "id": "846001",
   "name": "SS-EN 61000-4-9, utg 1:1994",
   "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4: Mät- och provningsmetoder - Provning av immunitet mot transienta magnetiska fält",
@@ -10423,21 +10498,6 @@
   "pub_year": 1994,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/846201"
- },
- {
-  "id": "39101",
-  "name": "SS-EN 61000-4-8, utg 1:1994",
-  "title": "Elektromagnetisk kompatibilitet (EMC) - Del 4: Mät- och provningsmetoder - Provning av immunitet mot kraftfrekventa magnetiska fält",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77",
-  "determination_date": "1994-01-02",
-  "annulment_date": "2013-01-31",
-  "pub_year": 1994,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/39101"
  },
  {
   "id": "400101",
@@ -10485,6 +10545,21 @@
   "url": "https://elstandard.se/standard/400501"
  },
  {
+  "id": "39001",
+  "name": "IEC 61000-4-8:1993+AMD1:2000 CSV",
+  "title": "Electromagnetic compatibility (EMC) - Part 4: Testing and measurement techniques - Section 8: Power frequency magnetic field immunity test - Basic EMC Publication",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK EMC",
+  "committee_intl": "TC 77",
+  "determination_date": "1994-01-02",
+  "annulment_date": "2013-01-31",
+  "pub_year": 1994,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/39001"
+ },
+ {
   "id": "845901",
   "name": "IEC 61000-4-9:1993+AMD1:2000 CSV",
   "title": "Electromagnetic compatibility (EMC) - Part 4: Testing and measurement techniques - Section 9: Pulse magnetic field immunity test - Basic EMC Publication",
@@ -10515,19 +10590,19 @@
   "url": "https://elstandard.se/standard/846101"
  },
  {
-  "id": "39001",
-  "name": "IEC 61000-4-8:1993+AMD1:2000 CSV",
-  "title": "Electromagnetic compatibility (EMC) - Part 4: Testing and measurement techniques - Section 8: Power frequency magnetic field immunity test - Basic EMC Publication",
+  "id": "48201",
+  "name": "IEC 61000-4-8:1993/A1:2000",
+  "title": "Electromagnetic compatibility (EMC) - Part 4-8: Testing and measurement techniques - Power frequency magnetic field immunity test",
   "prefix": "IEC",
-  "doc_type": "Standard",
+  "doc_type": "Amendment",
   "status": "upphavd",
   "committee_sek": "TK EMC",
   "committee_intl": "TC 77",
-  "determination_date": "1994-01-02",
+  "determination_date": "2001-10-25",
   "annulment_date": "2013-01-31",
   "pub_year": 1994,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/39001"
+  "url": "https://elstandard.se/standard/48201"
  },
  {
   "id": "827701",
@@ -10558,21 +10633,6 @@
   "pub_year": 1994,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/827901"
- },
- {
-  "id": "48201",
-  "name": "IEC 61000-4-8:1993/A1:2000",
-  "title": "Electromagnetic compatibility (EMC) - Part 4-8: Testing and measurement techniques - Power frequency magnetic field immunity test",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK EMC",
-  "committee_intl": "TC 77",
-  "determination_date": "2001-10-25",
-  "annulment_date": "2013-01-31",
-  "pub_year": 1994,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/48201"
  },
  {
   "id": "100801",

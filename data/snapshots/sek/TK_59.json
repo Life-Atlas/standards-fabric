@@ -15,36 +15,6 @@
   "url": "https://elstandard.se/standard/4119201"
  },
  {
-  "id": "4097701",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "remiss",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59F",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4097701"
- },
- {
-  "id": "4097801",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "remiss",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59F",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4097801"
- },
- {
   "id": "3823501",
   "name": "SS-EN IEC 62849, utg 2:2026",
   "title": "Robotar för hushållsbruk - Funktionsprovning",
@@ -60,21 +30,6 @@
   "url": "https://elstandard.se/standard/3823501"
  },
  {
-  "id": "3775701",
-  "name": "SS-EN 60531, utg 1:2000/A12:2026",
-  "title": "Elektriska hushållsapparater - Ackumulerande rumsuppvärmningsapparater - Funktionsprovning",
-  "prefix": "SS-EN",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59",
-  "determination_date": "2026-05-12",
-  "annulment_date": null,
-  "pub_year": 2000,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3775701"
- },
- {
   "id": "3773501",
   "name": "SS-EN 60675, utg 1:1995/A12:2026",
   "title": "Elektriska hushållsapparater - Direktverkande rumsuppvärmningsapparater - Funktionsprovning",
@@ -88,6 +43,21 @@
   "pub_year": 1995,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3773501"
+ },
+ {
+  "id": "3775701",
+  "name": "SS-EN 60531, utg 1:2000/A12:2026",
+  "title": "Elektriska hushållsapparater - Ackumulerande rumsuppvärmningsapparater - Funktionsprovning",
+  "prefix": "SS-EN",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": "2026-05-12",
+  "annulment_date": null,
+  "pub_year": 2000,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3775701"
  },
  {
   "id": "3326401",
@@ -628,6 +598,21 @@
   "pub_year": 1993,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/717101"
+ },
+ {
+  "id": "3863801",
+  "name": "SS-EN IEC 61254, utg 2:2026",
+  "title": "Elektriska rakapparater för hemmabruk - Funktionsprovning - Utvärdering av användarnöjdhet",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59L",
+  "determination_date": "2026-12-14",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3863801"
  },
  {
   "id": "3849901",
@@ -2535,21 +2520,6 @@
   "url": "https://elstandard.se/standard/180301"
  },
  {
-  "id": "3782701",
-  "name": "IEC 62301:2026",
-  "title": "Measurement of standby power for appliances and equipment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3782701"
- },
- {
   "id": "3734001",
   "name": "IEC 60704-2-19:2026",
   "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-19: Particular requirements for air cleaners",
@@ -2580,6 +2550,21 @@
   "url": "https://elstandard.se/standard/3734101"
  },
  {
+  "id": "3782701",
+  "name": "IEC 62301:2026",
+  "title": "Measurement of standby power for appliances and equipment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3782701"
+ },
+ {
   "id": "3807801",
   "name": "IEC TS 63086-2-5:2026",
   "title": "Household and similar electrical air cleaning appliances - Measurement of performance - Part 2-5: Particular requirements for change in performance over time on reduction of particulate matter",
@@ -2593,36 +2578,6 @@
   "pub_year": 2026,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3807801"
- },
- {
-  "id": "3655201",
-  "name": "IEC 63510-1:2025",
-  "title": "Household appliances network and grid connectivity - Part 1: General requirements, generic data modelling and neutral messages",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3655201"
- },
- {
-  "id": "3655301",
-  "name": "IEC 63510-3-1:2025",
-  "title": "Household appliances network and grid connectivity - Part 3-1: Specific Data Model Mapping: SPINE and SPINE-IoT",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3655301"
  },
  {
   "id": "3649101",
@@ -2653,6 +2608,36 @@
   "pub_year": 2025,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3650101"
+ },
+ {
+  "id": "3655201",
+  "name": "IEC 63510-1:2025",
+  "title": "Household appliances network and grid connectivity - Part 1: General requirements, generic data modelling and neutral messages",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3655201"
+ },
+ {
+  "id": "3655301",
+  "name": "IEC 63510-3-1:2025",
+  "title": "Household appliances network and grid connectivity - Part 3-1: Specific Data Model Mapping: SPINE and SPINE-IoT",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3655301"
  },
  {
   "id": "3713101",
@@ -2760,6 +2745,36 @@
   "url": "https://elstandard.se/standard/2762201"
  },
  {
+  "id": "2223001",
+  "name": "IEC 63086-1:2020",
+  "title": "Household and similar electrical air cleaning appliances - Methods for measuring the performance - Part 1: General requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": "2020-10-20",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2223001"
+ },
+ {
+  "id": "2215301",
+  "name": "IEC 63008:2020",
+  "title": "Household and similar electrical appliances - Accessibility of control elements, doors, lids, drawers and handles",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": "2020-11-10",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2215301"
+ },
+ {
   "id": "3021501",
   "name": "IEC 63086-1:2020+AMD1:2023 CSV",
   "title": "Household and similar electrical air cleaning appliances - Methods for measuring the performance - Part 1: General requirements",
@@ -2773,21 +2788,6 @@
   "pub_year": 2020,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3021501"
- },
- {
-  "id": "2262401",
-  "name": "IEC 63252:2020",
-  "title": "Energy consumption of vending machines",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59",
-  "determination_date": "2020-11-10",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2262401"
  },
  {
   "id": "3021401",
@@ -3060,51 +3060,6 @@
   "url": "https://elstandard.se/standard/1961701"
  },
  {
-  "id": "717001",
-  "name": "IEC 60619:1993",
-  "title": "Electrically operated food preparation appliances - Measuring methods",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59",
-  "determination_date": "1993-09-09",
-  "annulment_date": null,
-  "pub_year": 1993,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/717001"
- },
- {
-  "id": "717201",
-  "name": "IEC 60619:1993/A1:1995",
-  "title": "Electrically operated food preparation appliances - Measuring methods",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59",
-  "determination_date": "1995-11-23",
-  "annulment_date": null,
-  "pub_year": 1993,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/717201"
- },
- {
-  "id": "717401",
-  "name": "IEC 60619:1993/A2:2004",
-  "title": "Electrically operated food preparation appliances - Methods for measuring the performance",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59",
-  "determination_date": "2004-10-24",
-  "annulment_date": null,
-  "pub_year": 1993,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/717401"
- },
- {
   "id": "3641101",
   "name": "IEC 60530:1975",
   "title": "Methods for measuring the performance of electric kettles and jugs for household and similar use",
@@ -3133,6 +3088,51 @@
   "pub_year": 1975,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3641201"
+ },
+ {
+  "id": "3856901",
+  "name": "IEC 60704-2-8:2026",
+  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-8: Particular requirements for electric shavers, hair clippers or trimmers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59L",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3856901"
+ },
+ {
+  "id": "3857001",
+  "name": "IEC 60704-2-8:2026 EXV",
+  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-8: Particular requirements for electric shavers, hair clippers or trimmers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59L",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3857001"
+ },
+ {
+  "id": "3859301",
+  "name": "IEC 60619:2026",
+  "title": "Electrically operated food preparation appliances - Methods for measuring the performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59L",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3859301"
  },
  {
   "id": "3732301",
@@ -3205,7 +3205,7 @@
   "committee_intl": "TC 59/SC 59F",
   "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2026,
+  "pub_year": 2027,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3794401"
  },
@@ -3220,7 +3220,7 @@
   "committee_intl": "TC 59/SC 59F",
   "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2026,
+  "pub_year": 2027,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3794501"
  },
@@ -3300,36 +3300,6 @@
   "url": "https://elstandard.se/standard/3856801"
  },
  {
-  "id": "3856901",
-  "name": "IEC 60704-2-8:2026",
-  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-8: Particular requirements for electric shavers, hair clippers or trimmers",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59L",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3856901"
- },
- {
-  "id": "3857001",
-  "name": "IEC 60704-2-8:2026 EXV",
-  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-8: Particular requirements for electric shavers, hair clippers or trimmers",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59L",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3857001"
- },
- {
   "id": "3738701",
   "name": "IEC TS 62885-1:2026",
   "title": "Surface cleaning appliances - Part 1: General requirements on test material and test equipment",
@@ -3343,21 +3313,6 @@
   "pub_year": 2026,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3738701"
- },
- {
-  "id": "3562601",
-  "name": "IEC 60704-2-4:2025",
-  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-4: Particular requirements for washing machines and spin extractors",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59D",
-  "determination_date": "2025-10-21",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3562601"
  },
  {
   "id": "3599601",
@@ -3388,6 +3343,21 @@
   "pub_year": 2025,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3599701"
+ },
+ {
+  "id": "3562601",
+  "name": "IEC 60704-2-4:2025",
+  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-4: Particular requirements for washing machines and spin extractors",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59D",
+  "determination_date": "2025-10-21",
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3562601"
  },
  {
   "id": "3617701",
@@ -3720,81 +3690,6 @@
   "url": "https://elstandard.se/standard/2974801"
  },
  {
-  "id": "2985901",
-  "name": "IEC 60350-1:2023",
-  "title": "Household electric cooking appliances - Part 1: Ranges, ovens, steam ovens and grills - Methods for measuring performance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59K",
-  "determination_date": "2023-12-12",
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2985901"
- },
- {
-  "id": "2986001",
-  "name": "IEC 60350-1:2023 RLV",
-  "title": "Household electric cooking appliances - Part 1: Ranges, ovens, steam ovens and grills - Methods for measuring performance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59K",
-  "determination_date": "2023-12-12",
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2986001"
- },
- {
-  "id": "2988901",
-  "name": "IEC 61591:2023",
-  "title": "Cooking fume extractors - Methods for measuring performance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59K",
-  "determination_date": "2024-01-23",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2988901"
- },
- {
-  "id": "2989001",
-  "name": "IEC 61591:2023 CMV",
-  "title": "Cooking fume extractors - Methods for measuring performance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59K",
-  "determination_date": "2024-01-23",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2989001"
- },
- {
-  "id": "3062901",
-  "name": "IEC 60704-2-13:2023",
-  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-13: Particular requirements for cooking fume extractors",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59K",
-  "determination_date": "2024-05-21",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3062901"
- },
- {
   "id": "3092301",
   "name": "IEC 60704-2-2:2023",
   "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-2: Particular requirements for fan heaters",
@@ -3853,6 +3748,81 @@
   "pub_year": 2024,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3092601"
+ },
+ {
+  "id": "3062901",
+  "name": "IEC 60704-2-13:2023",
+  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-13: Particular requirements for cooking fume extractors",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59K",
+  "determination_date": "2024-05-21",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3062901"
+ },
+ {
+  "id": "2985901",
+  "name": "IEC 60350-1:2023",
+  "title": "Household electric cooking appliances - Part 1: Ranges, ovens, steam ovens and grills - Methods for measuring performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59K",
+  "determination_date": "2023-12-12",
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2985901"
+ },
+ {
+  "id": "2986001",
+  "name": "IEC 60350-1:2023 RLV",
+  "title": "Household electric cooking appliances - Part 1: Ranges, ovens, steam ovens and grills - Methods for measuring performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59K",
+  "determination_date": "2023-12-12",
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2986001"
+ },
+ {
+  "id": "2988901",
+  "name": "IEC 61591:2023",
+  "title": "Cooking fume extractors - Methods for measuring performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59K",
+  "determination_date": "2024-01-23",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2988901"
+ },
+ {
+  "id": "2989001",
+  "name": "IEC 61591:2023 CMV",
+  "title": "Cooking fume extractors - Methods for measuring performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59K",
+  "determination_date": "2024-01-23",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2989001"
  },
  {
   "id": "3617601",
@@ -4080,21 +4050,6 @@
   "url": "https://elstandard.se/standard/2816701"
  },
  {
-  "id": "2205501",
-  "name": "IEC 60704-2-8:2020 RLV",
-  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-8: Particular requirements for electric shavers, hair clippers or trimmers",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59L",
-  "determination_date": "2020-10-20",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2205501"
- },
- {
   "id": "2255301",
   "name": "IEC 63169:2020",
   "title": "Electrical household and similar cooling and freezing appliances - Food preservation",
@@ -4215,6 +4170,21 @@
   "url": "https://elstandard.se/standard/2574301"
  },
  {
+  "id": "2205501",
+  "name": "IEC 60704-2-8:2020 RLV",
+  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-8: Particular requirements for electric shavers, hair clippers or trimmers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59L",
+  "determination_date": "2020-10-20",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2205501"
+ },
+ {
   "id": "3021301",
   "name": "IEC 62885-4:2020+AMD1:2023 CSV",
   "title": "Surface cleaning appliances - Part 4: Cordless dry vacuum cleaners for household or similar use - Methods for measuring the performance",
@@ -4305,6 +4275,36 @@
   "url": "https://elstandard.se/standard/2078301"
  },
  {
+  "id": "2104401",
+  "name": "IEC 60704-2-16:2019",
+  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-16: Particular requirements for washer-dryers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59D",
+  "determination_date": "2021-01-26",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2104401"
+ },
+ {
+  "id": "2108901",
+  "name": "IEC 60879:2019",
+  "title": "Comfort fans and regulators for household and similar purposes - Methods for measuring performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59L",
+  "determination_date": "2020-03-17",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2108901"
+ },
+ {
   "id": "2141201",
   "name": "IEC 62885-8:2019",
   "title": "Surface cleaning appliances - Part 8: Dry vacuum cleaners for commercial use - Methods for measuring the performance",
@@ -4348,36 +4348,6 @@
   "pub_year": 2020,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2151901"
- },
- {
-  "id": "2104401",
-  "name": "IEC 60704-2-16:2019",
-  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-16: Particular requirements for washer-dryers",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59D",
-  "determination_date": "2021-01-26",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2104401"
- },
- {
-  "id": "2108901",
-  "name": "IEC 60879:2019",
-  "title": "Comfort fans and regulators for household and similar purposes - Methods for measuring performance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59L",
-  "determination_date": "2020-03-17",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2108901"
  },
  {
   "id": "3599801",
@@ -4470,21 +4440,6 @@
   "url": "https://elstandard.se/standard/1838501"
  },
  {
-  "id": "1648201",
-  "name": "IEC 62999:2016",
-  "title": "Electric room heating - Underfloor heating - Performance characteristics - Definitions, method of testing, sizing and formula symbols",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59C",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2016,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1648201"
- },
- {
   "id": "1769801",
   "name": "IEC 60311:2016",
   "title": "Electric irons for household or similar use - Methods for measuring performance",
@@ -4498,6 +4453,21 @@
   "pub_year": 2020,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1769801"
+ },
+ {
+  "id": "1648201",
+  "name": "IEC 62999:2016",
+  "title": "Electric room heating - Underfloor heating - Performance characteristics - Definitions, method of testing, sizing and formula symbols",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59C",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2016,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1648201"
  },
  {
   "id": "2789401",
@@ -4560,51 +4530,6 @@
   "url": "https://elstandard.se/standard/1513001"
  },
  {
-  "id": "3668501",
-  "name": "IEC 62552-2:2015/A2:2025",
-  "title": "Household refrigerating appliances - Characteristics and test methods - Part 2: Performance requirements",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59M",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3668501"
- },
- {
-  "id": "3668701",
-  "name": "IEC 62552-3:2015/A2:2025",
-  "title": "Household refrigerating appliances - Characteristics and test methods - Part 3: Energy consumption and volume",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59M",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3668701"
- },
- {
-  "id": "3678601",
-  "name": "IEC 62552-1:2015/A2:2025",
-  "title": "Household refrigerating appliances - Characteristics and test methods - Part 1: General requirements",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59M",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3678601"
- },
- {
   "id": "2573101",
   "name": "IEC 62552-1:2015/A1:2020",
   "title": "Household refrigerating appliances - Characteristics and test methods - Part 1: General requirements",
@@ -4648,6 +4573,51 @@
   "pub_year": 2015,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2573501"
+ },
+ {
+  "id": "3668501",
+  "name": "IEC 62552-2:2015/A2:2025",
+  "title": "Household refrigerating appliances - Characteristics and test methods - Part 2: Performance requirements",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59M",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3668501"
+ },
+ {
+  "id": "3668701",
+  "name": "IEC 62552-3:2015/A2:2025",
+  "title": "Household refrigerating appliances - Characteristics and test methods - Part 3: Energy consumption and volume",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59M",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3668701"
+ },
+ {
+  "id": "3678601",
+  "name": "IEC 62552-1:2015/A2:2025",
+  "title": "Household refrigerating appliances - Characteristics and test methods - Part 1: General requirements",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59M",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3678601"
  },
  {
   "id": "1498701",
@@ -4740,21 +4710,6 @@
   "url": "https://elstandard.se/standard/3121601"
  },
  {
-  "id": "1035201",
-  "name": "IEC 60704-2-6:2012",
-  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-6: Particular requirements for tumble dryers",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59D",
-  "determination_date": "2012-12-18",
-  "annulment_date": null,
-  "pub_year": 2012,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1035201"
- },
- {
   "id": "1091901",
   "name": "IEC 62512:2012",
   "title": "Electric clothes washer-dryers for household use - Methods for measuring the performance",
@@ -4783,6 +4738,21 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1021801"
+ },
+ {
+  "id": "1035201",
+  "name": "IEC 60704-2-6:2012",
+  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-6: Particular requirements for tumble dryers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59D",
+  "determination_date": "2012-12-18",
+  "annulment_date": null,
+  "pub_year": 2012,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1035201"
  },
  {
   "id": "1391201",
@@ -4830,19 +4800,19 @@
   "url": "https://elstandard.se/standard/1961601"
  },
  {
-  "id": "3813501",
-  "name": "IEC 61591:2023+AMD1:2026 CSV",
-  "title": "Cooking fume extractors - Methods for measuring performance",
+  "id": "3599901",
+  "name": "IEC 60879:2019+AMD1:2025 CSV",
+  "title": "Comfort fans and regulators for household and similar purposes - Methods for measuring performance",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59K",
+  "committee_intl": "TC 59/SC 59L",
   "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2023,
+  "pub_year": 2019,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/3813501"
+  "url": "https://elstandard.se/standard/3599901"
  },
  {
   "id": "3668601",
@@ -4890,19 +4860,19 @@
   "url": "https://elstandard.se/standard/3678701"
  },
  {
-  "id": "3599901",
-  "name": "IEC 60879:2019+AMD1:2025 CSV",
-  "title": "Comfort fans and regulators for household and similar purposes - Methods for measuring performance",
+  "id": "3813501",
+  "name": "IEC 61591:2023+AMD1:2026 CSV",
+  "title": "Cooking fume extractors - Methods for measuring performance",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59L",
+  "committee_intl": "TC 59/SC 59K",
   "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2019,
+  "pub_year": 2023,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/3599901"
+  "url": "https://elstandard.se/standard/3813501"
  },
  {
   "id": "2960201",
@@ -5280,21 +5250,6 @@
   "url": "https://elstandard.se/standard/237201"
  },
  {
-  "id": "476101",
-  "name": "IEC 60456:2010",
-  "title": "Clothes washing machines for household use - Methods for measuring the performance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59",
-  "determination_date": "2011-10-04",
-  "annulment_date": "2018-12-13",
-  "pub_year": 2011,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/476101"
- },
- {
   "id": "641001",
   "name": "IEC 60705:2010",
   "title": "Household microwave ovens - Methods for measuring performance",
@@ -5308,6 +5263,21 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/641001"
+ },
+ {
+  "id": "476101",
+  "name": "IEC 60456:2010",
+  "title": "Clothes washing machines for household use - Methods for measuring the performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": "2011-10-04",
+  "annulment_date": "2018-12-13",
+  "pub_year": 2011,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/476101"
  },
  {
   "id": "863101",
@@ -6000,21 +5970,6 @@
   "url": "https://elstandard.se/standard/208401"
  },
  {
-  "id": "374601",
-  "name": "SS-EN 60704-2-2, utg 1:2001",
-  "title": "Elektriska hushållsapparater och liknande bruksföremål - Provningsmetod för bestämning av luftburet buller - Del 2-2: Särskilda fordringar på rumsuppvärmningsapparater med inbyggd fläkt",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59",
-  "determination_date": "2001-11-29",
-  "annulment_date": "2013-03-31",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/374601"
- },
- {
   "id": "236901",
   "name": "SS-EN 60704-1, utg 1:2001",
   "title": "Provningsmetod för bestämning av luftburet buller från elektriska hushållsapparater och liknande bruksföremål - Del 1: Allmänna fordringar",
@@ -6043,6 +5998,21 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/237101"
+ },
+ {
+  "id": "374601",
+  "name": "SS-EN 60704-2-2, utg 1:2001",
+  "title": "Elektriska hushållsapparater och liknande bruksföremål - Provningsmetod för bestämning av luftburet buller - Del 2-2: Särskilda fordringar på rumsuppvärmningsapparater med inbyggd fläkt",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": "2001-11-29",
+  "annulment_date": "2013-03-31",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/374601"
  },
  {
   "id": "827001",
@@ -6600,6 +6570,21 @@
   "url": "https://elstandard.se/standard/1416901"
  },
  {
+  "id": "717001",
+  "name": "IEC 60619:1993",
+  "title": "Electrically operated food preparation appliances - Measuring methods",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": "1993-09-09",
+  "annulment_date": null,
+  "pub_year": 1993,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/717001"
+ },
+ {
   "id": "1448201",
   "name": "IEC 61254:1993",
   "title": "Electric shavers for household use - Methods for measuring the performance",
@@ -6613,6 +6598,36 @@
   "pub_year": 1994,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1448201"
+ },
+ {
+  "id": "717201",
+  "name": "IEC 60619:1993/A1:1995",
+  "title": "Electrically operated food preparation appliances - Measuring methods",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": "1995-11-23",
+  "annulment_date": null,
+  "pub_year": 1993,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/717201"
+ },
+ {
+  "id": "717401",
+  "name": "IEC 60619:1993/A2:2004",
+  "title": "Electrically operated food preparation appliances - Methods for measuring the performance",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59",
+  "determination_date": "2004-10-24",
+  "annulment_date": null,
+  "pub_year": 1993,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/717401"
  },
  {
   "id": "723501",
@@ -6705,21 +6720,6 @@
   "url": "https://elstandard.se/standard/2783701"
  },
  {
-  "id": "2791901",
-  "name": "IEC 62885-2:2021",
-  "title": "Surface cleaning appliances - Part 2: Dry vacuum cleaners for household and similar use - Methods for measuring the performance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59F",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2791901"
- },
- {
   "id": "2745701",
   "name": "IEC 60350-1:2016+AMD1:2021 CSV",
   "title": "Household electric cooking appliances - Part 1: Ranges, ovens, steam ovens and grills - Methods for measuring performance",
@@ -6748,6 +6748,21 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2745901"
+ },
+ {
+  "id": "2791901",
+  "name": "IEC 62885-2:2021",
+  "title": "Surface cleaning appliances - Part 2: Dry vacuum cleaners for household and similar use - Methods for measuring the performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59F",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2791901"
  },
  {
   "id": "2291601",
@@ -6780,21 +6795,6 @@
   "url": "https://elstandard.se/standard/2191201"
  },
  {
-  "id": "2242401",
-  "name": "IEC 60436:2015+AMD1:2020 CSV",
-  "title": "Electric dishwashers for household use - Methods for measuring the performance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2242401"
- },
- {
   "id": "2193501",
   "name": "IEC 60704-2-7:2020",
   "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-7: Particular requirements for fans",
@@ -6825,21 +6825,6 @@
   "url": "https://elstandard.se/standard/2193601"
  },
  {
-  "id": "2205401",
-  "name": "IEC 60704-2-8:2020",
-  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-8: Particular requirements for electric shavers, hair clippers or trimmers",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59L",
-  "determination_date": "2020-10-20",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2205401"
- },
- {
   "id": "2555601",
   "name": "IEC 60704-2-1:2020",
   "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-1: Particular requirements for dry vacuum cleaners",
@@ -6853,6 +6838,36 @@
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2555601"
+ },
+ {
+  "id": "2242401",
+  "name": "IEC 60436:2015+AMD1:2020 CSV",
+  "title": "Electric dishwashers for household use - Methods for measuring the performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2242401"
+ },
+ {
+  "id": "2205401",
+  "name": "IEC 60704-2-8:2020",
+  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-8: Particular requirements for electric shavers, hair clippers or trimmers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59L",
+  "determination_date": "2020-10-20",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2205401"
  },
  {
   "id": "2287601",
@@ -7005,21 +7020,6 @@
   "url": "https://elstandard.se/standard/1775701"
  },
  {
-  "id": "1878801",
-  "name": "IEC 60350-2:2017",
-  "title": "Household electric cooking appliances - Part 2: Hobs - Methods for measuring performance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59K",
-  "determination_date": "2018-04-10",
-  "annulment_date": "2028-07-30",
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1878801"
- },
- {
   "id": "1815201",
   "name": "IEC 60704-2-3:2017",
   "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-3: Particular requirements for dishwashers",
@@ -7033,6 +7033,21 @@
   "pub_year": 2019,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1815201"
+ },
+ {
+  "id": "1878801",
+  "name": "IEC 60350-2:2017",
+  "title": "Household electric cooking appliances - Part 2: Hobs - Methods for measuring performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59K",
+  "determination_date": "2018-04-10",
+  "annulment_date": "2028-07-30",
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1878801"
  },
  {
   "id": "2745801",
@@ -7110,6 +7125,21 @@
   "url": "https://elstandard.se/standard/1651401"
  },
  {
+  "id": "1744801",
+  "name": "IEC 60704-2-13:2016",
+  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-13: Particular requirements for range hoods and other cooking fume extractors",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59K",
+  "determination_date": "2017-03-14",
+  "annulment_date": "2026-11-06",
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1744801"
+ },
+ {
   "id": "1678901",
   "name": "IEC 60350-1:2016",
   "title": "Household electric cooking appliances - Part 1: Ranges, ovens, steam ovens and grills - Methods for measuring performance",
@@ -7138,21 +7168,6 @@
   "pub_year": 2016,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1724201"
- },
- {
-  "id": "1744801",
-  "name": "IEC 60704-2-13:2016",
-  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-13: Particular requirements for range hoods and other cooking fume extractors",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59K",
-  "determination_date": "2017-03-14",
-  "annulment_date": "2026-11-06",
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1744801"
  },
  {
   "id": "2611401",
@@ -7260,21 +7275,6 @@
   "url": "https://elstandard.se/standard/1606301"
  },
  {
-  "id": "2242301",
-  "name": "IEC 60436:2015/A1:2020",
-  "title": "Electric dishwashers for household use - Methods for measuring the performance",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2242301"
- },
- {
   "id": "2284601",
   "name": "IEC 60436:2015/C1:2020",
   "title": "Electric dishwashers for household use - Methods for measuring the performance",
@@ -7288,6 +7288,21 @@
   "pub_year": 2015,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2284601"
+ },
+ {
+  "id": "2242301",
+  "name": "IEC 60436:2015/A1:2020",
+  "title": "Electric dishwashers for household use - Methods for measuring the performance",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2242301"
  },
  {
   "id": "1618001",
@@ -7395,19 +7410,19 @@
   "url": "https://elstandard.se/standard/1358101"
  },
  {
-  "id": "1421201",
-  "name": "IEC 62929:2014",
-  "title": "Cleaning robots for household use - Dry-cleaning: Methods of measuring performance",
+  "id": "1402301",
+  "name": "IEC 60704-2-1:2014",
+  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-1: Particular requirements for vacuum cleaners",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 59",
   "committee_intl": "TC 59/SC 59F",
-  "determination_date": "2014-11-18",
-  "annulment_date": "2023-12-01",
-  "pub_year": 2014,
+  "determination_date": "2015-02-17",
+  "annulment_date": "2023-12-03",
+  "pub_year": 2015,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1421201"
+  "url": "https://elstandard.se/standard/1402301"
  },
  {
   "id": "1433201",
@@ -7425,19 +7440,19 @@
   "url": "https://elstandard.se/standard/1433201"
  },
  {
-  "id": "1402301",
-  "name": "IEC 60704-2-1:2014",
-  "title": "Household and similar electrical appliances - Test code for the determination of airborne acoustical noise - Part 2-1: Particular requirements for vacuum cleaners",
+  "id": "1421201",
+  "name": "IEC 62929:2014",
+  "title": "Cleaning robots for household use - Dry-cleaning: Methods of measuring performance",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 59",
   "committee_intl": "TC 59/SC 59F",
-  "determination_date": "2015-02-17",
-  "annulment_date": "2023-12-03",
-  "pub_year": 2015,
+  "determination_date": "2014-11-18",
+  "annulment_date": "2023-12-01",
+  "pub_year": 2014,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1402301"
+  "url": "https://elstandard.se/standard/1421201"
  },
  {
   "id": "1260801",
@@ -7515,21 +7530,6 @@
   "url": "https://elstandard.se/standard/895701"
  },
  {
-  "id": "2960101",
-  "name": "IEC 60456:2010/A1:2022",
-  "title": "Clothes washing machines for household use - Methods for measuring the performance",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK 59",
-  "committee_intl": "TC 59/SC 59D",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2010,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2960101"
- },
- {
   "id": "956601",
   "name": "IEC 60312-1:2010/A1:2011",
   "title": "Vacuum cleaners for household use - Part 1: Dry vacuum cleaners - Methods for measuring the performance",
@@ -7573,6 +7573,21 @@
   "pub_year": 2015,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1979201"
+ },
+ {
+  "id": "2960101",
+  "name": "IEC 60456:2010/A1:2022",
+  "title": "Clothes washing machines for household use - Methods for measuring the performance",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 59",
+  "committee_intl": "TC 59/SC 59D",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2010,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2960101"
  },
  {
   "id": "161601",

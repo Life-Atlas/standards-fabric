@@ -1080,6 +1080,21 @@
   "url": "https://elstandard.se/standard/2794301"
  },
  {
+  "id": "2782201",
+  "name": "SS-EN IEC 60086-2, utg 7:2021",
+  "title": "Primärbatterier - Del 2: Specifikationer",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 35",
+  "determination_date": "2021-09-21",
+  "annulment_date": "2029-09-29",
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2782201"
+ },
+ {
   "id": "2782301",
   "name": "SS-EN IEC 60086-1, utg 7:2021",
   "title": "Primärbatterier - Del 1: Allmänt",
@@ -1108,21 +1123,6 @@
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2782401"
- },
- {
-  "id": "2782201",
-  "name": "SS-EN IEC 60086-2, utg 7:2021",
-  "title": "Primärbatterier - Del 2: Specifikationer",
-  "prefix": "SS-EN IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 35",
-  "determination_date": "2021-09-21",
-  "annulment_date": "2029-09-29",
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2782201"
  },
  {
   "id": "2782501",
@@ -1785,6 +1785,51 @@
   "url": "https://elstandard.se/standard/2772501"
  },
  {
+  "id": "2567501",
+  "name": "IEC 63193:2020",
+  "title": "Lead-acid batteries for propulsion power of lightweight vehicles - General requirements and methods of test",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21",
+  "determination_date": "2021-03-16",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2567501"
+ },
+ {
+  "id": "2570301",
+  "name": "IEC 62485-5:2020",
+  "title": "Safety requirements for secondary batteries and battery installations - Part 5: Safe operation of stationary lithium ion batteries",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21",
+  "determination_date": "2021-09-21",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2570301"
+ },
+ {
+  "id": "2222901",
+  "name": "IEC 62984-3:2020",
+  "title": "High-temperature secondary batteries - Part 3: Sodium-based batteries - Performance requirements and tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21",
+  "determination_date": "2020-12-15",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2222901"
+ },
+ {
   "id": "2201901",
   "name": "IEC 62932-1:2020",
   "title": "Flow battery energy systems for stationary applications - Part 1: Terminology and general aspects",
@@ -1860,51 +1905,6 @@
   "url": "https://elstandard.se/standard/2206901"
  },
  {
-  "id": "2567501",
-  "name": "IEC 63193:2020",
-  "title": "Lead-acid batteries for propulsion power of lightweight vehicles - General requirements and methods of test",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21",
-  "determination_date": "2021-03-16",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2567501"
- },
- {
-  "id": "2570301",
-  "name": "IEC 62485-5:2020",
-  "title": "Safety requirements for secondary batteries and battery installations - Part 5: Safe operation of stationary lithium ion batteries",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21",
-  "determination_date": "2021-09-21",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2570301"
- },
- {
-  "id": "2222901",
-  "name": "IEC 62984-3:2020",
-  "title": "High-temperature secondary batteries - Part 3: Sodium-based batteries - Performance requirements and tests",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21",
-  "determination_date": "2020-12-15",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2222901"
- },
- {
   "id": "2899501",
   "name": "IEC 62485-5:2020/C1:2022",
   "title": "Safety requirements for secondary batteries and battery installations - Part 5: Safe operation of stationary lithium ion batteries",
@@ -1963,6 +1963,36 @@
   "pub_year": 2019,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2142401"
+ },
+ {
+  "id": "2030401",
+  "name": "IEC 60095-1:2018",
+  "title": "Lead-acid starter batteries - Part 1: General requirements and methods of test",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2030401"
+ },
+ {
+  "id": "2030501",
+  "name": "IEC 60095-1:2018 RLV",
+  "title": "Lead-acid starter batteries - Part 1: General requirements and methods of test",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2030501"
  },
  {
   "id": "2038701",
@@ -2025,36 +2055,6 @@
   "url": "https://elstandard.se/standard/2039001"
  },
  {
-  "id": "2030401",
-  "name": "IEC 60095-1:2018",
-  "title": "Lead-acid starter batteries - Part 1: General requirements and methods of test",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2030401"
- },
- {
-  "id": "2030501",
-  "name": "IEC 60095-1:2018 RLV",
-  "title": "Lead-acid starter batteries - Part 1: General requirements and methods of test",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2030501"
- },
- {
   "id": "3743801",
   "name": "IEC 60095-1:2018/C1:2026",
   "title": "Lead-acid starter batteries - Part 1: General requirements and methods of test",
@@ -2100,6 +2100,21 @@
   "url": "https://elstandard.se/standard/1502801"
  },
  {
+  "id": "1605601",
+  "name": "IEC 61982-4:2015",
+  "title": "Secondary batteries (except lithium) for the propulsion of electric road vehicles - Part 4: Safety requirements of nickel-metal hydride cells and modules",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21",
+  "determination_date": "2016-06-28",
+  "annulment_date": null,
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1605601"
+ },
+ {
   "id": "1548501",
   "name": "IEC 62485-1:2015",
   "title": "Safety requirements for secondary batteries and battery installations - Part 1: General safety information",
@@ -2128,21 +2143,6 @@
   "pub_year": 2016,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1589401"
- },
- {
-  "id": "1605601",
-  "name": "IEC 61982-4:2015",
-  "title": "Secondary batteries (except lithium) for the propulsion of electric road vehicles - Part 4: Safety requirements of nickel-metal hydride cells and modules",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21",
-  "determination_date": "2016-06-28",
-  "annulment_date": null,
-  "pub_year": 2016,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1605601"
  },
  {
   "id": "3253301",
@@ -2235,21 +2235,6 @@
   "url": "https://elstandard.se/standard/1293601"
  },
  {
-  "id": "1043401",
-  "name": "IEC 61982:2012",
-  "title": "Secondary batteries (except lithium) for the propulsion of electric road vehicles - Performance and endurance tests",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21",
-  "determination_date": "2012-12-18",
-  "annulment_date": null,
-  "pub_year": 2012,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1043401"
- },
- {
   "id": "1021601",
   "name": "IEC 61056-1:2012",
   "title": "General purpose lead-acid batteries (valve-regulated types) - Part 1: General requirements, functional characteristics - Methods of test",
@@ -2278,6 +2263,21 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1021701"
+ },
+ {
+  "id": "1043401",
+  "name": "IEC 61982:2012",
+  "title": "Secondary batteries (except lithium) for the propulsion of electric road vehicles - Performance and endurance tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21",
+  "determination_date": "2012-12-18",
+  "annulment_date": null,
+  "pub_year": 2012,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1043401"
  },
  {
   "id": "579001",
@@ -2415,24 +2415,39 @@
   "url": "https://elstandard.se/standard/790501"
  },
  {
-  "id": "3813001",
-  "name": "IEC 60623:2026",
-  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Vented nickel-cadmium prismatic rechargeable cells and batteries for use in industrial applications",
+  "id": "3754501",
+  "name": "IEC 62133-1:2026 CMV",
+  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Safety requirements for portable sealed secondary cells, and for batteries made from them, for use in portable applications - Part 1: Nickel systems",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 21",
   "committee_intl": "TC 21/SC 21A",
-  "determination_date": null,
+  "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3813001"
+  "pub_year": 2027,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3754501"
  },
  {
-  "id": "3813101",
-  "name": "IEC 60623:2026 CMV",
-  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Vented nickel-cadmium prismatic rechargeable cells and batteries for use in industrial applications",
+  "id": "3754601",
+  "name": "IEC 62133-1:2026",
+  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Safety requirements for portable sealed secondary cells, and for batteries made from them, for use in portable applications - Part 1: Nickel systems",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21/SC 21A",
+  "determination_date": "2027-01-26",
+  "annulment_date": null,
+  "pub_year": 2027,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3754601"
+ },
+ {
+  "id": "3767401",
+  "name": "IEC 63369-1:2026",
+  "title": "Carbon footprint calculation applicable to industrial lithium-ion batteries - Part 1: General requirements and methodology",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -2441,8 +2456,8 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2026,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3813101"
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3767401"
  },
  {
   "id": "3786901",
@@ -2535,39 +2550,9 @@
   "url": "https://elstandard.se/standard/3787401"
  },
  {
-  "id": "3754501",
-  "name": "IEC 62133-1:2026 CMV",
-  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Safety requirements for portable sealed secondary cells, and for batteries made from them, for use in portable applications - Part 1: Nickel systems",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21/SC 21A",
-  "determination_date": "2027-01-26",
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3754501"
- },
- {
-  "id": "3754601",
-  "name": "IEC 62133-1:2026",
-  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Safety requirements for portable sealed secondary cells, and for batteries made from them, for use in portable applications - Part 1: Nickel systems",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21/SC 21A",
-  "determination_date": "2027-01-26",
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3754601"
- },
- {
-  "id": "3767401",
-  "name": "IEC 63369-1:2026",
-  "title": "Carbon footprint calculation applicable to industrial lithium-ion batteries - Part 1: General requirements and methodology",
+  "id": "3813001",
+  "name": "IEC 60623:2026",
+  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Vented nickel-cadmium prismatic rechargeable cells and batteries for use in industrial applications",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -2576,8 +2561,23 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3767401"
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3813001"
+ },
+ {
+  "id": "3813101",
+  "name": "IEC 60623:2026 CMV",
+  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Vented nickel-cadmium prismatic rechargeable cells and batteries for use in industrial applications",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21/SC 21A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3813101"
  },
  {
   "id": "3829401",
@@ -2715,36 +2715,6 @@
   "url": "https://elstandard.se/standard/2974501"
  },
  {
-  "id": "2944501",
-  "name": "IEC 61951-2:2017+AMD1:2022 CSV",
-  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Secondary sealed cells and batteries for portable applications - Part 2: Nickel-metal hydride",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21/SC 21A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2944501"
- },
- {
-  "id": "2947201",
-  "name": "IEC 63115-1:2020+AMD1:2022 CSV",
-  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Sealed nickel-metal hydride cells and batteries for use in industrial applications - Part 1: Performance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21/SC 21A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2947201"
- },
- {
   "id": "2895901",
   "name": "IEC 62619:2022",
   "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Safety requirements for secondary lithium cells and batteries, for use in industrial applications",
@@ -2775,34 +2745,49 @@
   "url": "https://elstandard.se/standard/2896001"
  },
  {
-  "id": "2789201",
-  "name": "IEC 60086-5:2021",
-  "title": "Primary batteries - Part 5: Safety of batteries with aqueous electrolyte",
+  "id": "2944501",
+  "name": "IEC 61951-2:2017+AMD1:2022 CSV",
+  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Secondary sealed cells and batteries for portable applications - Part 2: Nickel-metal hydride",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 21",
-  "committee_intl": "TC 35",
-  "determination_date": "2022-02-15",
+  "committee_intl": "TC 21/SC 21A",
+  "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2789201"
+  "pub_year": 2017,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2944501"
  },
  {
-  "id": "2789301",
-  "name": "IEC 60086-5:2021 RLV",
-  "title": "Primary batteries - Part 5: Safety of batteries with aqueous electrolyte",
+  "id": "2947201",
+  "name": "IEC 63115-1:2020+AMD1:2022 CSV",
+  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Sealed nickel-metal hydride cells and batteries for use in industrial applications - Part 1: Performance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21/SC 21A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2947201"
+ },
+ {
+  "id": "2598601",
+  "name": "IEC 62281:2019+AMD1:2021 CSV",
+  "title": "Safety of primary and secondary lithium cells and batteries during transport",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 21",
   "committee_intl": "TC 35",
-  "determination_date": "2022-02-15",
+  "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2789301"
+  "pub_year": 2019,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2598601"
  },
  {
   "id": "2634301",
@@ -2865,34 +2850,34 @@
   "url": "https://elstandard.se/standard/2776801"
  },
  {
-  "id": "2598601",
-  "name": "IEC 62281:2019+AMD1:2021 CSV",
-  "title": "Safety of primary and secondary lithium cells and batteries during transport",
+  "id": "2789201",
+  "name": "IEC 60086-5:2021",
+  "title": "Primary batteries - Part 5: Safety of batteries with aqueous electrolyte",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 21",
   "committee_intl": "TC 35",
-  "determination_date": null,
+  "determination_date": "2022-02-15",
   "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2598601"
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2789201"
  },
  {
-  "id": "3014501",
-  "name": "IEC 60086-3:2021/C1:2023",
-  "title": "Primary batteries - Part 3: Watch batteries",
+  "id": "2789301",
+  "name": "IEC 60086-5:2021 RLV",
+  "title": "Primary batteries - Part 5: Safety of batteries with aqueous electrolyte",
   "prefix": "IEC",
-  "doc_type": "Corrigendum",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 21",
   "committee_intl": "TC 35",
-  "determination_date": "2023-09-19",
+  "determination_date": "2022-02-15",
   "annulment_date": null,
-  "pub_year": 2021,
+  "pub_year": 2022,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/3014501"
+  "url": "https://elstandard.se/standard/2789301"
  },
  {
   "id": "2899201",
@@ -2908,6 +2893,21 @@
   "pub_year": 2022,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2899201"
+ },
+ {
+  "id": "3014501",
+  "name": "IEC 60086-3:2021/C1:2023",
+  "title": "Primary batteries - Part 3: Watch batteries",
+  "prefix": "IEC",
+  "doc_type": "Corrigendum",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 35",
+  "determination_date": "2023-09-19",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3014501"
  },
  {
   "id": "3763601",
@@ -3000,21 +3000,6 @@
   "url": "https://elstandard.se/standard/2584201"
  },
  {
-  "id": "2947101",
-  "name": "IEC 63115-1:2020/A1:2022",
-  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Sealed nickel-metal hydride cells and batteries for use in industrial applications - Part 1: Performance",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21/SC 21A",
-  "determination_date": "2023-03-21",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2947101"
- },
- {
   "id": "2762001",
   "name": "IEC 63056:2020/C1:2021",
   "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Safety requirements for secondary lithium cells and batteries for use in electrical energy storage systems",
@@ -3060,6 +3045,21 @@
   "url": "https://elstandard.se/standard/2090201"
  },
  {
+  "id": "2598501",
+  "name": "IEC 62281:2019/A1:2021",
+  "title": "Safety of primary and secondary lithium cells and batteries during transport",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 35",
+  "determination_date": "2021-05-18",
+  "annulment_date": null,
+  "pub_year": 2019,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2598501"
+ },
+ {
   "id": "3020401",
   "name": "IEC 62281:2019/A2:2023",
   "title": "Safety of primary and secondary lithium cells and batteries during transport",
@@ -3075,19 +3075,34 @@
   "url": "https://elstandard.se/standard/3020401"
  },
  {
-  "id": "2598501",
-  "name": "IEC 62281:2019/A1:2021",
-  "title": "Safety of primary and secondary lithium cells and batteries during transport",
+  "id": "1810801",
+  "name": "IEC 61951-2:2017",
+  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Secondary sealed cells and batteries for portable applications - Part 2: Nickel-metal hydride",
   "prefix": "IEC",
-  "doc_type": "Amendment",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 21",
-  "committee_intl": "TC 35",
-  "determination_date": "2021-05-18",
+  "committee_intl": "TC 21/SC 21A",
+  "determination_date": "2017-11-22",
   "annulment_date": null,
-  "pub_year": 2019,
+  "pub_year": 2017,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/2598501"
+  "url": "https://elstandard.se/standard/1810801"
+ },
+ {
+  "id": "1810901",
+  "name": "IEC 61951-2:2017 RLV",
+  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Secondary sealed cells and batteries for portable applications - Part 2: Nickel-metal hydride",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21/SC 21A",
+  "determination_date": "2017-11-22",
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1810901"
  },
  {
   "id": "1788701",
@@ -3133,36 +3148,6 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1801101"
- },
- {
-  "id": "1810801",
-  "name": "IEC 61951-2:2017",
-  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Secondary sealed cells and batteries for portable applications - Part 2: Nickel-metal hydride",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21/SC 21A",
-  "determination_date": "2017-11-22",
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1810801"
- },
- {
-  "id": "1810901",
-  "name": "IEC 61951-2:2017 RLV",
-  "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Secondary sealed cells and batteries for portable applications - Part 2: Nickel-metal hydride",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21/SC 21A",
-  "determination_date": "2017-11-22",
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1810901"
  },
  {
   "id": "2944401",
@@ -3810,21 +3795,6 @@
   "url": "https://elstandard.se/standard/1401501"
  },
  {
-  "id": "1008601",
-  "name": "IEC 61982-3:2001",
-  "title": "Secondary batteries for the propulsion of electric road vehicles - Part 3: Performance and life testing (traffic compatible, urban use vehicles)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21",
-  "determination_date": "2002-05-21",
-  "annulment_date": "2015-05-31",
-  "pub_year": 2002,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1008601"
- },
- {
   "id": "1200901",
   "name": "IEC 60623:2001",
   "title": "Secondary cells and batteries containing alkaline or other non-acid electrolytes - Vented nickel-cadmium prismatic rechargeable single cells",
@@ -3838,6 +3808,21 @@
   "pub_year": 2002,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1200901"
+ },
+ {
+  "id": "1008601",
+  "name": "IEC 61982-3:2001",
+  "title": "Secondary batteries for the propulsion of electric road vehicles - Part 3: Performance and life testing (traffic compatible, urban use vehicles)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 21",
+  "determination_date": "2002-05-21",
+  "annulment_date": "2015-05-31",
+  "pub_year": 2002,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1008601"
  },
  {
   "id": "361401",
@@ -4095,21 +4080,6 @@
   "url": "https://elstandard.se/standard/2222201"
  },
  {
-  "id": "2238401",
-  "name": "IEC 60086-4:2019/IS1:2020",
-  "title": "Primary batteries - Part 4: Safety of lithium batteries",
-  "prefix": "IEC",
-  "doc_type": "IS",
-  "status": "upphavd",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 35",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2238401"
- },
- {
   "id": "2093601",
   "name": "IEC 60086-4:2019",
   "title": "Primary batteries - Part 4: Safety of lithium batteries",
@@ -4138,6 +4108,21 @@
   "pub_year": 2019,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2093701"
+ },
+ {
+  "id": "2238401",
+  "name": "IEC 60086-4:2019/IS1:2020",
+  "title": "Primary batteries - Part 4: Safety of lithium batteries",
+  "prefix": "IEC",
+  "doc_type": "IS",
+  "status": "upphavd",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 35",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2019,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2238401"
  },
  {
   "id": "1896701",
@@ -4275,6 +4260,36 @@
   "url": "https://elstandard.se/standard/1660701"
  },
  {
+  "id": "1758001",
+  "name": "IEC 62281:2016",
+  "title": "Safety of primary and secondary lithium cells and batteries during transport",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 35",
+  "determination_date": "2017-05-16",
+  "annulment_date": "2022-05-14",
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1758001"
+ },
+ {
+  "id": "1758101",
+  "name": "IEC 62281:2016 RLV",
+  "title": "Safety of primary and secondary lithium cells and batteries during transport",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 35",
+  "determination_date": "2017-05-16",
+  "annulment_date": "2022-05-14",
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1758101"
+ },
+ {
   "id": "1684401",
   "name": "IEC 60086-3:2016",
   "title": "Primary batteries - Part 3: Watch batteries",
@@ -4335,36 +4350,6 @@
   "url": "https://elstandard.se/standard/1707601"
  },
  {
-  "id": "1758001",
-  "name": "IEC 62281:2016",
-  "title": "Safety of primary and secondary lithium cells and batteries during transport",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 35",
-  "determination_date": "2017-05-16",
-  "annulment_date": "2022-05-14",
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1758001"
- },
- {
-  "id": "1758101",
-  "name": "IEC 62281:2016 RLV",
-  "title": "Safety of primary and secondary lithium cells and batteries during transport",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 35",
-  "determination_date": "2017-05-16",
-  "annulment_date": "2022-05-14",
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1758101"
- },
- {
   "id": "1621101",
   "name": "SS-EN 60086-1, utg 6:2015",
   "title": "Primärbatterier - Del 1: Allmänt",
@@ -4410,21 +4395,6 @@
   "url": "https://elstandard.se/standard/1514701"
  },
  {
-  "id": "1699801",
-  "name": "IEC 60086-1:2015 RLV",
-  "title": "Primary batteries - Part 1: General",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 35",
-  "determination_date": "2015-12-15",
-  "annulment_date": "2024-05-31",
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1699801"
- },
- {
   "id": "1577101",
   "name": "IEC 60086-1:2015",
   "title": "Primary batteries - Part 1: General",
@@ -4453,6 +4423,21 @@
   "pub_year": 2016,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1606201"
+ },
+ {
+  "id": "1699801",
+  "name": "IEC 60086-1:2015 RLV",
+  "title": "Primary batteries - Part 1: General",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 21",
+  "committee_intl": "TC 35",
+  "determination_date": "2015-12-15",
+  "annulment_date": "2024-05-31",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1699801"
  },
  {
   "id": "1405101",
@@ -4738,20 +4723,5 @@
   "pub_year": 1993,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/379201"
- },
- {
-  "id": "4098501",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "new_work_proposal",
-  "committee_sek": "TK 21",
-  "committee_intl": "TC 21",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4098501"
  }
 ]

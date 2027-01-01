@@ -615,21 +615,6 @@
   "url": "https://elstandard.se/standard/843201"
  },
  {
-  "id": "844801",
-  "name": "SS-EN 61203, utg 1:1995",
-  "title": "Isolervätskor - Syntetiska organiska estrar för elektriska ändamål - Vägledning vid underhåll av transformatorestrar i utrustning",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 10",
-  "committee_intl": "TC 10",
-  "determination_date": "1995-06-29",
-  "annulment_date": "2028-07-30",
-  "pub_year": 1995,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/844801"
- },
- {
   "id": "1148701",
   "name": "SS-EN 61198, utg 1:1995",
   "title": "Mineraloljebaserade isoleroljor - Bestämning av 2-furfural och besläktade ämnen",
@@ -658,6 +643,21 @@
   "pub_year": 1995,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1148801"
+ },
+ {
+  "id": "844801",
+  "name": "SS-EN 61203, utg 1:1995",
+  "title": "Isolervätskor - Syntetiska organiska estrar för elektriska ändamål - Vägledning vid underhåll av transformatorestrar i utrustning",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 10",
+  "committee_intl": "TC 10",
+  "determination_date": "1995-06-29",
+  "annulment_date": "2028-07-30",
+  "pub_year": 1995,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/844801"
  },
  {
   "id": "1149401",
@@ -1185,21 +1185,6 @@
   "url": "https://elstandard.se/standard/1977201"
  },
  {
-  "id": "2018901",
-  "name": "IEC 62961:2018",
-  "title": "Insulating liquids - Test methods for the determination of interfacial tension of insulating liquids - Determination with the ring method",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 10",
-  "committee_intl": "TC 10",
-  "determination_date": "2019-03-12",
-  "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2018901"
- },
- {
   "id": "1916701",
   "name": "IEC 61125:2018",
   "title": "Insulating liquids - Test methods for oxidation stability - Test method for evaluating the oxidation stability of insulating liquids in the delivered state",
@@ -1213,6 +1198,21 @@
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1916701"
+ },
+ {
+  "id": "2018901",
+  "name": "IEC 62961:2018",
+  "title": "Insulating liquids - Test methods for the determination of interfacial tension of insulating liquids - Determination with the ring method",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 10",
+  "committee_intl": "TC 10",
+  "determination_date": "2019-03-12",
+  "annulment_date": null,
+  "pub_year": 2019,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2018901"
  },
  {
   "id": "1932501",
@@ -1455,21 +1455,6 @@
   "url": "https://elstandard.se/standard/1080101"
  },
  {
-  "id": "709301",
-  "name": "IEC 61221:2004",
-  "title": "Petroleum products and lubricants - Triaryl phosphate ester turbine control fluids (category ISO-L-TCD) - Specifications",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 10",
-  "committee_intl": "TC 10",
-  "determination_date": "2004-11-21",
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/709301"
- },
- {
   "id": "726301",
   "name": "IEC 60247:2004",
   "title": "Insulating liquids - Measurement of relative permittivity, dielectric dissipation factor and d.c. resistivity",
@@ -1483,6 +1468,21 @@
   "pub_year": 2004,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/726301"
+ },
+ {
+  "id": "709301",
+  "name": "IEC 61221:2004",
+  "title": "Petroleum products and lubricants - Triaryl phosphate ester turbine control fluids (category ISO-L-TCD) - Specifications",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 10",
+  "committee_intl": "TC 10",
+  "determination_date": "2004-11-21",
+  "annulment_date": null,
+  "pub_year": 2004,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/709301"
  },
  {
   "id": "767501",
@@ -1560,21 +1560,6 @@
   "url": "https://elstandard.se/standard/1053001"
  },
  {
-  "id": "1080201",
-  "name": "IEC 60465:1988",
-  "title": "Specification for unused insulating mineral oils for cables with oil ducts",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 10",
-  "committee_intl": "TC 10",
-  "determination_date": "1991-04-23",
-  "annulment_date": null,
-  "pub_year": 1991,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1080201"
- },
- {
   "id": "1138201",
   "name": "IEC 60963:1988",
   "title": "Insulating liquids - Specifications for unused polybuthenes",
@@ -1603,6 +1588,21 @@
   "pub_year": 1990,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1138301"
+ },
+ {
+  "id": "1080201",
+  "name": "IEC 60465:1988",
+  "title": "Specification for unused insulating mineral oils for cables with oil ducts",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 10",
+  "committee_intl": "TC 10",
+  "determination_date": "1991-04-23",
+  "annulment_date": null,
+  "pub_year": 1991,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1080201"
  },
  {
   "id": "1138401",
@@ -1695,21 +1695,6 @@
   "url": "https://elstandard.se/standard/1649801"
  },
  {
-  "id": "1700901",
-  "name": "IEC 60599:2015 RLV",
-  "title": "Mineral oil-filled electrical equipment in service - Guide to the interpretation of dissolved and free gases analysis",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 10",
-  "committee_intl": "TC 10",
-  "determination_date": "2016-03-15",
-  "annulment_date": "2025-06-28",
-  "pub_year": 2016,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1700901"
- },
- {
   "id": "1600801",
   "name": "IEC 60599:2015",
   "title": "Mineral oil-impregnated electrical equipment in service - Guide to the interpretation of dissolved and free gases analysis",
@@ -1723,6 +1708,21 @@
   "pub_year": 2016,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1600801"
+ },
+ {
+  "id": "1700901",
+  "name": "IEC 60599:2015 RLV",
+  "title": "Mineral oil-filled electrical equipment in service - Guide to the interpretation of dissolved and free gases analysis",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 10",
+  "committee_intl": "TC 10",
+  "determination_date": "2016-03-15",
+  "annulment_date": "2025-06-28",
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1700901"
  },
  {
   "id": "1189301",
@@ -2190,21 +2190,6 @@
   "url": "https://elstandard.se/standard/256001"
  },
  {
-  "id": "1080501",
-  "name": "IEC 60867:1993",
-  "title": "Insulating liquids - Specifications for unused liquids based on synthetic aromatic hydrocarbons",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 10",
-  "committee_intl": "TC 10",
-  "determination_date": "1994-03-24",
-  "annulment_date": "2025-12-01",
-  "pub_year": 1994,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1080501"
- },
- {
   "id": "1138001",
   "name": "IEC 61197:1993",
   "title": "Insulating liquids - Linear flame propagation - Test method using a glass-fibre tape",
@@ -2220,34 +2205,19 @@
   "url": "https://elstandard.se/standard/1138001"
  },
  {
-  "id": "889101",
-  "name": "IEC 61099:1992",
-  "title": "Specification for unused synthetic organic esters for electrical purposes",
+  "id": "1080501",
+  "name": "IEC 60867:1993",
+  "title": "Insulating liquids - Specifications for unused liquids based on synthetic aromatic hydrocarbons",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 10",
   "committee_intl": "TC 10",
-  "determination_date": "1993-03-14",
-  "annulment_date": "2013-10-31",
-  "pub_year": 1993,
+  "determination_date": "1994-03-24",
+  "annulment_date": "2025-12-01",
+  "pub_year": 1994,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/889101"
- },
- {
-  "id": "844701",
-  "name": "IEC 61203:1992",
-  "title": "Synthetic organic esters for electrical purposes - Guide for maintenance of transformer esters in equipment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 10",
-  "committee_intl": "TC 10",
-  "determination_date": "1995-06-29",
-  "annulment_date": "2028-07-30",
-  "pub_year": 1995,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/844701"
+  "url": "https://elstandard.se/standard/1080501"
  },
  {
   "id": "724501",
@@ -2278,6 +2248,36 @@
   "pub_year": 1993,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1138101"
+ },
+ {
+  "id": "889101",
+  "name": "IEC 61099:1992",
+  "title": "Specification for unused synthetic organic esters for electrical purposes",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 10",
+  "committee_intl": "TC 10",
+  "determination_date": "1993-03-14",
+  "annulment_date": "2013-10-31",
+  "pub_year": 1993,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/889101"
+ },
+ {
+  "id": "844701",
+  "name": "IEC 61203:1992",
+  "title": "Synthetic organic esters for electrical purposes - Guide for maintenance of transformer esters in equipment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 10",
+  "committee_intl": "TC 10",
+  "determination_date": "1995-06-29",
+  "annulment_date": "2028-07-30",
+  "pub_year": 1995,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/844701"
  },
  {
   "id": "724701",

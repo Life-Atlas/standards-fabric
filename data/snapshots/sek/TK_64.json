@@ -1,5 +1,50 @@
 [
  {
+  "id": "4134401",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Amendment",
+  "status": "remiss",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4134401"
+ },
+ {
+  "id": "4134501",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Amendment",
+  "status": "remiss",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4134501"
+ },
+ {
+  "id": "4125301",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Amendment",
+  "status": "remiss",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4125301"
+ },
+ {
   "id": "4115901",
   "name": null,
   "title": "",
@@ -480,6 +525,21 @@
   "url": "https://elstandard.se/standard/2204101"
  },
  {
+  "id": "2241201",
+  "name": "IEC/TS 60364-8-3:2020",
+  "title": "Low-voltage electrical installations - Part 8-3: Functional aspects - Operation of prosumer’s electrical installations",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2241201"
+ },
+ {
   "id": "2216101",
   "name": "IEC/TS 61200-102:2020",
   "title": "Electrical installation guide - Part 102: Application guidelines for low-voltage direct current electrical installations not intended to be connected to a public distribution network",
@@ -495,19 +555,19 @@
   "url": "https://elstandard.se/standard/2216101"
  },
  {
-  "id": "2241201",
-  "name": "IEC/TS 60364-8-3:2020",
-  "title": "Low-voltage electrical installations - Part 8-3: Functional aspects - Operation of prosumer’s electrical installations",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
+  "id": "2151301",
+  "name": "IEC 60364-7-701:2019",
+  "title": "Low-voltage electrical installations - Part 7-701: Requirements for special installations or locations - Locations containing a bath or shower",
+  "prefix": "IEC",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 64",
   "committee_intl": "TC 64",
   "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2020,
+  "pub_year": 2019,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/2241201"
+  "url": "https://elstandard.se/standard/2151301"
  },
  {
   "id": "2068201",
@@ -540,21 +600,6 @@
   "url": "https://elstandard.se/standard/2102201"
  },
  {
-  "id": "2151301",
-  "name": "IEC 60364-7-701:2019",
-  "title": "Low-voltage electrical installations - Part 7-701: Requirements for special installations or locations - Locations containing a bath or shower",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 64",
-  "committee_intl": "TC 64",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2151301"
- },
- {
   "id": "2575701",
   "name": "IEC 60364-5-53:2019/A1:2020",
   "title": "Low-Voltage electrical installations - Part 5-53: Selection and erection of electrical equipments - Isolation, switching and control Clause 531",
@@ -583,21 +628,6 @@
   "pub_year": 2019,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3555901"
- },
- {
-  "id": "2039401",
-  "name": "IEC 60479-1:2018",
-  "title": "Effects of current on human beings and livestock - Part 1: General aspects",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 64",
-  "committee_intl": "TC 64",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2039401"
  },
  {
   "id": "2017001",
@@ -658,6 +688,21 @@
   "pub_year": 2018,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2023101"
+ },
+ {
+  "id": "2039401",
+  "name": "IEC 60479-1:2018",
+  "title": "Effects of current on human beings and livestock - Part 1: General aspects",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2039401"
  },
  {
   "id": "2033901",
@@ -795,21 +840,6 @@
   "url": "https://elstandard.se/standard/1703301"
  },
  {
-  "id": "1714601",
-  "name": "IEC 60364-5-55:2011+AMD1:2012+AMD2:2016 CSV",
-  "title": "Electrical installations of buildings - Part 5-55: Selection and erection of electrical equipment - Other equipment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 64",
-  "committee_intl": "TC 64",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2011,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1714601"
- },
- {
   "id": "1631901",
   "name": "IEC 61140:2016",
   "title": "Protection against electric shock - Common aspects for installation and equipment",
@@ -823,6 +853,21 @@
   "pub_year": 2016,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1631901"
+ },
+ {
+  "id": "1714601",
+  "name": "IEC 60364-5-55:2011+AMD1:2012+AMD2:2016 CSV",
+  "title": "Electrical installations of buildings - Part 5-55: Selection and erection of electrical equipment - Other equipment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2011,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1714601"
  },
  {
   "id": "1394201",
@@ -870,21 +915,6 @@
   "url": "https://elstandard.se/standard/1293701"
  },
  {
-  "id": "1578601",
-  "name": "IEC 60364-7-709:2007+AMD1:2012 CSV",
-  "title": "Low-voltage electrical installations - Part 7-709: Requirements for special installations or locations - Marinas and similar locations",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 64",
-  "committee_intl": "TC 64",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1578601"
- },
- {
   "id": "1099201",
   "name": "IEC 60364-5-55:2011+AMD1:2012 CSV",
   "title": "Electrical installations of buildings - Part 5-55: Selection and erection of electrical equipment - Other equipment",
@@ -898,6 +928,21 @@
   "pub_year": 2011,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1099201"
+ },
+ {
+  "id": "1578601",
+  "name": "IEC 60364-7-709:2007+AMD1:2012 CSV",
+  "title": "Low-voltage electrical installations - Part 7-709: Requirements for special installations or locations - Marinas and similar locations",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1578601"
  },
  {
   "id": "1714501",
@@ -1065,21 +1110,6 @@
   "url": "https://elstandard.se/standard/3541801"
  },
  {
-  "id": "1578301",
-  "name": "IEC 60364-7-729:2007",
-  "title": "Low-voltage electrical installations - Part 7-729: Requirements for special installations of locations - Operating or maintenance gangways",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 64",
-  "committee_intl": "TC 64",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1578301"
- },
- {
   "id": "1034801",
   "name": "IEC 60364-7-709:2007",
   "title": "Low-voltage electrical installations - Part 7-709: Requirements for special installations or locations - Marinas and similar locations",
@@ -1093,6 +1123,21 @@
   "pub_year": 2007,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1034801"
+ },
+ {
+  "id": "1578301",
+  "name": "IEC 60364-7-729:2007",
+  "title": "Low-voltage electrical installations - Part 7-729: Requirements for special installations of locations - Operating or maintenance gangways",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1578301"
  },
  {
   "id": "1020801",
@@ -1155,6 +1200,21 @@
   "url": "https://elstandard.se/standard/1580001"
  },
  {
+  "id": "1394101",
+  "name": "IEC 60364-7-753:2005",
+  "title": "Electrical installatioons of buildings - Part 7-753: Requirements for special installations or locations - Floor and ceiling heating systems",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2005,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1394101"
+ },
+ {
   "id": "1579601",
   "name": "IEC 60364-4-41:2005",
   "title": "Low-voltage electrical installations - Part 4-41: Protection for safety - Protection against electric shock",
@@ -1198,21 +1258,6 @@
   "pub_year": 2005,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1809201"
- },
- {
-  "id": "1394101",
-  "name": "IEC 60364-7-753:2005",
-  "title": "Electrical installatioons of buildings - Part 7-753: Requirements for special installations or locations - Floor and ceiling heating systems",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 64",
-  "committee_intl": "TC 64",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2005,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1394101"
  },
  {
   "id": "1580201",
@@ -1380,21 +1425,6 @@
   "url": "https://elstandard.se/standard/2036601"
  },
  {
-  "id": "1918301",
-  "name": "IEC 60364-4-44:2007+AMD1:2015+AMD2:2018 CSV",
-  "title": "Low-voltage electrical installations - Part 4-44: Protection for safety - Protection against voltage disturbances and electromagnetic disturbances",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 64",
-  "committee_intl": "TC 64",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1918301"
- },
- {
   "id": "1941401",
   "name": "IEC 60364-7-711:2018",
   "title": "Low voltage electrical installation - Part 7-711: Requirements for special installations or locations - Exhibitions, shows and stands",
@@ -1423,6 +1453,21 @@
   "pub_year": 2018,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1941501"
+ },
+ {
+  "id": "1918301",
+  "name": "IEC 60364-4-44:2007+AMD1:2015+AMD2:2018 CSV",
+  "title": "Low-voltage electrical installations - Part 4-44: Protection for safety - Protection against voltage disturbances and electromagnetic disturbances",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1918301"
  },
  {
   "id": "2020001",
@@ -1695,21 +1740,6 @@
   "url": "https://elstandard.se/standard/390401"
  },
  {
-  "id": "114701",
-  "name": "IEC 60364-7-717:2009",
-  "title": "Low-voltage electrical installations - Part 7-717: Requirements for special installations or locations - Mobile or transportable units",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 64",
-  "committee_intl": "TC 64",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2009,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/114701"
- },
- {
   "id": "103601",
   "name": "IEC 60364-5-56:2009",
   "title": "Low voltage electrical installations - Part 5-56: Selection and erection of electrical equipment - Safety services",
@@ -1723,6 +1753,21 @@
   "pub_year": 2009,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/103601"
+ },
+ {
+  "id": "114701",
+  "name": "IEC 60364-7-717:2009",
+  "title": "Low-voltage electrical installations - Part 7-717: Requirements for special installations or locations - Mobile or transportable units",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 64",
+  "committee_intl": "TC 64",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2009,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/114701"
  },
  {
   "id": "1580601",

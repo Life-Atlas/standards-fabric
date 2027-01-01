@@ -870,21 +870,6 @@
   "url": "https://elstandard.se/standard/728701"
  },
  {
-  "id": "3658501",
-  "name": "IEC 60300-3-10:2025",
-  "title": "Dependability management - Part 3-10: Application guide - Maintainability and maintenance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 56",
-  "committee_intl": "TC 56",
-  "determination_date": "2026-05-12",
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3658501"
- },
- {
   "id": "3651801",
   "name": "IEC 62508:2025",
   "title": "Guidance on human aspects of dependability",
@@ -930,6 +915,21 @@
   "url": "https://elstandard.se/standard/3652901"
  },
  {
+  "id": "3658501",
+  "name": "IEC 60300-3-10:2025",
+  "title": "Dependability management - Part 3-10: Application guide - Maintainability and maintenance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 56",
+  "committee_intl": "TC 56",
+  "determination_date": "2026-05-12",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3658501"
+ },
+ {
   "id": "3649601",
   "name": "IEC/TR 63162:2025",
   "title": "Electric components - Reliability - Failure rates at reference conditions",
@@ -943,36 +943,6 @@
   "pub_year": 2025,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3649601"
- },
- {
-  "id": "3544201",
-  "name": "IEC 62309:2024",
-  "title": "Dependability of products containing reused parts - Requirements for functionality and tests",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 56",
-  "committee_intl": "TC 56",
-  "determination_date": "2025-10-21",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3544201"
- },
- {
-  "id": "3295101",
-  "name": "IEC 60300-3-14:2024",
-  "title": "Dependability management – Part 3-14: Application guide – Supportability and support",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 56",
-  "committee_intl": "TC 56",
-  "determination_date": "2025-05-06",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3295101"
  },
  {
   "id": "3275801",
@@ -990,19 +960,34 @@
   "url": "https://elstandard.se/standard/3275801"
  },
  {
-  "id": "2978701",
-  "name": "IEC 61124:2023",
-  "title": "Reliability testing - Compliance tests for constant failure rate and constant failure intensity",
+  "id": "3295101",
+  "name": "IEC 60300-3-14:2024",
+  "title": "Dependability management – Part 3-14: Application guide – Supportability and support",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 56",
   "committee_intl": "TC 56",
-  "determination_date": "2023-12-12",
+  "determination_date": "2025-05-06",
   "annulment_date": null,
-  "pub_year": 2023,
+  "pub_year": 2025,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/2978701"
+  "url": "https://elstandard.se/standard/3295101"
+ },
+ {
+  "id": "3544201",
+  "name": "IEC 62309:2024",
+  "title": "Dependability of products containing reused parts - Requirements for functionality and tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 56",
+  "committee_intl": "TC 56",
+  "determination_date": "2025-10-21",
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3544201"
  },
  {
   "id": "3075501",
@@ -1033,6 +1018,21 @@
   "pub_year": 2024,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3075601"
+ },
+ {
+  "id": "2978701",
+  "name": "IEC 61124:2023",
+  "title": "Reliability testing - Compliance tests for constant failure rate and constant failure intensity",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 56",
+  "committee_intl": "TC 56",
+  "determination_date": "2023-12-12",
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2978701"
  },
  {
   "id": "2861401",
@@ -1230,21 +1230,6 @@
   "url": "https://elstandard.se/standard/3762501"
  },
  {
-  "id": "1655501",
-  "name": "IEC 61882:2016",
-  "title": "Hazard and operability studies (HAZOP studies) - Application guide",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 56",
-  "committee_intl": "TC 56",
-  "determination_date": "2016-10-11",
-  "annulment_date": null,
-  "pub_year": 2016,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1655501"
- },
- {
   "id": "1704001",
   "name": "IEC 61882:2016 RLV",
   "title": "Hazard and operability studies (HAZOP studies) - Application guide",
@@ -1258,6 +1243,21 @@
   "pub_year": 2016,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1704001"
+ },
+ {
+  "id": "1655501",
+  "name": "IEC 61882:2016",
+  "title": "Hazard and operability studies (HAZOP studies) - Application guide",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 56",
+  "committee_intl": "TC 56",
+  "determination_date": "2016-10-11",
+  "annulment_date": null,
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1655501"
  },
  {
   "id": "1715601",
@@ -1380,21 +1380,6 @@
   "url": "https://elstandard.se/standard/1284001"
  },
  {
-  "id": "1070901",
-  "name": "IEC 62628:2012",
-  "title": "Guidance on software aspects of dependability",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 56",
-  "committee_intl": "TC 56",
-  "determination_date": "2013-01-21",
-  "annulment_date": null,
-  "pub_year": 2013,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1070901"
- },
- {
   "id": "1100901",
   "name": "IEC 62551:2012",
   "title": "Analysis techniques for dependability - Petri net techniques",
@@ -1408,6 +1393,21 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1100901"
+ },
+ {
+  "id": "1070901",
+  "name": "IEC 62628:2012",
+  "title": "Guidance on software aspects of dependability",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 56",
+  "committee_intl": "TC 56",
+  "determination_date": "2013-01-21",
+  "annulment_date": null,
+  "pub_year": 2013,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1070901"
  },
  {
   "id": "922801",
@@ -1605,21 +1605,6 @@
   "url": "https://elstandard.se/standard/585701"
  },
  {
-  "id": "488401",
-  "name": "IEC 62308:2006",
-  "title": "Equipment reliability - Reliability assessment methods",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 56",
-  "committee_intl": "TC 56",
-  "determination_date": "2008-03-24",
-  "annulment_date": null,
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/488401"
- },
- {
   "id": "606901",
   "name": "IEC 60706-2:2006",
   "title": "Maintainability of equipment - Part 2: Maintainability requirements and studies during the design and development phase",
@@ -1633,6 +1618,21 @@
   "pub_year": 2006,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/606901"
+ },
+ {
+  "id": "488401",
+  "name": "IEC 62308:2006",
+  "title": "Equipment reliability - Reliability assessment methods",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 56",
+  "committee_intl": "TC 56",
+  "determination_date": "2008-03-24",
+  "annulment_date": null,
+  "pub_year": 2008,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/488401"
  },
  {
   "id": "585501",
@@ -1785,21 +1785,6 @@
   "url": "https://elstandard.se/standard/1401801"
  },
  {
-  "id": "1283801",
-  "name": "IEC 62506:2013",
-  "title": "Methods for product accelerated testing",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 56",
-  "committee_intl": "TC 56",
-  "determination_date": "2014-04-15",
-  "annulment_date": "2026-12-11",
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1283801"
- },
- {
   "id": "1340501",
   "name": "IEC 62198:2013",
   "title": "Managing risk in projects - Application guidelines",
@@ -1813,6 +1798,21 @@
   "pub_year": 2014,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1340501"
+ },
+ {
+  "id": "1283801",
+  "name": "IEC 62506:2013",
+  "title": "Methods for product accelerated testing",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 56",
+  "committee_intl": "TC 56",
+  "determination_date": "2014-04-15",
+  "annulment_date": "2026-12-11",
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1283801"
  },
  {
   "id": "1095401",
@@ -2160,21 +2160,6 @@
   "url": "https://elstandard.se/standard/726801"
  },
  {
-  "id": "702201",
-  "name": "IEC 60300-3-3:2004",
-  "title": "Dependability management - Part 3-3: Application guide - Life cycle costing",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 56",
-  "committee_intl": "TC 56",
-  "determination_date": "2004-12-19",
-  "annulment_date": "2020-03-02",
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/702201"
- },
- {
   "id": "460701",
   "name": "IEC 62309:2004",
   "title": "Dependability of products containing reused parts - Requirements for functionality and tests",
@@ -2203,6 +2188,21 @@
   "pub_year": 2008,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/284801"
+ },
+ {
+  "id": "702201",
+  "name": "IEC 60300-3-3:2004",
+  "title": "Dependability management - Part 3-3: Application guide - Life cycle costing",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 56",
+  "committee_intl": "TC 56",
+  "determination_date": "2004-12-19",
+  "annulment_date": "2020-03-02",
+  "pub_year": 2004,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/702201"
  },
  {
   "id": "726701",

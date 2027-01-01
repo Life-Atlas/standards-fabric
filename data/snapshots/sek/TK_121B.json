@@ -600,66 +600,6 @@
   "url": "https://elstandard.se/standard/3543501"
  },
  {
-  "id": "3000601",
-  "name": "IEC 61439-5:2023 RLV",
-  "title": "Low-voltage switchgear and controlgear assemblies - Part 5: Assemblies for power distribution in public networks",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 121/SC 121B",
-  "determination_date": "2024-04-23",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3000601"
- },
- {
-  "id": "3000901",
-  "name": "IEC 61439-5:2023",
-  "title": "Low-voltage switchgear and controlgear assemblies - Part 5: Assemblies for power distribution in public networks",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 121/SC 121B",
-  "determination_date": "2024-04-23",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3000901"
- },
- {
-  "id": "3008701",
-  "name": "IEC 62208:2023",
-  "title": "Empty enclosures for low-voltage switchgear and controlgear assemblies - General requirements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 121/SC 121B",
-  "determination_date": "2024-04-23",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3008701"
- },
- {
-  "id": "3008801",
-  "name": "IEC 62208:2023 CMV",
-  "title": "Empty enclosures for low-voltage switchgear and controlgear assemblies - General requirements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 121/SC 121B",
-  "determination_date": "2024-04-23",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3008801"
- },
- {
   "id": "3069901",
   "name": "IEC 61439-4:2023",
   "title": "Low-voltage switchgear and controlgear assemblies - Part 4: Particular requirements for assemblies for construction sites (ACS)",
@@ -720,6 +660,66 @@
   "url": "https://elstandard.se/standard/3070201"
  },
  {
+  "id": "3000601",
+  "name": "IEC 61439-5:2023 RLV",
+  "title": "Low-voltage switchgear and controlgear assemblies - Part 5: Assemblies for power distribution in public networks",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 121/SC 121B",
+  "determination_date": "2024-04-23",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3000601"
+ },
+ {
+  "id": "3000901",
+  "name": "IEC 61439-5:2023",
+  "title": "Low-voltage switchgear and controlgear assemblies - Part 5: Assemblies for power distribution in public networks",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 121/SC 121B",
+  "determination_date": "2024-04-23",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3000901"
+ },
+ {
+  "id": "3008701",
+  "name": "IEC 62208:2023",
+  "title": "Empty enclosures for low-voltage switchgear and controlgear assemblies - General requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 121/SC 121B",
+  "determination_date": "2024-04-23",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3008701"
+ },
+ {
+  "id": "3008801",
+  "name": "IEC 62208:2023 CMV",
+  "title": "Empty enclosures for low-voltage switchgear and controlgear assemblies - General requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 121/SC 121B",
+  "determination_date": "2024-04-23",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3008801"
+ },
+ {
   "id": "3583501",
   "name": "IEC 61439-5:2023/C1:2025",
   "title": "Low-voltage switchgear and controlgear assemblies - Part 5: Assemblies for power distribution in public networks",
@@ -765,6 +765,21 @@
   "url": "https://elstandard.se/standard/2909401"
  },
  {
+  "id": "2912401",
+  "name": "IEC/TR 61439-0:2022",
+  "title": "Low-voltage switchgear and controlgear assemblies - Part 0: Guidance to specifying assemblies",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 121/SC 121B",
+  "determination_date": "2022-10-18",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2912401"
+ },
+ {
   "id": "2931301",
   "name": "IEC/TR 60890:2022",
   "title": "A method of temperature-rise verification of low-voltage switchgear and controlgear assemblies by calculation",
@@ -795,19 +810,19 @@
   "url": "https://elstandard.se/standard/2931401"
  },
  {
-  "id": "2912401",
-  "name": "IEC/TR 61439-0:2022",
-  "title": "Low-voltage switchgear and controlgear assemblies - Part 0: Guidance to specifying assemblies",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
+  "id": "2266801",
+  "name": "IEC 61439-2:2020",
+  "title": "Low-voltage switchgear and controlgear assemblies - Part 2: Power switchgear and controlgear assemblies",
+  "prefix": "IEC",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 121B",
   "committee_intl": "TC 121/SC 121B",
-  "determination_date": "2022-10-18",
+  "determination_date": "2021-06-15",
   "annulment_date": null,
-  "pub_year": 2022,
+  "pub_year": 2021,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/2912401"
+  "url": "https://elstandard.se/standard/2266801"
  },
  {
   "id": "2230201",
@@ -838,21 +853,6 @@
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2230301"
- },
- {
-  "id": "2266801",
-  "name": "IEC 61439-2:2020",
-  "title": "Low-voltage switchgear and controlgear assemblies - Part 2: Power switchgear and controlgear assemblies",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 121/SC 121B",
-  "determination_date": "2021-06-15",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2266801"
  },
  {
   "id": "2818901",
@@ -887,7 +887,7 @@
  {
   "id": "3771801",
   "name": "IEC 62683-1:2026",
-  "title": "Low-voltage switchgear and controlgear - Product data and properties for information exchange - Part 1: Catalogue data",
+  "title": "Switchgear, controlgear and their assemblies for low-voltage - Product data and properties for information exchange - Part 1: Catalogue data",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -895,14 +895,14 @@
   "committee_intl": "TC 121",
   "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2026,
+  "pub_year": 2027,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3771801"
  },
  {
   "id": "3771901",
   "name": "IEC 62683-1:2026 RLV",
-  "title": "Low-voltage switchgear and controlgear - Product data and properties for information exchange - Part 1: Catalogue data",
+  "title": "Switchgear, controlgear and their assemblies for low-voltage - Product data and properties for information exchange - Part 1: Catalogue data",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -910,7 +910,7 @@
   "committee_intl": "TC 121",
   "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2026,
+  "pub_year": 2027,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3771901"
  },
@@ -945,21 +945,6 @@
   "url": "https://elstandard.se/standard/3677801"
  },
  {
-  "id": "3339101",
-  "name": "IEC 62683-2-3:2024",
-  "title": "Product data and properties for information exchange - Engineering data - Part 2-3: Functional safety and reliability",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 121",
-  "determination_date": "2025-09-23",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3339101"
- },
- {
   "id": "3122401",
   "name": "IEC 63404:2024",
   "title": "Switchgear and controlgear and their assemblies for low voltage – Integration of radiocommunication device above 380 MHz into an equipment",
@@ -973,6 +958,21 @@
   "pub_year": 2025,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3122401"
+ },
+ {
+  "id": "3339101",
+  "name": "IEC 62683-2-3:2024",
+  "title": "Product data and properties for information exchange - Engineering data - Part 2-3: Functional safety and reliability",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 121",
+  "determination_date": "2025-09-23",
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3339101"
  },
  {
   "id": "3291001",
@@ -1275,21 +1275,6 @@
   "url": "https://elstandard.se/standard/1013201"
  },
  {
-  "id": "1022301",
-  "name": "IEC 61439-3:2012",
-  "title": "Low-voltage switchgear and controlgear assemblies - Part 3: Distribution boards intended to be operated by ordinary persons (DBO)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121B",
-  "committee_intl": "TC 17/SC 17D",
-  "determination_date": "2012-09-11",
-  "annulment_date": "2027-11-29",
-  "pub_year": 2012,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1022301"
- },
- {
   "id": "1112001",
   "name": "IEC 61439-4:2012",
   "title": "Low-voltage switchgear and controlgear assemblies - Part 4: Particular requirements for assemblies for construction sites (ACS)",
@@ -1303,6 +1288,21 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1112001"
+ },
+ {
+  "id": "1022301",
+  "name": "IEC 61439-3:2012",
+  "title": "Low-voltage switchgear and controlgear assemblies - Part 3: Distribution boards intended to be operated by ordinary persons (DBO)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121B",
+  "committee_intl": "TC 17/SC 17D",
+  "determination_date": "2012-09-11",
+  "annulment_date": "2027-11-29",
+  "pub_year": 2012,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1022301"
  },
  {
   "id": "2075301",

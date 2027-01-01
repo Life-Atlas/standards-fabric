@@ -1260,21 +1260,6 @@
   "url": "https://elstandard.se/standard/104001"
  },
  {
-  "id": "3806201",
-  "name": "IEC 63580:2026",
-  "title": "Measuring equipment for electrical and electromagnetic quantities - Environmental aspects",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3806201"
- },
- {
   "id": "3768701",
   "name": "IEC 62792:2026",
   "title": "Measurement method for the output of electroshock weapons",
@@ -1303,6 +1288,21 @@
   "pub_year": 2026,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3768801"
+ },
+ {
+  "id": "3806201",
+  "name": "IEC 63580:2026",
+  "title": "Measuring equipment for electrical and electromagnetic quantities - Environmental aspects",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3806201"
  },
  {
   "id": "3644901",
@@ -1440,6 +1440,36 @@
   "url": "https://elstandard.se/standard/3315001"
  },
  {
+  "id": "3092701",
+  "name": "IEC 61557-9:2023",
+  "title": "Electrical safety in low voltage distribution systems up to 1 000 V AC and 1 500 V DC - Equipment for testing, measuring or monitoring of protective measures - Part 9: Equipment for insulation fault location in IT systems",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "2025-07-01",
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3092701"
+ },
+ {
+  "id": "3092801",
+  "name": "IEC 61557-9:2023 CMV",
+  "title": "Electrical safety in low voltage distribution systems up to 1 000 V AC and 1 500 V DC - Equipment for testing, measuring or monitoring of protective measures - Part 9: Equipment for insulation fault location in IT systems",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "2025-07-01",
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3092801"
+ },
+ {
   "id": "3032301",
   "name": "IEC 61557-13:2023",
   "title": "Electrical safety in low voltage distribution systems up to 1000 V a.c. and 1500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 13: Hand-held and hand-manipulated current clamps and sensors for measurement of leakage currents in electrical distribution systems",
@@ -1498,36 +1528,6 @@
   "pub_year": 2019,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3032701"
- },
- {
-  "id": "3092701",
-  "name": "IEC 61557-9:2023",
-  "title": "Electrical safety in low voltage distribution systems up to 1 000 V AC and 1 500 V DC - Equipment for testing, measuring or monitoring of protective measures - Part 9: Equipment for insulation fault location in IT systems",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "2025-07-01",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3092701"
- },
- {
-  "id": "3092801",
-  "name": "IEC 61557-9:2023 CMV",
-  "title": "Electrical safety in low voltage distribution systems up to 1 000 V AC and 1 500 V DC - Equipment for testing, measuring or monitoring of protective measures - Part 9: Equipment for insulation fault location in IT systems",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "2025-07-01",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3092801"
  },
  {
   "id": "3087101",
@@ -1590,21 +1590,6 @@
   "url": "https://elstandard.se/standard/2951101"
  },
  {
-  "id": "2747301",
-  "name": "IEC 61557-12:2018+AMD1:2021 CSV",
-  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 12: Power metering and monitoring devices (PMD)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2747301"
- },
- {
   "id": "2781101",
   "name": "IEC 62586-2:2017+AMD1:2021 CSV",
   "title": "Power quality measurement in power supply systems - Part 2: Functional tests and uncertainty requirements",
@@ -1618,6 +1603,21 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2781101"
+ },
+ {
+  "id": "2747301",
+  "name": "IEC 61557-12:2018+AMD1:2021 CSV",
+  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 12: Power metering and monitoring devices (PMD)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2747301"
  },
  {
   "id": "2608901",
@@ -1935,6 +1935,36 @@
   "url": "https://elstandard.se/standard/2147501"
  },
  {
+  "id": "2021501",
+  "name": "IEC 61557-12:2018",
+  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 12: Power metering and monitoring devices (PMD)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "2022-02-15",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2021501"
+ },
+ {
+  "id": "2021601",
+  "name": "IEC 61557-12:2018 RLV",
+  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 12: Power metering and monitoring devices (PMD)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "2022-02-15",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2021601"
+ },
+ {
   "id": "2003401",
   "name": "IEC 60051-2:2018",
   "title": "Direct acting indicating analogue electrical measuring instruments and their accessories - Part 2: Special requirements for ammeters and voltmeters",
@@ -1980,36 +2010,6 @@
   "url": "https://elstandard.se/standard/2003601"
  },
  {
-  "id": "2021501",
-  "name": "IEC 61557-12:2018",
-  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 12: Power metering and monitoring devices (PMD)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "2022-02-15",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2021501"
- },
- {
-  "id": "2021601",
-  "name": "IEC 61557-12:2018 RLV",
-  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 12: Power metering and monitoring devices (PMD)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "2022-02-15",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2021601"
- },
- {
   "id": "2747201",
   "name": "IEC 61557-12:2018/A1:2021",
   "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 12: Power metering and monitoring devices (PMD)",
@@ -2023,6 +2023,21 @@
   "pub_year": 2022,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2747201"
+ },
+ {
+  "id": "1801601",
+  "name": "IEC 62586-2:2017",
+  "title": "Power quality measurement in power supply systems - Part 2: Functional tests and uncertainty requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "2018-01-23",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1801601"
  },
  {
   "id": "1837801",
@@ -2115,21 +2130,6 @@
   "url": "https://elstandard.se/standard/1911901"
  },
  {
-  "id": "1801601",
-  "name": "IEC 62586-2:2017",
-  "title": "Power quality measurement in power supply systems - Part 2: Functional tests and uncertainty requirements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "2018-01-23",
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1801601"
- },
- {
   "id": "2781001",
   "name": "IEC 62586-2:2017/A1:2021",
   "title": "Power quality measurement in power supply systems - Part 2: Functional tests and uncertainty requirements",
@@ -2175,21 +2175,6 @@
   "url": "https://elstandard.se/standard/1642201"
  },
  {
-  "id": "1497301",
-  "name": "IEC 61557-8:2014",
-  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 8: Insulation monitoring devices for IT systems",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "2015-05-12",
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1497301"
- },
- {
   "id": "1354301",
   "name": "IEC 61557-15:2014",
   "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 15: Functional safety requirements for insulation monitoring devices in IT systems and equipment for insulation fault location in IT systems",
@@ -2203,6 +2188,21 @@
   "pub_year": 2014,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1354301"
+ },
+ {
+  "id": "1497301",
+  "name": "IEC 61557-8:2014",
+  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 8: Insulation monitoring devices for IT systems",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "2015-05-12",
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1497301"
  },
  {
   "id": "1683201",
@@ -2355,21 +2355,6 @@
   "url": "https://elstandard.se/standard/1135901"
  },
  {
-  "id": "1231301",
-  "name": "IEC 61028:1990/A2:1997",
-  "title": "Electrical measuring instruments - X-Y recorders",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "publicerad",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "1998-06-25",
-  "annulment_date": null,
-  "pub_year": 1993,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1231301"
- },
- {
   "id": "1135801",
   "name": "IEC 61028:1990/A1:1995",
   "title": "Electrical measuring instruments - X-Y recorders",
@@ -2385,6 +2370,21 @@
   "url": "https://elstandard.se/standard/1135801"
  },
  {
+  "id": "1231301",
+  "name": "IEC 61028:1990/A2:1997",
+  "title": "Electrical measuring instruments - X-Y recorders",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "publicerad",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "1998-06-25",
+  "annulment_date": null,
+  "pub_year": 1993,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1231301"
+ },
+ {
   "id": "1265701",
   "name": "IEC 60469-2:1987",
   "title": "Pulse techniques and apparatus - Pulse measurement and analysis, general considerations",
@@ -2398,6 +2398,21 @@
   "pub_year": 1987,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1265701"
+ },
+ {
+  "id": "1200501",
+  "name": "IEC 60618:1978",
+  "title": "Inductive voltage dividers",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "1998-06-25",
+  "annulment_date": null,
+  "pub_year": 1998,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1200501"
  },
  {
   "id": "3028801",
@@ -2428,21 +2443,6 @@
   "pub_year": 1981,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3029001"
- },
- {
-  "id": "1200501",
-  "name": "IEC 60618:1978",
-  "title": "Inductive voltage dividers",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "1998-06-25",
-  "annulment_date": null,
-  "pub_year": 1998,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1200501"
  },
  {
   "id": "1200701",
@@ -2745,21 +2745,6 @@
   "url": "https://elstandard.se/standard/1497501"
  },
  {
-  "id": "1687401",
-  "name": "IEC 61557-9:2014/C1:2016",
-  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 9: Equipment for insulation fault location in IT systems",
-  "prefix": "IEC",
-  "doc_type": "Corrigendum",
-  "status": "upphavd",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1687401"
- },
- {
   "id": "1779701",
   "name": "IEC 61557-9:2014/C2:2017",
   "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 9: Equipment for insulation fault location in IT systems",
@@ -2775,34 +2760,19 @@
   "url": "https://elstandard.se/standard/1779701"
  },
  {
-  "id": "1263401",
-  "name": "IEC 61557-14:2013",
-  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 14: Equipment for testing the safety of electrical equipment of machinery",
+  "id": "1687401",
+  "name": "IEC 61557-9:2014/C1:2016",
+  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 9: Equipment for insulation fault location in IT systems",
   "prefix": "IEC",
-  "doc_type": "Standard",
+  "doc_type": "Corrigendum",
   "status": "upphavd",
   "committee_sek": "TK 85",
   "committee_intl": "TC 85",
-  "determination_date": "2013-09-10",
-  "annulment_date": "2027-12-30",
-  "pub_year": 2013,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1263401"
- },
- {
-  "id": "1273001",
-  "name": "IEC 61557-10:2013",
-  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 10: Combined measuring equipment for testing, measuring or monitoring of protective measures",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "2013-09-10",
-  "annulment_date": "2027-12-30",
-  "pub_year": 2013,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1273001"
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1687401"
  },
  {
   "id": "1344201",
@@ -2833,6 +2803,36 @@
   "pub_year": 2014,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1344301"
+ },
+ {
+  "id": "1263401",
+  "name": "IEC 61557-14:2013",
+  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 14: Equipment for testing the safety of electrical equipment of machinery",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "2013-09-10",
+  "annulment_date": "2027-12-30",
+  "pub_year": 2013,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1263401"
+ },
+ {
+  "id": "1273001",
+  "name": "IEC 61557-10:2013",
+  "title": "Electrical safety in low voltage distribution systems up to 1 000 V a.c. and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 10: Combined measuring equipment for testing, measuring or monitoring of protective measures",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "2013-09-10",
+  "annulment_date": "2027-12-30",
+  "pub_year": 2013,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1273001"
  },
  {
   "id": "1102101",
@@ -3045,6 +3045,36 @@
   "url": "https://elstandard.se/standard/251401"
  },
  {
+  "id": "306201",
+  "name": "IEC 61557-12:2007",
+  "title": "Electrical safety in low voltage distribution systems up to 1000 V a.c. and 1500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 12: Performance measuring and monitoring devices (PMD)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "2009-02-22",
+  "annulment_date": "2026-11-09",
+  "pub_year": 2009,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/306201"
+ },
+ {
+  "id": "513601",
+  "name": "IEC 61557-6:2007",
+  "title": "Electrical safety in low voltage distribution systems up to 1000 V a.c. and 1500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 6: Effectiveness of residual current devices (RCD) in TT, TN and IT systems",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 85",
+  "committee_intl": "TC 85",
+  "determination_date": "2007-12-16",
+  "annulment_date": "2024-11-09",
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/513601"
+ },
+ {
   "id": "525101",
   "name": "IEC 61557-8:2007",
   "title": "Electrical safety in low voltage distribution systems up to 1000 V a.c. and 1500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 8: Insulation monitoring devices for IT systems",
@@ -3148,36 +3178,6 @@
   "pub_year": 2007,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/251301"
- },
- {
-  "id": "306201",
-  "name": "IEC 61557-12:2007",
-  "title": "Electrical safety in low voltage distribution systems up to 1000 V a.c. and 1500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 12: Performance measuring and monitoring devices (PMD)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "2009-02-22",
-  "annulment_date": "2026-11-09",
-  "pub_year": 2009,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/306201"
- },
- {
-  "id": "513601",
-  "name": "IEC 61557-6:2007",
-  "title": "Electrical safety in low voltage distribution systems up to 1000 V a.c. and 1500 V d.c. - Equipment for testing, measuring or monitoring of protective measures - Part 6: Effectiveness of residual current devices (RCD) in TT, TN and IT systems",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 85",
-  "committee_intl": "TC 85",
-  "determination_date": "2007-12-16",
-  "annulment_date": "2024-11-09",
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/513601"
  },
  {
   "id": "828201",

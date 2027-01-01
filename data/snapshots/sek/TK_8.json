@@ -1,20 +1,5 @@
 [
  {
-  "id": "4101001",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "remiss",
-  "committee_sek": "TK 8",
-  "committee_intl": null,
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4101001"
- },
- {
   "id": "3563201",
   "name": "SEK TR 63282, utg 1:2025",
   "title": "LVDC systems - Assessment of standard voltages and power quality requirements",
@@ -510,21 +495,6 @@
   "url": "https://elstandard.se/standard/3714201"
  },
  {
-  "id": "3271601",
-  "name": "IEC TS 63222-3:2024",
-  "title": "Power quality management – Part 3: User characteristics modelling",
-  "prefix": "IEC TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 8",
-  "committee_intl": "TC 8",
-  "determination_date": "2024-12-17",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3271601"
- },
- {
   "id": "3293501",
   "name": "IEC TR 63282:2024",
   "title": "LVDC systems - Assessment of standard voltages and power quality requirements",
@@ -538,6 +508,21 @@
   "pub_year": 2025,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3293501"
+ },
+ {
+  "id": "3271601",
+  "name": "IEC TS 63222-3:2024",
+  "title": "Power quality management – Part 3: User characteristics modelling",
+  "prefix": "IEC TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 8",
+  "committee_intl": "TC 8",
+  "determination_date": "2024-12-17",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3271601"
  },
  {
   "id": "3034201",
@@ -555,9 +540,9 @@
   "url": "https://elstandard.se/standard/3034201"
  },
  {
-  "id": "3019701",
-  "name": "IEC/TS 62786-41:2023",
-  "title": "Distributed energy resources connection with the grid - Part 41: Requirements for frequency measurement used to control DER and loads",
+  "id": "3086601",
+  "name": "IEC/TS 62786-1:2023",
+  "title": "Distributed energy resources connection with the grid - Part 1: General requirements",
   "prefix": "IEC/TS",
   "doc_type": "TS",
   "status": "publicerad",
@@ -567,7 +552,22 @@
   "annulment_date": null,
   "pub_year": 2023,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/3019701"
+  "url": "https://elstandard.se/standard/3086601"
+ },
+ {
+  "id": "3086701",
+  "name": "IEC/TS 62786-3:2023",
+  "title": "Distributed energy resources connection with the grid - Part 3: Additional requirements for stationary battery energy storage system",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 8",
+  "committee_intl": "TC 8",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3086701"
  },
  {
   "id": "3041201",
@@ -630,9 +630,9 @@
   "url": "https://elstandard.se/standard/3076401"
  },
  {
-  "id": "3086601",
-  "name": "IEC/TS 62786-1:2023",
-  "title": "Distributed energy resources connection with the grid - Part 1: General requirements",
+  "id": "3019701",
+  "name": "IEC/TS 62786-41:2023",
+  "title": "Distributed energy resources connection with the grid - Part 41: Requirements for frequency measurement used to control DER and loads",
   "prefix": "IEC/TS",
   "doc_type": "TS",
   "status": "publicerad",
@@ -642,22 +642,7 @@
   "annulment_date": null,
   "pub_year": 2023,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/3086601"
- },
- {
-  "id": "3086701",
-  "name": "IEC/TS 62786-3:2023",
-  "title": "Distributed energy resources connection with the grid - Part 3: Additional requirements for stationary battery energy storage system",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 8",
-  "committee_intl": "TC 8",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3086701"
+  "url": "https://elstandard.se/standard/3019701"
  },
  {
   "id": "2828501",
@@ -1035,6 +1020,21 @@
   "url": "https://elstandard.se/standard/3104801"
  },
  {
+  "id": "3093401",
+  "name": "IEC/TR 63401-3:2023",
+  "title": "Dynamic characteristics of inverter-based resources in bulk power systems - Part 3: Fast frequency response and frequency ride-through from inverter-based resources during severe frequency disturbances",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK 8",
+  "committee_intl": "TC 8/SC 8A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3093401"
+ },
+ {
   "id": "2990601",
   "name": "IEC/TR 63410:2023",
   "title": "Decentralized electrical energy systems roadmap",
@@ -1063,51 +1063,6 @@
   "pub_year": 2023,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2996501"
- },
- {
-  "id": "3093401",
-  "name": "IEC/TR 63401-3:2023",
-  "title": "Dynamic characteristics of inverter-based resources in bulk power systems - Part 3: Fast frequency response and frequency ride-through from inverter-based resources during severe frequency disturbances",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 8",
-  "committee_intl": "TC 8/SC 8A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3093401"
- },
- {
-  "id": "2989601",
-  "name": "IEC/TS 63384-1:2023",
-  "title": "Power System Stability Control &ndash; Part 1: Guideline for framework design of power system stability control",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 8",
-  "committee_intl": "TC 8/SC 8C",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2989601"
- },
- {
-  "id": "3025701",
-  "name": "IEC/TS 62898-3-3:2023",
-  "title": "Microgrids - Part 3-3: Technical requirements - Self-regulation of dispatchable loads",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 8",
-  "committee_intl": "TC 8/SC 8B",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3025701"
  },
  {
   "id": "3033101",
@@ -1153,6 +1108,36 @@
   "pub_year": 2023,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3072401"
+ },
+ {
+  "id": "2989601",
+  "name": "IEC/TS 63384-1:2023",
+  "title": "Power System Stability Control &ndash; Part 1: Guideline for framework design of power system stability control",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 8",
+  "committee_intl": "TC 8/SC 8C",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2989601"
+ },
+ {
+  "id": "3025701",
+  "name": "IEC/TS 62898-3-3:2023",
+  "title": "Microgrids - Part 3-3: Technical requirements - Self-regulation of dispatchable loads",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "publicerad",
+  "committee_sek": "TK 8",
+  "committee_intl": "TC 8/SC 8B",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3025701"
  },
  {
   "id": "2951201",

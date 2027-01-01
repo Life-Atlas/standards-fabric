@@ -625,7 +625,7 @@
   "committee_intl": "TC 89",
   "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2026,
+  "pub_year": 2027,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3780901"
  },
@@ -640,9 +640,39 @@
   "committee_intl": "TC 89",
   "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2026,
+  "pub_year": 2027,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3781001"
+ },
+ {
+  "id": "3858501",
+  "name": "IEC 60695-11-2:2026",
+  "title": "Fire hazard testing - Part 11-2: Test flames - 1 kW nominal pre-mixed flame - Apparatus, confirmatory test arrangement and guidance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3858501"
+ },
+ {
+  "id": "3858601",
+  "name": "IEC 60695-11-2:2026 RLV",
+  "title": "Fire hazard testing - Part 11-2: Test flames - 1 kW nominal pre-mixed flame - Apparatus, confirmatory test arrangement and guidance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3858601"
  },
  {
   "id": "3825701",
@@ -701,38 +731,8 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2026,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3833701"
- },
- {
-  "id": "3858501",
-  "name": "IEC 60695-11-2:2026",
-  "title": "Fire hazard testing - Part 11-2: Test flames - 1 kW nominal pre-mixed flame - Apparatus, confirmatory test arrangement and guidance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3858501"
- },
- {
-  "id": "3858601",
-  "name": "IEC 60695-11-2:2026 RLV",
-  "title": "Fire hazard testing - Part 11-2: Test flames - 1 kW nominal pre-mixed flame - Apparatus, confirmatory test arrangement and guidance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3858601"
  },
  {
   "id": "3765901",
@@ -838,6 +838,111 @@
   "pub_year": 2023,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3016801"
+ },
+ {
+  "id": "2791401",
+  "name": "IEC 60695-2-12:2021",
+  "title": "Fire hazard testing - Part 2-12: Glowing/hot-wire based test methods - Glow-wire flammability index (GWFI) test method for materials",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2022-01-25",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2791401"
+ },
+ {
+  "id": "2791501",
+  "name": "IEC 60695-2-12:2021 RLV",
+  "title": "Fire hazard testing - Part 2-12: Glowing/hot-wire based test methods - Glow-wire flammability index (GWFI) test method for materials",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2022-01-25",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2791501"
+ },
+ {
+  "id": "2801801",
+  "name": "IEC 60695-2-11:2021",
+  "title": "Fire hazard testing - Part 2-11: Glowing/hot-wire based test methods - Glow-wire flammability test method for end-products (GWEPT)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2022-01-25",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2801801"
+ },
+ {
+  "id": "2801901",
+  "name": "IEC 60695-2-11:2021 RLV",
+  "title": "Fire hazard testing - Part 2-11: Glowing/hot-wire based test methods - Glow-wire flammability test method for end-products (GWEPT)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2022-01-25",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2801901"
+ },
+ {
+  "id": "2802001",
+  "name": "IEC 60695-5-1:2021",
+  "title": "Fire hazard testing - Part 5-1: Corrosion damage effects of fire effluent - General guidance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2022-03-15",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2802001"
+ },
+ {
+  "id": "2802101",
+  "name": "IEC 60695-5-1:2021 RLV",
+  "title": "Fire hazard testing - Part 5-1: Corrosion damage effects of fire effluent - General guidance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2022-03-15",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2802101"
+ },
+ {
+  "id": "2802201",
+  "name": "IEC 60695-7-2:2021",
+  "title": "Fire hazard testing - Part 7-2: Toxicity of fire effluent - Summary and relevance of test methods",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2022-03-15",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2802201"
  },
  {
   "id": "2748501",
@@ -958,111 +1063,6 @@
   "pub_year": 2022,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2774401"
- },
- {
-  "id": "2791401",
-  "name": "IEC 60695-2-12:2021",
-  "title": "Fire hazard testing - Part 2-12: Glowing/hot-wire based test methods - Glow-wire flammability index (GWFI) test method for materials",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2022-01-25",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2791401"
- },
- {
-  "id": "2791501",
-  "name": "IEC 60695-2-12:2021 RLV",
-  "title": "Fire hazard testing - Part 2-12: Glowing/hot-wire based test methods - Glow-wire flammability index (GWFI) test method for materials",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2022-01-25",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2791501"
- },
- {
-  "id": "2801801",
-  "name": "IEC 60695-2-11:2021",
-  "title": "Fire hazard testing - Part 2-11: Glowing/hot-wire based test methods - Glow-wire flammability test method for end-products (GWEPT)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2022-01-25",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2801801"
- },
- {
-  "id": "2801901",
-  "name": "IEC 60695-2-11:2021 RLV",
-  "title": "Fire hazard testing - Part 2-11: Glowing/hot-wire based test methods - Glow-wire flammability test method for end-products (GWEPT)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2022-01-25",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2801901"
- },
- {
-  "id": "2802001",
-  "name": "IEC 60695-5-1:2021",
-  "title": "Fire hazard testing - Part 5-1: Corrosion damage effects of fire effluent - General guidance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2022-03-15",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2802001"
- },
- {
-  "id": "2802101",
-  "name": "IEC 60695-5-1:2021 RLV",
-  "title": "Fire hazard testing - Part 5-1: Corrosion damage effects of fire effluent - General guidance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2022-03-15",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2802101"
- },
- {
-  "id": "2802201",
-  "name": "IEC 60695-7-2:2021",
-  "title": "Fire hazard testing - Part 7-2: Toxicity of fire effluent - Summary and relevance of test methods",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2022-03-15",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2802201"
  },
  {
   "id": "2750201",
@@ -1215,21 +1215,6 @@
   "url": "https://elstandard.se/standard/1753901"
  },
  {
-  "id": "1635201",
-  "name": "IEC 60695-1-20:2016",
-  "title": "Fire hazard testing - Part 1-20: Guidance for assessing the fire hazard of electrotechnical products - Ignitability - General guidance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2016-09-13",
-  "annulment_date": null,
-  "pub_year": 2016,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1635201"
- },
- {
   "id": "1757801",
   "name": "IEC 60695-11-5:2016",
   "title": "Fire hazard testing - Part 11-5: Test flames - Needle-flame test method - Apparatus, confirmatory test arrangement and guidance",
@@ -1258,6 +1243,21 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1757901"
+ },
+ {
+  "id": "1635201",
+  "name": "IEC 60695-1-20:2016",
+  "title": "Fire hazard testing - Part 1-20: Guidance for assessing the fire hazard of electrotechnical products - Ignitability - General guidance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2016-09-13",
+  "annulment_date": null,
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1635201"
  },
  {
   "id": "1549301",
@@ -1290,6 +1290,21 @@
   "url": "https://elstandard.se/standard/1635301"
  },
  {
+  "id": "1361601",
+  "name": "IEC 60695-10-2:2014",
+  "title": "Fire hazard testing - Part 10-2: Abnormal heat - Ball pressure test method",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2014-08-19",
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1361601"
+ },
+ {
   "id": "1461101",
   "name": "IEC 60695-1-11:2014",
   "title": "Fire hazard testing - Part 1-11: Guidance for assessing the fire hazard of electrotechnical products - Fire hazard assessment",
@@ -1305,9 +1320,9 @@
   "url": "https://elstandard.se/standard/1461101"
  },
  {
-  "id": "1361601",
-  "name": "IEC 60695-10-2:2014",
-  "title": "Fire hazard testing - Part 10-2: Abnormal heat - Ball pressure test method",
+  "id": "1339801",
+  "name": "IEC 60695-1-40:2013",
+  "title": "Fire hazard testing - Part 1-40: Guidance for assessing the fire hazard of electrotechnical products - Insulating liquids",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -1317,7 +1332,7 @@
   "annulment_date": null,
   "pub_year": 2014,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1361601"
+  "url": "https://elstandard.se/standard/1339801"
  },
  {
   "id": "1269101",
@@ -1348,21 +1363,6 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1276201"
- },
- {
-  "id": "1339801",
-  "name": "IEC 60695-1-40:2013",
-  "title": "Fire hazard testing - Part 1-40: Guidance for assessing the fire hazard of electrotechnical products - Insulating liquids",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2014-08-19",
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1339801"
  },
  {
   "id": "1071501",
@@ -1680,21 +1680,6 @@
   "url": "https://elstandard.se/standard/1398801"
  },
  {
-  "id": "1701101",
-  "name": "IEC 60695-2-11:2014 RLV",
-  "title": "Fire hazard testing - Part 2-11: Glowing/hot-wire based test methods - Glow-wire flammability test method for end-products (GWEPT)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2014-09-15",
-  "annulment_date": "2024-12-01",
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1701101"
- },
- {
   "id": "1350401",
   "name": "IEC 60695-2-11:2014",
   "title": "Fire hazard testing - Part 2-11: Glowing/hot-wire based test methods - Glow-wire flammability test method for end-products (GWEPT)",
@@ -1755,6 +1740,21 @@
   "url": "https://elstandard.se/standard/1369101"
  },
  {
+  "id": "1701101",
+  "name": "IEC 60695-2-11:2014 RLV",
+  "title": "Fire hazard testing - Part 2-11: Glowing/hot-wire based test methods - Glow-wire flammability test method for end-products (GWEPT)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2014-09-15",
+  "annulment_date": "2024-12-01",
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1701101"
+ },
+ {
   "id": "1309601",
   "name": "SS-EN 60695-2-10, utg 2:2013",
   "title": "Provning av brandegenskaper - Del 2-10: Provningsmetoder - Glödtrådsapparat och allmänna provningsmetoder",
@@ -1768,21 +1768,6 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1309601"
- },
- {
-  "id": "1263101",
-  "name": "IEC 60695-2-10:2013",
-  "title": "Fire hazard testing - Part 2-10: Glowing/hot-wire based test methods - Glow-wire apparatus and common test procedure",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2013-09-10",
-  "annulment_date": "2024-12-01",
-  "pub_year": 2013,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1263101"
  },
  {
   "id": "1343101",
@@ -1800,19 +1785,19 @@
   "url": "https://elstandard.se/standard/1343101"
  },
  {
-  "id": "1263201",
-  "name": "IEC/TS 60695-6-30:2013",
-  "title": "Fire hazard testing - Part 6-30: Smoke obscuration - Small-scale static method - Apparatus",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
+  "id": "1263101",
+  "name": "IEC 60695-2-10:2013",
+  "title": "Fire hazard testing - Part 2-10: Glowing/hot-wire based test methods - Glow-wire apparatus and common test procedure",
+  "prefix": "IEC",
+  "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 89",
   "committee_intl": "TC 89",
-  "determination_date": null,
-  "annulment_date": null,
+  "determination_date": "2013-09-10",
+  "annulment_date": "2024-12-01",
   "pub_year": 2013,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1263201"
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1263101"
  },
  {
   "id": "1245101",
@@ -1828,6 +1813,21 @@
   "pub_year": 2013,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1245101"
+ },
+ {
+  "id": "1263201",
+  "name": "IEC/TS 60695-6-30:2013",
+  "title": "Fire hazard testing - Part 6-30: Smoke obscuration - Small-scale static method - Apparatus",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2013,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1263201"
  },
  {
   "id": "1111701",
@@ -2130,21 +2130,6 @@
   "url": "https://elstandard.se/standard/415801"
  },
  {
-  "id": "360501",
-  "name": "IEC 60695-1-30:2008",
-  "title": "Fire hazard testing - Part 1-30: Guidance for assessing the fire hazard of electrotechnical products - Preselection testing process - General guidelines",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2008-12-14",
-  "annulment_date": "2020-03-27",
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/360501"
- },
- {
   "id": "415701",
   "name": "IEC 60695-8-1:2008",
   "title": "Fire hazard testing - Part 8-1: Heat release - General guidance",
@@ -2160,19 +2145,19 @@
   "url": "https://elstandard.se/standard/415701"
  },
  {
-  "id": "1458601",
-  "name": "IEC/TR 60695-1-21:2008",
-  "title": "Fire hazard testing - Part 1-21: Guidance for assessing the fire hazard of electrotechnical products - Ignitability - Summary and relevance of test methods",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
+  "id": "360501",
+  "name": "IEC 60695-1-30:2008",
+  "title": "Fire hazard testing - Part 1-30: Guidance for assessing the fire hazard of electrotechnical products - Preselection testing process - General guidelines",
+  "prefix": "IEC",
+  "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 89",
   "committee_intl": "TC 89",
-  "determination_date": null,
-  "annulment_date": null,
+  "determination_date": "2008-12-14",
+  "annulment_date": "2020-03-27",
   "pub_year": 2008,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1458601"
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/360501"
  },
  {
   "id": "1752701",
@@ -2190,11 +2175,11 @@
   "url": "https://elstandard.se/standard/1752701"
  },
  {
-  "id": "1468701",
-  "name": "IEC/TS 60695-11-11:2008",
-  "title": "Fire hazard testing - Part 11-11: Test flames - Determination of the ignition characteristic heat flux for ignition from a non-contacting flame source",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
+  "id": "1458601",
+  "name": "IEC/TR 60695-1-21:2008",
+  "title": "Fire hazard testing - Part 1-21: Guidance for assessing the fire hazard of electrotechnical products - Ignitability - Summary and relevance of test methods",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
   "status": "upphavd",
   "committee_sek": "TK 89",
   "committee_intl": "TC 89",
@@ -2202,7 +2187,7 @@
   "annulment_date": null,
   "pub_year": 2008,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/1468701"
+  "url": "https://elstandard.se/standard/1458601"
  },
  {
   "id": "1635101",
@@ -2218,6 +2203,21 @@
   "pub_year": 2008,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1635101"
+ },
+ {
+  "id": "1468701",
+  "name": "IEC/TS 60695-11-11:2008",
+  "title": "Fire hazard testing - Part 11-11: Test flames - Determination of the ignition characteristic heat flux for ignition from a non-contacting flame source",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2008,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1468701"
  },
  {
   "id": "606801",
@@ -2655,6 +2655,21 @@
   "url": "https://elstandard.se/standard/568801"
  },
  {
+  "id": "3060901",
+  "name": "IEC/TS 60695-1-40:2002",
+  "title": "Fire hazard testing - Part 1-40: Guidance for assessing the fire hazard of electrotechnical products - Insulating liquids",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
+  "status": "upphavd",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2002,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3060901"
+ },
+ {
   "id": "2750301",
   "name": "IEC/TS 60695-5-2:2002",
   "title": "Fire hazard testing - Part 5-2: Corrosion damage effects of fire effluent - Summary and relevance of test methods",
@@ -2685,21 +2700,6 @@
   "url": "https://elstandard.se/standard/2761501"
  },
  {
-  "id": "3060901",
-  "name": "IEC/TS 60695-1-40:2002",
-  "title": "Fire hazard testing - Part 1-40: Guidance for assessing the fire hazard of electrotechnical products - Insulating liquids",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "upphavd",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2002,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3060901"
- },
- {
   "id": "112701",
   "name": "SS-EN 60695-1-1, utg 1:2001",
   "title": "Provning av brandegenskaper - Del 1-1: Vägledning vid bestämning av brandegenskaper hos elektrotekniska produkter - Vägledning",
@@ -2713,6 +2713,21 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/112701"
+ },
+ {
+  "id": "415601",
+  "name": "SS-EN 60695-8-1, utg 1:2001",
+  "title": "Provning av brandegenskaper - Del 8-1: Värmeavgivning - Vägledning",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 89",
+  "committee_intl": "TC 89",
+  "determination_date": "2001-12-18",
+  "annulment_date": "2011-04-30",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/415601"
  },
  {
   "id": "566801",
@@ -2743,21 +2758,6 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/567401"
- },
- {
-  "id": "415601",
-  "name": "SS-EN 60695-8-1, utg 1:2001",
-  "title": "Provning av brandegenskaper - Del 8-1: Värmeavgivning - Vägledning",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 89",
-  "committee_intl": "TC 89",
-  "determination_date": "2001-12-18",
-  "annulment_date": "2011-04-30",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/415601"
  },
  {
   "id": "876401",
@@ -2970,19 +2970,19 @@
   "url": "https://elstandard.se/standard/886401"
  },
  {
-  "id": "886301",
-  "name": "IEC 60707:1999",
-  "title": "Flammability of solid non-metallic materials when exposed to flame sources - List of test methods",
+  "id": "112601",
+  "name": "IEC 60695-1-1:1999",
+  "title": "Fire hazard testing - Part 1-1 Guidance for assessing the fire hazard of electrotechnical products - General guidelines",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 89",
   "committee_intl": "TC 89",
-  "determination_date": "1999-11-25",
-  "annulment_date": "2012-02-14",
-  "pub_year": 1999,
+  "determination_date": "2001-12-18",
+  "annulment_date": "2013-02-28",
+  "pub_year": 2001,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/886301"
+  "url": "https://elstandard.se/standard/112601"
  },
  {
   "id": "566701",
@@ -3015,19 +3015,19 @@
   "url": "https://elstandard.se/standard/567301"
  },
  {
-  "id": "112601",
-  "name": "IEC 60695-1-1:1999",
-  "title": "Fire hazard testing - Part 1-1 Guidance for assessing the fire hazard of electrotechnical products - General guidelines",
+  "id": "886301",
+  "name": "IEC 60707:1999",
+  "title": "Flammability of solid non-metallic materials when exposed to flame sources - List of test methods",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 89",
   "committee_intl": "TC 89",
-  "determination_date": "2001-12-18",
-  "annulment_date": "2013-02-28",
-  "pub_year": 2001,
+  "determination_date": "1999-11-25",
+  "annulment_date": "2012-02-14",
+  "pub_year": 1999,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/112601"
+  "url": "https://elstandard.se/standard/886301"
  },
  {
   "id": "566901",

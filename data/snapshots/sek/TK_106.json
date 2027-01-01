@@ -1,20 +1,5 @@
 [
  {
-  "id": "4106901",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "remiss",
-  "committee_sek": "TK 106",
-  "committee_intl": null,
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4106901"
- },
- {
   "id": "3752601",
   "name": "SS-EN IEC/IEEE 63184, utg 1:2026",
   "title": "Bedömning av exponering av elektriska och magnetiska fält från trådlösa energiöverföringssystem - Modeller, instrumentering, mätning och beräkningsmetoder samt procedurer (3 kHz till 30 MHz)",
@@ -735,21 +720,6 @@
   "url": "https://elstandard.se/standard/191501"
  },
  {
-  "id": "188201",
-  "name": "SS-EN 50384, utg 1:2002",
-  "title": "Produktstandard för fastställande av radiobasstationers och fasta trådlösa terminalers överensstämmelse med de grundläggande begränsningarna och referensnivåerna avseende exponering för elektromagnetiska fält (110 MHz - 40 GHz) - Yrkesmässig exponering",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 106",
-  "committee_intl": null,
-  "determination_date": "2002-10-08",
-  "annulment_date": null,
-  "pub_year": 2002,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/188201"
- },
- {
   "id": "99401",
   "name": "SS 447 06 10-1, utg 1:2005",
   "title": "Standard för mätning av allmänhetens exponering för radiofrekventa elektromagnetiska fält från basstationer för mobiltelefoni (GSM och UMTS)",
@@ -930,21 +900,6 @@
   "url": "https://elstandard.se/standard/1900501"
  },
  {
-  "id": "1892601",
-  "name": "IEC/IEEE 62704-1:2017",
-  "title": "Determining the peak spatial-average specific absorption rate (SAR) in the human body from wireless communications devices, 30 MHz - 6 GHz - Part 1: General requirements for using the finite difference time-domain (FDTD) method for SAR calculations",
-  "prefix": "IEC/IEEE",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 106",
-  "committee_intl": "TC 106",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2017,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1892601"
- },
- {
   "id": "1785701",
   "name": "IEC/PAS 63083:2017",
   "title": "Specific absorption rate (SAR) measurement procedure for long term evolution (LTE) devices",
@@ -958,6 +913,21 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1785701"
+ },
+ {
+  "id": "1892601",
+  "name": "IEC/IEEE 62704-1:2017",
+  "title": "Determining the peak spatial-average specific absorption rate (SAR) in the human body from wireless communications devices, 30 MHz - 6 GHz - Part 1: General requirements for using the finite difference time-domain (FDTD) method for SAR calculations",
+  "prefix": "IEC/IEEE",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 106",
+  "committee_intl": "TC 106",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2017,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1892601"
  },
  {
   "id": "1705801",
@@ -1453,6 +1423,21 @@
   "pub_year": 2002,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/188101"
+ },
+ {
+  "id": "188201",
+  "name": "SS-EN 50384, utg 1:2002",
+  "title": "Produktstandard för fastställande av radiobasstationers och fasta trådlösa terminalers överensstämmelse med de grundläggande begränsningarna och referensnivåerna avseende exponering för elektromagnetiska fält (110 MHz - 40 GHz) - Yrkesmässig exponering",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 106",
+  "committee_intl": null,
+  "determination_date": "2002-10-08",
+  "annulment_date": "2020-07-23",
+  "pub_year": 2002,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/188201"
  },
  {
   "id": "188301",

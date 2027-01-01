@@ -1,5 +1,20 @@
 [
  {
+  "id": "4142101",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Standard",
+  "status": "remiss",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4142101"
+ },
+ {
   "id": "3774901",
   "name": "SS-EN IEC 61095, utg 3:2026",
   "title": "Elektromekaniska kontaktorer för hushållsändamål och liknande",
@@ -1680,21 +1695,6 @@
   "url": "https://elstandard.se/standard/260601"
  },
  {
-  "id": "1009801",
-  "name": "SS-EN 61009-2-1, utg 1:1995",
-  "title": "Jordfelsbrytare med inbyggt överströmsskydd för bostadsinstallationer och liknande (RCBO) - Del 2-1: Tillämpningen av de allmänna reglerna för jordfelsbrytare som är funktionellt oberoende av nätspänningen",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "1995-06-29",
-  "annulment_date": null,
-  "pub_year": 1995,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1009801"
- },
- {
   "id": "1151201",
   "name": "SS-EN 61008-2-1, utg 1:1995",
   "title": "Jordfelsbrytare utan inbyggt överströmsskydd för bostadsinstallationer och liknande (RCCB) - Del 2-1: Tillämpning av de allmänna reglerna för jordfelsbrytare som är funktionellt oberoende av nätspänningen",
@@ -1710,6 +1710,21 @@
   "url": "https://elstandard.se/standard/1151201"
  },
  {
+  "id": "1009801",
+  "name": "SS-EN 61009-2-1, utg 1:1995",
+  "title": "Jordfelsbrytare med inbyggt överströmsskydd för bostadsinstallationer och liknande (RCBO) - Del 2-1: Tillämpningen av de allmänna reglerna för jordfelsbrytare som är funktionellt oberoende av nätspänningen",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "1995-06-29",
+  "annulment_date": null,
+  "pub_year": 1995,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1009801"
+ },
+ {
   "id": "3744601",
   "name": "IEC 60947-5-5:2026",
   "title": "Low-voltage switchgear and controlgear – Part 5-5: Control circuit devices and switching elements – Electrical emergency stop device with mechanical latching function",
@@ -1720,7 +1735,7 @@
   "committee_intl": "TC 121/SC 121A",
   "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2026,
+  "pub_year": 2027,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3744601"
  },
@@ -1735,7 +1750,7 @@
   "committee_intl": "TC 121/SC 121A",
   "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2026,
+  "pub_year": 2027,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3766201"
  },
@@ -1750,7 +1765,7 @@
   "committee_intl": "TC 121/SC 121A",
   "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2026,
+  "pub_year": 2027,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3766301"
  },
@@ -2010,6 +2025,36 @@
   "url": "https://elstandard.se/standard/2815601"
  },
  {
+  "id": "2269701",
+  "name": "IEC 60947-5-8:2020",
+  "title": "Low-voltage switchgear and controlgear - Part 5-8: Control circuit devices and switching elements - Three-position enabling switches",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 121/SC 121A",
+  "determination_date": "2021-05-18",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2269701"
+ },
+ {
+  "id": "2269801",
+  "name": "IEC 60947-5-8:2020 RLV",
+  "title": "Low-voltage switchgear and controlgear - Part 5-8: Control circuit devices and switching elements - Three-position enabling switches",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 121/SC 121A",
+  "determination_date": "2021-05-18",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2269801"
+ },
+ {
   "id": "2225701",
   "name": "IEC 60947-1:2020",
   "title": "Low-voltage switchgear and controlgear - Part 1: General rules",
@@ -2070,36 +2115,6 @@
   "url": "https://elstandard.se/standard/2262901"
  },
  {
-  "id": "2269701",
-  "name": "IEC 60947-5-8:2020",
-  "title": "Low-voltage switchgear and controlgear - Part 5-8: Control circuit devices and switching elements - Three-position enabling switches",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 121/SC 121A",
-  "determination_date": "2021-05-18",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2269701"
- },
- {
-  "id": "2269801",
-  "name": "IEC 60947-5-8:2020 RLV",
-  "title": "Low-voltage switchgear and controlgear - Part 5-8: Control circuit devices and switching elements - Three-position enabling switches",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 121/SC 121A",
-  "determination_date": "2021-05-18",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2269801"
- },
- {
   "id": "2581501",
   "name": "IEC 60947-6-2:2020",
   "title": "Low-voltage switchgear and controlgear - Part 6-2: Multiple function equipment - Control and protective switching devices (or equipment) (CPS)",
@@ -2113,21 +2128,6 @@
   "pub_year": 2023,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2581501"
- },
- {
-  "id": "2815101",
-  "name": "IEC 60947-3:2020/C1:2021",
-  "title": "Kopplingsapparater för högst 1000 V - Del 3: Lastbrytare, frånskiljare, lastfrånskiljare (i enheter) med och utan säkringar",
-  "prefix": "IEC",
-  "doc_type": "Corrigendum",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 121/SC 121A",
-  "determination_date": "2021-12-14",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2815101"
  },
  {
   "id": "2961301",
@@ -2145,21 +2145,6 @@
   "url": "https://elstandard.se/standard/2961301"
  },
  {
-  "id": "3013001",
-  "name": "IEC 60947-6-2:2020/C2:2023",
-  "title": "Low-voltage switchgear and controlgear - Part 6-2: Multiple function equipment - Control and protective switching devices (or equipment) (CPS)",
-  "prefix": "IEC",
-  "doc_type": "Corrigendum",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 121/SC 121A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3013001"
- },
- {
   "id": "3260901",
   "name": "IEC 60947-1:2020/C2:2024",
   "title": "Low-voltage switchgear and controlgear - Part 1: General rules",
@@ -2173,6 +2158,36 @@
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3260901"
+ },
+ {
+  "id": "2815101",
+  "name": "IEC 60947-3:2020/C1:2021",
+  "title": "Kopplingsapparater för högst 1000 V - Del 3: Lastbrytare, frånskiljare, lastfrånskiljare (i enheter) med och utan säkringar",
+  "prefix": "IEC",
+  "doc_type": "Corrigendum",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 121/SC 121A",
+  "determination_date": "2021-12-14",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2815101"
+ },
+ {
+  "id": "3013001",
+  "name": "IEC 60947-6-2:2020/C2:2023",
+  "title": "Low-voltage switchgear and controlgear - Part 6-2: Multiple function equipment - Control and protective switching devices (or equipment) (CPS)",
+  "prefix": "IEC",
+  "doc_type": "Corrigendum",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 121/SC 121A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3013001"
  },
  {
   "id": "3336401",
@@ -2218,6 +2233,21 @@
   "pub_year": 2020,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3763301"
+ },
+ {
+  "id": "2159501",
+  "name": "IEC 60947-5-2:2019",
+  "title": "Low-voltage switchgear and controlgear - Part 5-2: Control circuit devices and switching elements - Proximity switches",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 121/SC 121A",
+  "determination_date": "2020-06-09",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2159501"
  },
  {
   "id": "2045501",
@@ -2310,19 +2340,19 @@
   "url": "https://elstandard.se/standard/2109301"
  },
  {
-  "id": "2159501",
-  "name": "IEC 60947-5-2:2019",
-  "title": "Low-voltage switchgear and controlgear - Part 5-2: Control circuit devices and switching elements - Proximity switches",
-  "prefix": "IEC",
-  "doc_type": "Standard",
+  "id": "2160601",
+  "name": "IEC/TR 63216:2019",
+  "title": "Low-voltage switchgear and controlgear - Electromagnetic compatibility assessment for switchgear and controlgear and their assemblies",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
   "status": "publicerad",
   "committee_sek": "TK 121A",
   "committee_intl": "TC 121/SC 121A",
-  "determination_date": "2020-06-09",
+  "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2020,
+  "pub_year": 2019,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/2159501"
+  "url": "https://elstandard.se/standard/2160601"
  },
  {
   "id": "2110301",
@@ -2338,21 +2368,6 @@
   "pub_year": 2019,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2110301"
- },
- {
-  "id": "2160601",
-  "name": "IEC/TR 63216:2019",
-  "title": "Low-voltage switchgear and controlgear - Electromagnetic compatibility assessment for switchgear and controlgear and their assemblies",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 121/SC 121A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2160601"
  },
  {
   "id": "1862501",
@@ -2460,6 +2475,21 @@
   "url": "https://elstandard.se/standard/3767501"
  },
  {
+  "id": "3252801",
+  "name": "IEC 62752:2024",
+  "title": "In-cable control and protection device for mode 2 charging of electric road vehicles (IC-CPD)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2025-03-04",
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3252801"
+ },
+ {
   "id": "3540501",
   "name": "IEC 61008-1:2024",
   "title": "Residual current operated circuit-breakers without integral overcurrent protection for household and similar uses (RCCBs) – Part 1: General rules",
@@ -2548,21 +2578,6 @@
   "pub_year": 2024,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3541301"
- },
- {
-  "id": "3252801",
-  "name": "IEC 62752:2024",
-  "title": "In-cable control and protection device for mode 2 charging of electric road vehicles (IC-CPD)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2025-03-04",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3252801"
  },
  {
   "id": "3021001",
@@ -2685,21 +2700,6 @@
   "url": "https://elstandard.se/standard/2958301"
  },
  {
-  "id": "2225201",
-  "name": "IEC 62020-1:2020",
-  "title": "Electrical accessories - Residual current monitors (RCMs) - Part 1: RCMs for household and similar uses",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2021-11-16",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2225201"
- },
- {
   "id": "2566401",
   "name": "IEC 62873-1:2017+AMD1:2020 CSV",
   "title": "Residual current operated circuit-breakers for household and similar use - Part 1: Outline of blocks and modules for residual current device standards",
@@ -2775,6 +2775,21 @@
   "url": "https://elstandard.se/standard/2569101"
  },
  {
+  "id": "2225201",
+  "name": "IEC 62020-1:2020",
+  "title": "Electrical accessories - Residual current monitors (RCMs) - Part 1: RCMs for household and similar uses",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2021-11-16",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2225201"
+ },
+ {
   "id": "2058801",
   "name": "IEC 60934:2019",
   "title": "Circuit breakers for equipment (CBE)",
@@ -2820,21 +2835,6 @@
   "url": "https://elstandard.se/standard/2083201"
  },
  {
-  "id": "2182701",
-  "name": "IEC 60898-1:2015+AMD1:2019 CSV",
-  "title": "Electrical accessories - Circuit-breakers for overcurrent protection for household and similar installations - Part 1: Circuit-breakers for a.c. operation",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2015,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2182701"
- },
- {
   "id": "2124901",
   "name": "IEC 62026-2:2008+AMD1:2019 CSV",
   "title": "Low-voltage switchgear and controlgear - Controller-device interfaces (CDIs) - Part 2: Actuator sensor interface (AS-i)",
@@ -2863,6 +2863,21 @@
   "pub_year": 2021,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2141401"
+ },
+ {
+  "id": "2182701",
+  "name": "IEC 60898-1:2015+AMD1:2019 CSV",
+  "title": "Electrical accessories - Circuit-breakers for overcurrent protection for household and similar installations - Part 1: Circuit-breakers for a.c. operation",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2015,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2182701"
  },
  {
   "id": "2847401",
@@ -2895,21 +2910,6 @@
   "url": "https://elstandard.se/standard/1948701"
  },
  {
-  "id": "1906601",
-  "name": "IEC 63024:2017",
-  "title": "Requirements for automatic reclosing devices (ARDs) for circuit-breakers, RCBOs and RCCBs for household and similar uses",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2019-01-22",
-  "annulment_date": null,
-  "pub_year": 2019,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1906601"
- },
- {
   "id": "1783301",
   "name": "IEC 62873-1:2017",
   "title": "Residual current operated circuit-breakers for household and similar use - Part 1: Outline of blocks and modules for residual current device standards",
@@ -2923,6 +2923,21 @@
   "pub_year": 2017,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1783301"
+ },
+ {
+  "id": "1906601",
+  "name": "IEC 63024:2017",
+  "title": "Requirements for automatic reclosing devices (ARDs) for circuit-breakers, RCBOs and RCCBs for household and similar uses",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2019-01-22",
+  "annulment_date": null,
+  "pub_year": 2019,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1906601"
  },
  {
   "id": "2566301",
@@ -2955,21 +2970,6 @@
   "url": "https://elstandard.se/standard/1850501"
  },
  {
-  "id": "1718201",
-  "name": "IEC 60898-2:2016",
-  "title": "Electrical accessories - Circuit-breakers for overcurrent protection for household and similar installations - Part 2: Circuit-breakers for AC and DC operation",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2021-11-16",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1718201"
- },
- {
   "id": "1726401",
   "name": "IEC 62873-2:2016",
   "title": "Residual current operated circuit-breakers for household and similar use - Part 2: Residual current devices (RCDs) - Vocabulary)",
@@ -2983,6 +2983,21 @@
   "pub_year": 2016,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1726401"
+ },
+ {
+  "id": "1718201",
+  "name": "IEC 60898-2:2016",
+  "title": "Electrical accessories - Circuit-breakers for overcurrent protection for household and similar installations - Part 2: Circuit-breakers for AC and DC operation",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2021-11-16",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1718201"
  },
  {
   "id": "1537301",
@@ -3090,19 +3105,19 @@
   "url": "https://elstandard.se/standard/1294401"
  },
  {
-  "id": "2988801",
-  "name": "IEC 62606:2013/A2:2022/C1:2023",
+  "id": "1790001",
+  "name": "IEC 62606:2013/A1:2017",
   "title": "General requirements for arc fault detection devices",
   "prefix": "IEC",
-  "doc_type": "Corrigendum",
+  "doc_type": "Amendment",
   "status": "publicerad",
   "committee_sek": "TK 121A",
   "committee_intl": "TC 23/SC 23E",
-  "determination_date": null,
+  "determination_date": "2018-02-20",
   "annulment_date": null,
-  "pub_year": 2013,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2988801"
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1790001"
  },
  {
   "id": "2958201",
@@ -3120,19 +3135,19 @@
   "url": "https://elstandard.se/standard/2958201"
  },
  {
-  "id": "1790001",
-  "name": "IEC 62606:2013/A1:2017",
+  "id": "2988801",
+  "name": "IEC 62606:2013/A2:2022/C1:2023",
   "title": "General requirements for arc fault detection devices",
   "prefix": "IEC",
-  "doc_type": "Amendment",
+  "doc_type": "Corrigendum",
   "status": "publicerad",
   "committee_sek": "TK 121A",
   "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2018-02-20",
+  "determination_date": null,
   "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1790001"
+  "pub_year": 2013,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2988801"
  },
  {
   "id": "921101",
@@ -3495,21 +3510,6 @@
   "url": "https://elstandard.se/standard/2124101"
  },
  {
-  "id": "2226001",
-  "name": "IEC 60947-4-1:2018/IS1:2020",
-  "title": "Low-voltage switchgear and controlgear - Part 4-1: Contactors and motor-starters - Electromechanical contactors and motor-starters",
-  "prefix": "IEC",
-  "doc_type": "IS",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 121/SC 121A",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2226001"
- },
- {
   "id": "2020301",
   "name": "IEC 60947-4-1:2018",
   "title": "Low-voltage switchgear and controlgear - Part 4-1: Contactors and motor-starters - Electromechanical contactors and motor-starters",
@@ -3538,6 +3538,21 @@
   "pub_year": 2019,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2020401"
+ },
+ {
+  "id": "2226001",
+  "name": "IEC 60947-4-1:2018/IS1:2020",
+  "title": "Low-voltage switchgear and controlgear - Part 4-1: Contactors and motor-starters - Electromechanical contactors and motor-starters",
+  "prefix": "IEC",
+  "doc_type": "IS",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 121/SC 121A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2226001"
  },
  {
   "id": "2631601",
@@ -3780,51 +3795,6 @@
   "url": "https://elstandard.se/standard/2012001"
  },
  {
-  "id": "1642801",
-  "name": "IEC 60670-21:2004+AMD1:2016 CSV",
-  "title": "Boxes and enclosures for electrical accessories for household and similar fixed electrical installations - Part 21: Particular requirements for boxes and enclosures with provision for suspension means",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2004,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1642801"
- },
- {
-  "id": "1646601",
-  "name": "IEC 60947-5-5:1997+AMD1:2005+AMD2:2016 CSV",
-  "title": "Low-voltage switchgear and controlgear - Part 5-5: Control circuit devices and switching elements - Electrical emergency stop device with mechanical latching function",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 1997,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1646601"
- },
- {
-  "id": "1647801",
-  "name": "IEC 62752:2016",
-  "title": "In-cable control and protection device for mode 2 charging of electric road vehicles (IC-CPD)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2016-09-13",
-  "annulment_date": "2027-10-30",
-  "pub_year": 2016,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1647801"
- },
- {
   "id": "1726501",
   "name": "IEC 62873-3-1:2016",
   "title": "Residual current operated circuit-breakers for household and similar use - Part 3-1: Particular requirements for RCDs with screwless-type terminals for external copper conductors",
@@ -3868,6 +3838,51 @@
   "pub_year": 2016,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1726701"
+ },
+ {
+  "id": "1642801",
+  "name": "IEC 60670-21:2004+AMD1:2016 CSV",
+  "title": "Boxes and enclosures for electrical accessories for household and similar fixed electrical installations - Part 21: Particular requirements for boxes and enclosures with provision for suspension means",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2004,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1642801"
+ },
+ {
+  "id": "1646601",
+  "name": "IEC 60947-5-5:1997+AMD1:2005+AMD2:2016 CSV",
+  "title": "Low-voltage switchgear and controlgear - Part 5-5: Control circuit devices and switching elements - Electrical emergency stop device with mechanical latching function",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 1997,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1646601"
+ },
+ {
+  "id": "1647801",
+  "name": "IEC 62752:2016",
+  "title": "In-cable control and protection device for mode 2 charging of electric road vehicles (IC-CPD)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2016-09-13",
+  "annulment_date": "2027-10-30",
+  "pub_year": 2016,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1647801"
  },
  {
   "id": "2069301",
@@ -3960,21 +3975,6 @@
   "url": "https://elstandard.se/standard/1397001"
  },
  {
-  "id": "1440601",
-  "name": "IEC 60947-1:2007+AMD1:2010:AMD2:2014 CSV",
-  "title": "Low-voltage switchgear and controlgear - Part 1: General rules",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2007,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1440601"
- },
- {
   "id": "1355101",
   "name": "IEC 62626-1:2014",
   "title": "Low-voltage switchgear and controlgear enclosed equipment - Part 1: Enclosed switch-disconnectors outside the scope of IEC 60947-3 to provide isolation during repair and maintenance work",
@@ -4005,6 +4005,21 @@
   "url": "https://elstandard.se/standard/1394601"
  },
  {
+  "id": "1440601",
+  "name": "IEC 60947-1:2007+AMD1:2010:AMD2:2014 CSV",
+  "title": "Low-voltage switchgear and controlgear - Part 1: General rules",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2007,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1440601"
+ },
+ {
   "id": "1299201",
   "name": "SS-EN 62683, utg 1:2013",
   "title": "Kopplingsapparater för högst 1000 V - Produktdata och produktegenskaper för informationsutbyte",
@@ -4020,21 +4035,6 @@
   "url": "https://elstandard.se/standard/1299201"
  },
  {
-  "id": "1287001",
-  "name": "SS-EN 60934, utg 3:2001/A2:2013",
-  "title": "Överlastskydd för bruksföremål och liknande",
-  "prefix": "SS-EN",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2013-07-02",
-  "annulment_date": "2022-09-19",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1287001"
- },
- {
   "id": "1287101",
   "name": "SS-EN 60947-2, utg 4:2006/A2:2013",
   "title": "Kopplingsapparater för högst 1000 V - Del 2: Effektbrytare",
@@ -4048,6 +4048,21 @@
   "pub_year": 2006,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1287101"
+ },
+ {
+  "id": "1287001",
+  "name": "SS-EN 60934, utg 3:2001/A2:2013",
+  "title": "Överlastskydd för bruksföremål och liknande",
+  "prefix": "SS-EN",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2013-07-02",
+  "annulment_date": "2022-09-19",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1287001"
  },
  {
   "id": "1219001",
@@ -4093,6 +4108,21 @@
   "pub_year": 2008,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1218901"
+ },
+ {
+  "id": "1343401",
+  "name": "IEC 60947-6-1:2005+AMD1:2013 CSV",
+  "title": "Low-voltage switchgear and controlgear - Part 6-1: Multiple function equipment - Transfer switching equipment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2005,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1343401"
  },
  {
   "id": "1297801",
@@ -4168,21 +4198,6 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1247901"
- },
- {
-  "id": "1343401",
-  "name": "IEC 60947-6-1:2005+AMD1:2013 CSV",
-  "title": "Low-voltage switchgear and controlgear - Part 6-1: Multiple function equipment - Transfer switching equipment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2005,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1343401"
  },
  {
   "id": "1127501",
@@ -4470,36 +4485,6 @@
   "url": "https://elstandard.se/standard/988901"
  },
  {
-  "id": "1043101",
-  "name": "IEC 61008-1:2010/A1:2012",
-  "title": "Residual current operated circuit-breakers without integral overcurrent protection for household and similar uses (RCCBs) - Part 1: General rules",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2014-11-18",
-  "annulment_date": null,
-  "pub_year": 2013,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1043101"
- },
- {
-  "id": "1043201",
-  "name": "IEC 61009-1:2010/A1:2012",
-  "title": "Residual current operated circuit-breakers with integral overcurrent protection for household and similar uses (RCBOs) - Part 1: General rules",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2014-11-18",
-  "annulment_date": null,
-  "pub_year": 2013,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1043201"
- },
- {
   "id": "1310601",
   "name": "IEC 61009-1:2010/A2:2013",
   "title": "Residual current operated circuit-breakers with integral overcurrent protection for household and similar uses (RCBOs) - Part 1: General rules",
@@ -4528,6 +4513,36 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1310701"
+ },
+ {
+  "id": "1043101",
+  "name": "IEC 61008-1:2010/A1:2012",
+  "title": "Residual current operated circuit-breakers without integral overcurrent protection for household and similar uses (RCCBs) - Part 1: General rules",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2014-11-18",
+  "annulment_date": null,
+  "pub_year": 2013,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1043101"
+ },
+ {
+  "id": "1043201",
+  "name": "IEC 61009-1:2010/A1:2012",
+  "title": "Residual current operated circuit-breakers with integral overcurrent protection for household and similar uses (RCBOs) - Part 1: General rules",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2014-11-18",
+  "annulment_date": null,
+  "pub_year": 2013,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1043201"
  },
  {
   "id": "1682701",
@@ -4665,21 +4680,6 @@
   "url": "https://elstandard.se/standard/54501"
  },
  {
-  "id": "342001",
-  "name": "IEC 60947-4-1:2009",
-  "title": "Low-voltage switchgear and controlgear - Part 4-1: Contactors and motor-starters - Electromechanical contactors and motor-starters",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": "2010-05-23",
-  "annulment_date": "2022-03-21",
-  "pub_year": 2010,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/342001"
- },
- {
   "id": "279801",
   "name": "IEC 61095:2009",
   "title": "Electromechanical contactors for household and similar purposes",
@@ -4693,6 +4693,21 @@
   "pub_year": 2009,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/279801"
+ },
+ {
+  "id": "342001",
+  "name": "IEC 60947-4-1:2009",
+  "title": "Low-voltage switchgear and controlgear - Part 4-1: Contactors and motor-starters - Electromechanical contactors and motor-starters",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": "2010-05-23",
+  "annulment_date": "2022-03-21",
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/342001"
  },
  {
   "id": "1065401",
@@ -5025,21 +5040,6 @@
   "url": "https://elstandard.se/standard/603401"
  },
  {
-  "id": "4101",
-  "name": "IEC 62423:2007",
-  "title": "Type B residual current operated circuit-breakers with and without integral overcurrent protection for household and similar uses (Type B RCCBs and Type B RCBOs)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2010-02-21",
-  "annulment_date": "2017-06-18",
-  "pub_year": 2010,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/4101"
- },
- {
   "id": "259601",
   "name": "IEC 60947-5-2:2007",
   "title": "Low-voltage switchgear and controlgear - Part 5-2: Control circuit devices and switching elements - Proximity switches",
@@ -5053,21 +5053,6 @@
   "pub_year": 2008,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/259601"
- },
- {
-  "id": "484801",
-  "name": "IEC 62026-1:2007",
-  "title": "Low-voltage switchgear and controlgear - Controller-device interfaces (CDIs) - Part 1: General rules",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": "2008-03-24",
-  "annulment_date": "2022-06-12",
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/484801"
  },
  {
   "id": "53501",
@@ -5085,6 +5070,36 @@
   "url": "https://elstandard.se/standard/53501"
  },
  {
+  "id": "4101",
+  "name": "IEC 62423:2007",
+  "title": "Type B residual current operated circuit-breakers with and without integral overcurrent protection for household and similar uses (Type B RCCBs and Type B RCBOs)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2010-02-21",
+  "annulment_date": "2017-06-18",
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/4101"
+ },
+ {
+  "id": "484801",
+  "name": "IEC 62026-1:2007",
+  "title": "Low-voltage switchgear and controlgear - Controller-device interfaces (CDIs) - Part 1: General rules",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": "2008-03-24",
+  "annulment_date": "2022-06-12",
+  "pub_year": 2008,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/484801"
+ },
+ {
   "id": "902301",
   "name": "IEC 60947-1:2007/A1:2010",
   "title": "Low-voltage switchgear and controlgear - Part 1: General rules",
@@ -5100,21 +5115,6 @@
   "url": "https://elstandard.se/standard/902301"
  },
  {
-  "id": "1440501",
-  "name": "IEC 60947-1:2007/A2:2014",
-  "title": "Low-voltage switchgear and controlgear - Part 1: General rules",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": "2014-12-17",
-  "annulment_date": "2024-02-18",
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1440501"
- },
- {
   "id": "1090101",
   "name": "IEC 60947-5-2:2007/A1:2012",
   "title": "Low-voltage switchgear and controlgear - Part 5-2: Control circuit devices and switching elements - Proximity switches",
@@ -5128,6 +5128,21 @@
   "pub_year": 2008,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1090101"
+ },
+ {
+  "id": "1440501",
+  "name": "IEC 60947-1:2007/A2:2014",
+  "title": "Low-voltage switchgear and controlgear - Part 1: General rules",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": "2014-12-17",
+  "annulment_date": "2024-02-18",
+  "pub_year": 2008,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1440501"
  },
  {
   "id": "206801",
@@ -5205,21 +5220,6 @@
   "url": "https://elstandard.se/standard/657301"
  },
  {
-  "id": "261301",
-  "name": "IEC 60947-5-8:2006",
-  "title": "Low-voltage switchgear and controlgear - Part 5-8: Control circuit devices and switching elements - Three-position enabling switches",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": "2007-03-25",
-  "annulment_date": "2024-04-01",
-  "pub_year": 2007,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/261301"
- },
- {
   "id": "206701",
   "name": "IEC 60947-2:2006",
   "title": "Low-voltage switchgear and controlgear - Part 2: Circuit-breakers",
@@ -5233,6 +5233,21 @@
   "pub_year": 2006,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/206701"
+ },
+ {
+  "id": "261301",
+  "name": "IEC 60947-5-8:2006",
+  "title": "Low-voltage switchgear and controlgear - Part 5-8: Control circuit devices and switching elements - Three-position enabling switches",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": "2007-03-25",
+  "annulment_date": "2024-04-01",
+  "pub_year": 2007,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/261301"
  },
  {
   "id": "206501",
@@ -5595,21 +5610,6 @@
   "url": "https://elstandard.se/standard/550601"
  },
  {
-  "id": "389001",
-  "name": "SS-EN 60898-1, utg 1:2003",
-  "title": "Installationsdvärgbrytare - Dvärgbrytare för överströmsskydd för bostadsinstallationer och liknande - Del 1: Dvärgbrytare för växelström",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2003-05-25",
-  "annulment_date": "2024-01-17",
-  "pub_year": 2003,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/389001"
- },
- {
   "id": "54801",
   "name": "SS-EN 60947-7-3, utg 1:2003",
   "title": "Kopplingsapparater för högst 1000 V - Del 7-3: Övrig hithörande materiel - Säkerhetsfordringar på plintar med säkring",
@@ -5623,6 +5623,21 @@
   "pub_year": 2003,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/54801"
+ },
+ {
+  "id": "389001",
+  "name": "SS-EN 60898-1, utg 1:2003",
+  "title": "Installationsdvärgbrytare - Dvärgbrytare för överströmsskydd för bostadsinstallationer och liknande - Del 1: Dvärgbrytare för växelström",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2003-05-25",
+  "annulment_date": "2024-01-17",
+  "pub_year": 2003,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/389001"
  },
  {
   "id": "53201",
@@ -5670,21 +5685,6 @@
   "url": "https://elstandard.se/standard/341701"
  },
  {
-  "id": "607501",
-  "name": "IEC 60947-8:2003",
-  "title": "Low-voltage switchgear and controlgear - Part 8: Control units for built-in thermal protection (PTC) for rotating electrical machines",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": "2004-02-22",
-  "annulment_date": "2026-01-10",
-  "pub_year": 2004,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/607501"
- },
- {
   "id": "258501",
   "name": "IEC 60947-5-1:2003",
   "title": "Low-voltage switchgear and controlgear - Part 5-1: Control circuit devices and switching elements - Electromechanical control circuit devices",
@@ -5715,19 +5715,34 @@
   "url": "https://elstandard.se/standard/261101"
  },
  {
-  "id": "947801",
-  "name": "IEC 60947-8:2003/A2:2011",
+  "id": "607501",
+  "name": "IEC 60947-8:2003",
   "title": "Low-voltage switchgear and controlgear - Part 8: Control units for built-in thermal protection (PTC) for rotating electrical machines",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": "2004-02-22",
+  "annulment_date": "2026-01-10",
+  "pub_year": 2004,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/607501"
+ },
+ {
+  "id": "258701",
+  "name": "IEC 60947-5-1:2003/A1:2009",
+  "title": "Low-voltage switchgear and controlgear - Part 5-1: Control circuit devices and switching elements - Electromechanical control circuit devices",
   "prefix": "IEC",
   "doc_type": "Amendment",
   "status": "upphavd",
   "committee_sek": "TK 121A",
   "committee_intl": "TC 17/SC 17B",
-  "determination_date": "2012-09-11",
-  "annulment_date": "2026-01-10",
+  "determination_date": "2009-06-28",
+  "annulment_date": "2020-12-14",
   "pub_year": 2004,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/947801"
+  "url": "https://elstandard.se/standard/258701"
  },
  {
   "id": "607701",
@@ -5745,19 +5760,19 @@
   "url": "https://elstandard.se/standard/607701"
  },
  {
-  "id": "258701",
-  "name": "IEC 60947-5-1:2003/A1:2009",
-  "title": "Low-voltage switchgear and controlgear - Part 5-1: Control circuit devices and switching elements - Electromechanical control circuit devices",
+  "id": "947801",
+  "name": "IEC 60947-8:2003/A2:2011",
+  "title": "Low-voltage switchgear and controlgear - Part 8: Control units for built-in thermal protection (PTC) for rotating electrical machines",
   "prefix": "IEC",
   "doc_type": "Amendment",
   "status": "upphavd",
   "committee_sek": "TK 121A",
   "committee_intl": "TC 17/SC 17B",
-  "determination_date": "2009-06-28",
-  "annulment_date": "2020-12-14",
+  "determination_date": "2012-09-11",
+  "annulment_date": "2026-01-10",
   "pub_year": 2004,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/258701"
+  "url": "https://elstandard.se/standard/947801"
  },
  {
   "id": "3061001",
@@ -5805,36 +5820,6 @@
   "url": "https://elstandard.se/standard/602801"
  },
  {
-  "id": "550501",
-  "name": "IEC 60947-6-2:2002",
-  "title": "Low-voltage switchgear and controlgear - Part 6-2: Multiple function equipment - Control and protective switching devices (or equipment) (CPS)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": "2003-08-25",
-  "annulment_date": "2026-03-02",
-  "pub_year": 2003,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/550501"
- },
- {
-  "id": "388901",
-  "name": "IEC 60898-1:2002",
-  "title": "Electrical accessories - Circuit breakers for overcurrent protection for household and similar installations - Part 1: Circuit-breakers for a.c. operation",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2003-05-25",
-  "annulment_date": "2024-01-17",
-  "pub_year": 2003,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/388901"
- },
- {
   "id": "53101",
   "name": "IEC 60947-7-1:2002",
   "title": "Low-voltage switchgear and controlgear - Part 7-1: Ancillary equipment - Terminal blocks for copper conductors",
@@ -5880,19 +5865,34 @@
   "url": "https://elstandard.se/standard/54701"
  },
  {
-  "id": "550701",
-  "name": "IEC 60947-6-2:2002/A1:2007",
+  "id": "388901",
+  "name": "IEC 60898-1:2002",
+  "title": "Electrical accessories - Circuit breakers for overcurrent protection for household and similar installations - Part 1: Circuit-breakers for a.c. operation",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2003-05-25",
+  "annulment_date": "2024-01-17",
+  "pub_year": 2003,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/388901"
+ },
+ {
+  "id": "550501",
+  "name": "IEC 60947-6-2:2002",
   "title": "Low-voltage switchgear and controlgear - Part 6-2: Multiple function equipment - Control and protective switching devices (or equipment) (CPS)",
   "prefix": "IEC",
-  "doc_type": "Amendment",
+  "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 121A",
   "committee_intl": "TC 17/SC 17B",
-  "determination_date": "2007-06-24",
+  "determination_date": "2003-08-25",
   "annulment_date": "2026-03-02",
   "pub_year": 2003,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/550701"
+  "url": "https://elstandard.se/standard/550501"
  },
  {
   "id": "389101",
@@ -5908,6 +5908,21 @@
   "pub_year": 2003,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/389101"
+ },
+ {
+  "id": "550701",
+  "name": "IEC 60947-6-2:2002/A1:2007",
+  "title": "Low-voltage switchgear and controlgear - Part 6-2: Multiple function equipment - Control and protective switching devices (or equipment) (CPS)",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": "2007-06-24",
+  "annulment_date": "2026-03-02",
+  "pub_year": 2003,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/550701"
  },
  {
   "id": "2182801",
@@ -5955,21 +5970,6 @@
   "url": "https://elstandard.se/standard/817401"
  },
  {
-  "id": "595901",
-  "name": "SS-EN 60934, utg 3:2001",
-  "title": "Överlastskydd för bruksföremål och liknande",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2001-05-28",
-  "annulment_date": "2022-09-19",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/595901"
- },
- {
   "id": "341501",
   "name": "SS-EN 60947-4-1, utg 2:2001",
   "title": "Kopplingsapparater för högst 1000 V - Del 4-1: Kontaktorer och startkopplare - Elektromekaniska kontaktorer och startkopplare",
@@ -5983,6 +5983,21 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/341501"
+ },
+ {
+  "id": "595901",
+  "name": "SS-EN 60934, utg 3:2001",
+  "title": "Överlastskydd för bruksföremål och liknande",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": "2001-05-28",
+  "annulment_date": "2022-09-19",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/595901"
  },
  {
   "id": "279701",
@@ -6030,21 +6045,6 @@
   "url": "https://elstandard.se/standard/603201"
  },
  {
-  "id": "595801",
-  "name": "IEC 60934:2000",
-  "title": "Circuit-breakers for equipment (CBE)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2001-05-28",
-  "annulment_date": "2022-09-19",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/595801"
- },
- {
   "id": "341401",
   "name": "IEC 60947-4-1:2000",
   "title": "Low-voltage switchgear and controlgear - Part 4-1: Contactors and motor-starters - Electromechanical contactors and motor-starters",
@@ -6090,19 +6090,19 @@
   "url": "https://elstandard.se/standard/390201"
  },
  {
-  "id": "596001",
-  "name": "IEC 60934:2000/A1:2007",
+  "id": "595801",
+  "name": "IEC 60934:2000",
   "title": "Circuit-breakers for equipment (CBE)",
   "prefix": "IEC",
-  "doc_type": "Amendment",
+  "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 121A",
   "committee_intl": "TC 23/SC 23E",
-  "determination_date": "2007-03-25",
+  "determination_date": "2001-05-28",
   "annulment_date": "2022-09-19",
   "pub_year": 2001,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/596001"
+  "url": "https://elstandard.se/standard/595801"
  },
  {
   "id": "341601",
@@ -6135,19 +6135,19 @@
   "url": "https://elstandard.se/standard/341801"
  },
  {
-  "id": "1871801",
-  "name": "IEC 60898-2:2000/A1:2003",
-  "title": "Electrical accessories - Circuit-breakers for overcurrent protection for household and similar installations - Part 2: Circuit-breakers for a.c. and d.c. operation",
+  "id": "596001",
+  "name": "IEC 60934:2000/A1:2007",
+  "title": "Circuit-breakers for equipment (CBE)",
   "prefix": "IEC",
   "doc_type": "Amendment",
   "status": "upphavd",
   "committee_sek": "TK 121A",
   "committee_intl": "TC 23/SC 23E",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2000,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/1871801"
+  "determination_date": "2007-03-25",
+  "annulment_date": "2022-09-19",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/596001"
  },
  {
   "id": "1217501",
@@ -6163,6 +6163,21 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1217501"
+ },
+ {
+  "id": "1871801",
+  "name": "IEC 60898-2:2000/A1:2003",
+  "title": "Electrical accessories - Circuit-breakers for overcurrent protection for household and similar installations - Part 2: Circuit-breakers for a.c. and d.c. operation",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 23/SC 23E",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2000,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/1871801"
  },
  {
   "id": "259201",
@@ -6255,6 +6270,36 @@
   "url": "https://elstandard.se/standard/259001"
  },
  {
+  "id": "257701",
+  "name": "IEC 60947-3:1999+AMD1:2001+AMD2:2005 CSV",
+  "title": "Low-voltage switchgear and controlgear - Part 3: Switches, disconnectors, switch-disconnectors and fuse-combination units",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": "1999-08-19",
+  "annulment_date": "2012-04-30",
+  "pub_year": 1999,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/257701"
+ },
+ {
+  "id": "259901",
+  "name": "IEC 60947-5-3:1999",
+  "title": "Low-voltage switchgear and controlgear - Part 5-3: Control circuit devices and switching elements - Requirements for proximity devices with defined behaviour under fault conditions (PDF)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": "1999-08-19",
+  "annulment_date": "2016-09-09",
+  "pub_year": 1999,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/259901"
+ },
+ {
   "id": "537501",
   "name": "IEC 61540:1997+AMD1:1998 CSV",
   "title": "Electrical accessories - Portable residual current devices without integral overcurrent protection for household and similar use (PRCDs)",
@@ -6300,49 +6345,49 @@
   "url": "https://elstandard.se/standard/603101"
  },
  {
-  "id": "257701",
-  "name": "IEC 60947-3:1999+AMD1:2001+AMD2:2005 CSV",
+  "id": "257901",
+  "name": "IEC 60947-3:1999/A1:2001",
   "title": "Low-voltage switchgear and controlgear - Part 3: Switches, disconnectors, switch-disconnectors and fuse-combination units",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": "1999-08-19",
-  "annulment_date": "2012-04-30",
-  "pub_year": 1999,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/257701"
- },
- {
-  "id": "259901",
-  "name": "IEC 60947-5-3:1999",
-  "title": "Low-voltage switchgear and controlgear - Part 5-3: Control circuit devices and switching elements - Requirements for proximity devices with defined behaviour under fault conditions (PDF)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 121A",
-  "committee_intl": "TC 17/SC 17B",
-  "determination_date": "1999-08-19",
-  "annulment_date": "2016-09-09",
-  "pub_year": 1999,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/259901"
- },
- {
-  "id": "931301",
-  "name": "IEC 60947-4-3:1999/A2:2011",
-  "title": "Low-voltage switchgear and controlgear - Part 4-3: Contactors and motor-starters - AC semiconductor controllers and contactors for non-motor loads",
   "prefix": "IEC",
   "doc_type": "Amendment",
   "status": "upphavd",
   "committee_sek": "TK 121A",
   "committee_intl": "TC 17/SC 17B",
-  "determination_date": "2012-02-14",
-  "annulment_date": "2017-06-10",
-  "pub_year": 2000,
+  "determination_date": "2002-05-21",
+  "annulment_date": "2012-04-30",
+  "pub_year": 1999,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/931301"
+  "url": "https://elstandard.se/standard/257901"
+ },
+ {
+  "id": "258101",
+  "name": "IEC 60947-3:1999/A2:2005",
+  "title": "Low-voltage switchgear and controlgear - Part 3: Switches, disconnectors, switch-disconnectors and fuse-combination units",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": "2005-09-25",
+  "annulment_date": "2012-04-30",
+  "pub_year": 1999,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/258101"
+ },
+ {
+  "id": "260101",
+  "name": "IEC 60947-5-3:1999/A1:2005",
+  "title": "Low-voltage switchgear and controlgear - Part 5-3: Control circuit devices and switching elements - Requirements for proximity devices with defined behaviour under fault conditions (PDF)",
+  "prefix": "IEC",
+  "doc_type": "Amendment",
+  "status": "upphavd",
+  "committee_sek": "TK 121A",
+  "committee_intl": "TC 17/SC 17B",
+  "determination_date": "2005-05-22",
+  "annulment_date": "2016-09-09",
+  "pub_year": 1999,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/260101"
  },
  {
   "id": "602701",

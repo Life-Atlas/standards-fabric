@@ -855,36 +855,6 @@
   "url": "https://elstandard.se/standard/718601"
  },
  {
-  "id": "718101",
-  "name": "SS-EN 60044-6, utg 1:2000",
-  "title": "Mättransformatorer - Del 6: Fordringar på strömtransformatorer för reläskydd under transienta förhållanden",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 38",
-  "committee_intl": "TC 38",
-  "determination_date": "2000-12-21",
-  "annulment_date": "2015-10-22",
-  "pub_year": 2000,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/718101"
- },
- {
-  "id": "718301",
-  "name": "SS-EN 60044-7, utg 1:2000",
-  "title": "Mättransformatorer - Del 7: Elektroniska spänningstransformatorer",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 38",
-  "committee_intl": "TC 38",
-  "determination_date": "2000-12-21",
-  "annulment_date": "2019-12-22",
-  "pub_year": 2000,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/718301"
- },
- {
   "id": "146801",
   "name": "SS-EN 60044-1, utg 1:2000",
   "title": "Mättransformatorer - Del 1: Strömtransformatorer",
@@ -913,6 +883,36 @@
   "pub_year": 2000,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/147501"
+ },
+ {
+  "id": "718101",
+  "name": "SS-EN 60044-6, utg 1:2000",
+  "title": "Mättransformatorer - Del 6: Fordringar på strömtransformatorer för reläskydd under transienta förhållanden",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 38",
+  "committee_intl": "TC 38",
+  "determination_date": "2000-12-21",
+  "annulment_date": "2015-10-22",
+  "pub_year": 2000,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/718101"
+ },
+ {
+  "id": "718301",
+  "name": "SS-EN 60044-7, utg 1:2000",
+  "title": "Mättransformatorer - Del 7: Elektroniska spänningstransformatorer",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 38",
+  "committee_intl": "TC 38",
+  "determination_date": "2000-12-21",
+  "annulment_date": "2019-12-22",
+  "pub_year": 2000,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/718301"
  },
  {
   "id": "147001",
@@ -1003,35 +1003,5 @@
   "pub_year": 2000,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/718001"
- },
- {
-  "id": "4095501",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "new_work_proposal",
-  "committee_sek": "TK 38",
-  "committee_intl": "TC 38",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4095501"
- },
- {
-  "id": "4095901",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "new_work_proposal",
-  "committee_sek": "TK 38",
-  "committee_intl": "TC 38",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4095901"
  }
 ]

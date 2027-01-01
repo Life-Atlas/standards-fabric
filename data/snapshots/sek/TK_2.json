@@ -30,6 +30,51 @@
   "url": "https://elstandard.se/standard/4113101"
  },
  {
+  "id": "3861501",
+  "name": "SS-EN IEC 60034-26, utg 2:2026",
+  "title": "Roterande elektriska maskiner - Del 26: Inverkan av spänningsosymmetri på egenskaperna hos kortslutna trefas asynkronmotorer",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2026-12-14",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3861501"
+ },
+ {
+  "id": "3861601",
+  "name": "SS-EN IEC 60034-26, utg 2:2026 RLV",
+  "title": "Roterande elektriska maskiner - Del 26: Inverkan av spänningsosymmetri på egenskaperna hos kortslutna trefas asynkronmotorer",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2026-12-14",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3861601"
+ },
+ {
+  "id": "3861701",
+  "name": "SS-EN IEC 60072-3, utg 1:2026",
+  "title": "Roterande elektriska maskiner - Märkeffeter och anslutningsmått - Del 3: Små inbyggda motorer - Flänsnummer BF10 till BF 50",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2026-12-14",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3861701"
+ },
+ {
   "id": "3847401",
   "name": "SS-EN IEC 60034-30-1, utg 2:2026",
   "title": "Roterande elektriska maskiner - Del 30-1: Klassning av verkningsgrad för nätanslutna växelströmsmotorer (IE-beteckning)",
@@ -1140,6 +1185,66 @@
   "url": "https://elstandard.se/standard/157301"
  },
  {
+  "id": "3785001",
+  "name": "IEC 60034-8:2026",
+  "title": "Rotating electrical machines - Part 8: Terminal markings and direction of rotation",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3785001"
+ },
+ {
+  "id": "3785101",
+  "name": "IEC 60034-8:2026 CMV",
+  "title": "Rotating electrical machines - Part 8: Terminal markings and direction of rotation",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3785101"
+ },
+ {
+  "id": "3858301",
+  "name": "IEC 60034-14:2026",
+  "title": "Rotating electrical machines - Part 14: Mechanical vibration of certain machines with shaft heights 56 mm and higher - Measurement, evaluation and limits of vibration severity",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3858301"
+ },
+ {
+  "id": "3858401",
+  "name": "IEC 60034-14:2026 CMV",
+  "title": "Rotating electrical machines - Part 14: Mechanical vibration of certain machines with shaft heights 56 mm and higher - Measurement, evaluation and limits of vibration severity",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/3858401"
+ },
+ {
   "id": "3730501",
   "name": "IEC 60034-26:2026",
   "title": "Rotating electrical machines - Part 26: Effects of unbalanced voltages on the performance of three-phase cage induction motors",
@@ -1230,41 +1335,11 @@
   "url": "https://elstandard.se/standard/3757101"
  },
  {
-  "id": "3785001",
-  "name": "IEC 60034-8:2026",
-  "title": "Rotating electrical machines - Part 8: Terminal markings and direction of rotation",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3785001"
- },
- {
-  "id": "3785101",
-  "name": "IEC 60034-8:2026 CMV",
-  "title": "Rotating electrical machines - Part 8: Terminal markings and direction of rotation",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3785101"
- },
- {
-  "id": "3858301",
-  "name": "IEC 60034-14:2026",
-  "title": "Rotating electrical machines - Part 14: Mechanical vibration of certain machines with shaft heights 56 mm and higher - Measurement, evaluation and limits of vibration severity",
-  "prefix": "IEC",
-  "doc_type": "Standard",
+  "id": "3782001",
+  "name": "IEC/TS 60034-27-6:2026",
+  "title": "Rotating electrical machines - Part 27-6: On-line partial discharge measurements of rotating machine windings supplied from a converter",
+  "prefix": "IEC/TS",
+  "doc_type": "TS",
   "status": "publicerad",
   "committee_sek": "TK 2",
   "committee_intl": "TC 2",
@@ -1272,22 +1347,7 @@
   "annulment_date": null,
   "pub_year": 2026,
   "is_swedish": false,
-  "url": "https://elstandard.se/standard/3858301"
- },
- {
-  "id": "3858401",
-  "name": "IEC 60034-14:2026 CMV",
-  "title": "Rotating electrical machines - Part 14: Mechanical vibration of certain machines with shaft heights 56 mm and higher - Measurement, evaluation and limits of vibration severity",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3858401"
+  "url": "https://elstandard.se/standard/3782001"
  },
  {
   "id": "3767801",
@@ -1303,21 +1363,6 @@
   "pub_year": 2026,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3767801"
- },
- {
-  "id": "3782001",
-  "name": "IEC/TS 60034-27-6:2026",
-  "title": "Rotating electrical machines - Part 27-6: On-line partial discharge measurements of rotating machine windings supplied from a converter",
-  "prefix": "IEC/TS",
-  "doc_type": "TS",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/3782001"
  },
  {
   "id": "3648301",
@@ -1515,6 +1560,36 @@
   "url": "https://elstandard.se/standard/3103401"
  },
  {
+  "id": "2961601",
+  "name": "IEC 60034-18-1:2022",
+  "title": "Rotating electrical machines - Part 18-1: Functional evaluation of insulation systems - General guidelines",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2023-10-17",
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2961601"
+ },
+ {
+  "id": "2961701",
+  "name": "IEC 60034-18-1:2022 CMV",
+  "title": "Rotating electrical machines - Part 18-1: Functional evaluation of insulation systems - General guidelines",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2023-10-17",
+  "annulment_date": null,
+  "pub_year": 2023,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2961701"
+ },
+ {
   "id": "2840601",
   "name": "IEC 60034-18-32:2022",
   "title": "Rotating electrical machines - Part 18-32: Functional evaluation of insulation systems (Type II) - Electrical endurance qualification procedures for form-wound windings",
@@ -1558,36 +1633,6 @@
   "pub_year": 2022,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2842701"
- },
- {
-  "id": "2961601",
-  "name": "IEC 60034-18-1:2022",
-  "title": "Rotating electrical machines - Part 18-1: Functional evaluation of insulation systems - General guidelines",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2023-10-17",
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2961601"
- },
- {
-  "id": "2961701",
-  "name": "IEC 60034-18-1:2022 CMV",
-  "title": "Rotating electrical machines - Part 18-1: Functional evaluation of insulation systems - General guidelines",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2023-10-17",
-  "annulment_date": null,
-  "pub_year": 2023,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2961701"
  },
  {
   "id": "2870201",
@@ -1635,6 +1680,21 @@
   "url": "https://elstandard.se/standard/2907701"
  },
  {
+  "id": "2622001",
+  "name": "IEC 60773:2021",
+  "title": "Rotating electrical machines - Test methods and apparatus for the measurement of the operational characteristics of brushes",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2021-11-16",
+  "annulment_date": null,
+  "pub_year": 2021,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2622001"
+ },
+ {
   "id": "2792101",
   "name": "IEC 60034-9:2021",
   "title": "Rotating electrical machines - Part 9: Noise limits",
@@ -1665,21 +1725,6 @@
   "url": "https://elstandard.se/standard/2792201"
  },
  {
-  "id": "2622001",
-  "name": "IEC 60773:2021",
-  "title": "Rotating electrical machines - Test methods and apparatus for the measurement of the operational characteristics of brushes",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2021-11-16",
-  "annulment_date": null,
-  "pub_year": 2021,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2622001"
- },
- {
   "id": "2618701",
   "name": "IEC/TS 60034-31:2021",
   "title": "Rotating electrical machines - Part 31: Selection of energy-efficient motors including variable speed applications - Application guidelines",
@@ -1708,51 +1753,6 @@
   "pub_year": 2021,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/2621701"
- },
- {
-  "id": "2229701",
-  "name": "IEC 60034-5:2020",
-  "title": "Rotating electrical machines - Part 5: Degrees of protection provided by the integral design of rotating electrical machines (IP code) - Classification",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2020-11-10",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2229701"
- },
- {
-  "id": "2229801",
-  "name": "IEC 60034-5:2020 RLV",
-  "title": "Rotating electrical machines - Part 5: Degrees of protection provided by the integral design of rotating electrical machines (IP code) - Classification",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2020-11-10",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2229801"
- },
- {
-  "id": "2240101",
-  "name": "IEC 60034-3:2020",
-  "title": "Rotating electrical machines - Part 3: Specific requirements for synchronous generators driven by steam turbines or combustion gas turbines and for synchronous compensators",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2020-11-10",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2240101"
  },
  {
   "id": "2270701",
@@ -1815,19 +1815,49 @@
   "url": "https://elstandard.se/standard/2286401"
  },
  {
-  "id": "2984501",
-  "name": "IEC 60034-7:2020/C1:2023",
-  "title": "Rotating electrical machines - Part 7: Classification of types of construction, mounting arrangements and terminal box position (IM Code)",
+  "id": "2229701",
+  "name": "IEC 60034-5:2020",
+  "title": "Rotating electrical machines - Part 5: Degrees of protection provided by the integral design of rotating electrical machines (IP code) - Classification",
   "prefix": "IEC",
-  "doc_type": "Corrigendum",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 2",
   "committee_intl": "TC 2",
-  "determination_date": "2023-09-19",
+  "determination_date": "2020-11-10",
   "annulment_date": null,
-  "pub_year": 2022,
+  "pub_year": 2020,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/2984501"
+  "url": "https://elstandard.se/standard/2229701"
+ },
+ {
+  "id": "2229801",
+  "name": "IEC 60034-5:2020 RLV",
+  "title": "Rotating electrical machines - Part 5: Degrees of protection provided by the integral design of rotating electrical machines (IP code) - Classification",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2020-11-10",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2229801"
+ },
+ {
+  "id": "2240101",
+  "name": "IEC 60034-3:2020",
+  "title": "Rotating electrical machines - Part 3: Specific requirements for synchronous generators driven by steam turbines or combustion gas turbines and for synchronous compensators",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2020-11-10",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2240101"
  },
  {
   "id": "3105001",
@@ -1843,6 +1873,21 @@
   "pub_year": 2020,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3105001"
+ },
+ {
+  "id": "2984501",
+  "name": "IEC 60034-7:2020/C1:2023",
+  "title": "Rotating electrical machines - Part 7: Classification of types of construction, mounting arrangements and terminal box position (IM Code)",
+  "prefix": "IEC",
+  "doc_type": "Corrigendum",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2023-09-19",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2984501"
  },
  {
   "id": "2568101",
@@ -1890,21 +1935,6 @@
   "url": "https://elstandard.se/standard/2119001"
  },
  {
-  "id": "1924401",
-  "name": "IEC 60034-27-4:2018",
-  "title": "Rotating electrical machines - Part 27-4: Measurement of insulation resistance and polarization index of winding insulation of rotating electrical machines",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2018-12-11",
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1924401"
- },
- {
   "id": "1963901",
   "name": "IEC 60034-4-1:2018",
   "title": "Rotating electrical machines - Part 4-1: Methods for determining synchronous machine quantities from tests",
@@ -1935,9 +1965,9 @@
   "url": "https://elstandard.se/standard/1967601"
  },
  {
-  "id": "1903701",
-  "name": "IEC 60034-27-1:2017",
-  "title": "Rotating electrical machines - Part 27-1: Off-line partial discharge measurements on the winding insulation",
+  "id": "1924401",
+  "name": "IEC 60034-27-4:2018",
+  "title": "Rotating electrical machines - Part 27-4: Measurement of insulation resistance and polarization index of winding insulation of rotating electrical machines",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "publicerad",
@@ -1947,7 +1977,7 @@
   "annulment_date": null,
   "pub_year": 2018,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1903701"
+  "url": "https://elstandard.se/standard/1924401"
  },
  {
   "id": "1788201",
@@ -1963,6 +1993,21 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1788201"
+ },
+ {
+  "id": "1903701",
+  "name": "IEC 60034-27-1:2017",
+  "title": "Rotating electrical machines - Part 27-1: Off-line partial discharge measurements on the winding insulation",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2018-12-11",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1903701"
  },
  {
   "id": "2270601",
@@ -2040,6 +2085,21 @@
   "url": "https://elstandard.se/standard/1623501"
  },
  {
+  "id": "1368701",
+  "name": "IEC 60034-18-41:2014",
+  "title": "Rotating electrical machines - Part 18-41: Partial discharge free electrical insulation systems (Type I) used in rotating electrical machines fed from voltage converters - Qualification and quality control tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2014-11-18",
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1368701"
+ },
+ {
   "id": "1458901",
   "name": "IEC 60034-19:2014",
   "title": "Rotating electrical machines - Part 19: Specific test methods for d.c. machines on conventional and rectifier-fed supplies",
@@ -2055,19 +2115,19 @@
   "url": "https://elstandard.se/standard/1458901"
  },
  {
-  "id": "1368701",
-  "name": "IEC 60034-18-41:2014",
+  "id": "2118901",
+  "name": "IEC 60034-18-41:2014/A1:2019",
   "title": "Rotating electrical machines - Part 18-41: Partial discharge free electrical insulation systems (Type I) used in rotating electrical machines fed from voltage converters - Qualification and quality control tests",
   "prefix": "IEC",
-  "doc_type": "Standard",
+  "doc_type": "Amendment",
   "status": "publicerad",
   "committee_sek": "TK 2",
   "committee_intl": "TC 2",
-  "determination_date": "2014-11-18",
+  "determination_date": "2020-01-27",
   "annulment_date": null,
   "pub_year": 2014,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1368701"
+  "url": "https://elstandard.se/standard/2118901"
  },
  {
   "id": "2575901",
@@ -2085,19 +2145,19 @@
   "url": "https://elstandard.se/standard/2575901"
  },
  {
-  "id": "2118901",
-  "name": "IEC 60034-18-41:2014/A1:2019",
-  "title": "Rotating electrical machines - Part 18-41: Partial discharge free electrical insulation systems (Type I) used in rotating electrical machines fed from voltage converters - Qualification and quality control tests",
+  "id": "1118101",
+  "name": "IEC 60034-28:2012",
+  "title": "Rotating electrical machines - Part 28: Test methods for determining quantities of equivalent circuit diagrams for three-phase low-voltage cage induction motors",
   "prefix": "IEC",
-  "doc_type": "Amendment",
+  "doc_type": "Standard",
   "status": "publicerad",
   "committee_sek": "TK 2",
   "committee_intl": "TC 2",
-  "determination_date": "2020-01-27",
+  "determination_date": "2013-09-10",
   "annulment_date": null,
-  "pub_year": 2014,
+  "pub_year": 2013,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/2118901"
+  "url": "https://elstandard.se/standard/1118101"
  },
  {
   "id": "1059701",
@@ -2143,21 +2203,6 @@
   "pub_year": 2013,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1087001"
- },
- {
-  "id": "1118101",
-  "name": "IEC 60034-28:2012",
-  "title": "Rotating electrical machines - Part 28: Test methods for determining quantities of equivalent circuit diagrams for three-phase low-voltage cage induction motors",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2013-09-10",
-  "annulment_date": null,
-  "pub_year": 2013,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1118101"
  },
  {
   "id": "948801",
@@ -2445,21 +2490,6 @@
   "url": "https://elstandard.se/standard/1753301"
  },
  {
-  "id": "1414001",
-  "name": "IEC 60034-2-1:2014",
-  "title": "Rotating electrical machines - Part 2-1: Standard methods for determining losses and efficiency from tests (excluding machines for traction vehicles)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2014-10-14",
-  "annulment_date": "2027-04-15",
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1414001"
- },
- {
   "id": "1368801",
   "name": "IEC 60034-30-1:2014",
   "title": "Rotating electrical machines - Part 30-1: Efficiency classes of line operated AC motors (IE code)",
@@ -2488,6 +2518,21 @@
   "pub_year": 2007,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1380701"
+ },
+ {
+  "id": "1414001",
+  "name": "IEC 60034-2-1:2014",
+  "title": "Rotating electrical machines - Part 2-1: Standard methods for determining losses and efficiency from tests (excluding machines for traction vehicles)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2014-10-14",
+  "annulment_date": "2027-04-15",
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1414001"
  },
  {
   "id": "1461001",
@@ -2565,21 +2610,6 @@
   "url": "https://elstandard.se/standard/858901"
  },
  {
-  "id": "380401",
-  "name": "IEC 60034-18-1:2010",
-  "title": "Rotating electrical machines - Part 18-1: Functional evaluation of insulation systems - General guidelines",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2010-09-26",
-  "annulment_date": "2026-01-25",
-  "pub_year": 2010,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/380401"
- },
- {
   "id": "471701",
   "name": "IEC 60034-2-2:2010",
   "title": "Rotating electrical machines - Part 2-2: Specific methods for determining separate losses of large machines from tests - Supplement to IEC 60034-2-1",
@@ -2593,6 +2623,21 @@
   "pub_year": 2010,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/471701"
+ },
+ {
+  "id": "380401",
+  "name": "IEC 60034-18-1:2010",
+  "title": "Rotating electrical machines - Part 18-1: Functional evaluation of insulation systems - General guidelines",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2010-09-26",
+  "annulment_date": "2026-01-25",
+  "pub_year": 2010,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/380401"
  },
  {
   "id": "866701",
@@ -2730,21 +2775,6 @@
   "url": "https://elstandard.se/standard/493701"
  },
  {
-  "id": "347501",
-  "name": "IEC 60034-4:2008",
-  "title": "Rotating electrical machines - Part 4: Methods for determining synchronous machine quantities from tests",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2008-12-14",
-  "annulment_date": "2021-05-31",
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/347501"
- },
- {
   "id": "272301",
   "name": "IEC 60034-30:2008",
   "title": "Rotating electrical machines - Part 30: Efficiency classes of single-speed, three-phase, cage-induction motors (IE-code)",
@@ -2758,6 +2788,21 @@
   "pub_year": 2009,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/272301"
+ },
+ {
+  "id": "347501",
+  "name": "IEC 60034-4:2008",
+  "title": "Rotating electrical machines - Part 4: Methods for determining synchronous machine quantities from tests",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2008-12-14",
+  "annulment_date": "2021-05-31",
+  "pub_year": 2008,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/347501"
  },
  {
   "id": "923101",
@@ -2835,6 +2880,21 @@
   "url": "https://elstandard.se/standard/591301"
  },
  {
+  "id": "493601",
+  "name": "IEC 60034-2-1:2007",
+  "title": "Rotating electrical machines - Part 2-1: Standard methods for determining losses and efficiency from tests (excluding machines for traction vehicles)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2008-02-24",
+  "annulment_date": "2017-07-31",
+  "pub_year": 2008,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/493601"
+ },
+ {
   "id": "549901",
   "name": "IEC 60034-28:2007",
   "title": "Rotating electrical machines - Part 28: Test methods for determining quantities of equivalent circuit diagrams for three-phase low-voltage cage induction motors",
@@ -2863,21 +2923,6 @@
   "pub_year": 2007,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/376701"
- },
- {
-  "id": "493601",
-  "name": "IEC 60034-2-1:2007",
-  "title": "Rotating electrical machines - Part 2-1: Standard methods for determining losses and efficiency from tests (excluding machines for traction vehicles)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2008-02-24",
-  "annulment_date": "2017-07-31",
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/493601"
  },
  {
   "id": "402301",
@@ -3330,21 +3375,6 @@
   "url": "https://elstandard.se/standard/1346101"
  },
  {
-  "id": "591501",
-  "name": "SS-EN 60034-5, utg 2:2001",
-  "title": "Roterande elektriska maskiner - Del 5: Kapslingsklasser för elektriska maskiner (IP-beteckning)",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2001-06-28",
-  "annulment_date": "2023-06-02",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/591501"
- },
- {
   "id": "814401",
   "name": "SS-EN 60034-18-22, utg 1:2001",
   "title": "Rotererande elektriska maskiner - Del 18: Funktionsutvärdering av isolersystem för roterande elektriska maskiner - Klassificering av ändringar och utbyten av komponenter i isolersystem",
@@ -3358,6 +3388,21 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/814401"
+ },
+ {
+  "id": "591501",
+  "name": "SS-EN 60034-5, utg 2:2001",
+  "title": "Roterande elektriska maskiner - Del 5: Kapslingsklasser för elektriska maskiner (IP-beteckning)",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2001-06-28",
+  "annulment_date": "2023-06-02",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/591501"
  },
  {
   "id": "814601",
@@ -3375,21 +3420,6 @@
   "url": "https://elstandard.se/standard/814601"
  },
  {
-  "id": "591401",
-  "name": "IEC 60034-5:2000",
-  "title": "Rotating electrical machines - Part 5: Degrees of protection provided by the integral design of rotating electrical machines (IP code) - Classification",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "2001-06-28",
-  "annulment_date": "2023-06-02",
-  "pub_year": 2001,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/591401"
- },
- {
   "id": "814301",
   "name": "IEC 60034-18-22:2000",
   "title": "Rotating electrical machines - Part 18-22: Functional evaluation of insulation systems - Test Procedures for wire-wound windings - Classification of changes and insulation component substitutions",
@@ -3403,6 +3433,21 @@
   "pub_year": 2001,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/814301"
+ },
+ {
+  "id": "591401",
+  "name": "IEC 60034-5:2000",
+  "title": "Rotating electrical machines - Part 5: Degrees of protection provided by the integral design of rotating electrical machines (IP code) - Classification",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 2",
+  "committee_intl": "TC 2",
+  "determination_date": "2001-06-28",
+  "annulment_date": "2023-06-02",
+  "pub_year": 2001,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/591401"
  },
  {
   "id": "591201",
@@ -3808,21 +3853,6 @@
   "pub_year": 1995,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1157901"
- },
- {
-  "id": "1158101",
-  "name": "IEC 60034-18-21:1992/A1:1994",
-  "title": "Rotating electrical machines - Part 18: Functional evaluation of insulation systems for rotating electrical machines - Test procedures for wire-wound windings - Section 21: Thermal evaluation and classification",
-  "prefix": "IEC",
-  "doc_type": "Amendment",
-  "status": "upphavd",
-  "committee_sek": "TK 2",
-  "committee_intl": "TC 2",
-  "determination_date": "1997-04-10",
-  "annulment_date": "2015-10-23",
-  "pub_year": 1995,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1158101"
  },
  {
   "id": "540901",

@@ -30,36 +30,6 @@
   "url": "https://elstandard.se/standard/3852901"
  },
  {
-  "id": "3792001",
-  "name": "SS-EN IEC 63380-2, utg 1:2026",
-  "title": "Gränssnitt för anslutning av laddningsstationer till lokal EMS - Del 2: Specifik mappning av datamodell",
-  "prefix": "SS-EN IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 69",
-  "committee_intl": "TC 69",
-  "determination_date": "2026-06-09",
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3792001"
- },
- {
-  "id": "3792101",
-  "name": "SS-EN IEC 63380-3, utg 1:2026",
-  "title": "Gränssnitt för anslutning av laddningsstationer till lokal EMS - Del 3: Kommunikationsprotokoll och cybersäkerhet",
-  "prefix": "SS-EN IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 69",
-  "committee_intl": "TC 69",
-  "determination_date": "2026-06-09",
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3792101"
- },
- {
   "id": "3790201",
   "name": "SS-EN IEC 62840-2, utg 2:2026",
   "title": "Elfordon - System för batteribyte - Del 2: Säkerhet",
@@ -88,6 +58,36 @@
   "pub_year": 2026,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3790301"
+ },
+ {
+  "id": "3792001",
+  "name": "SS-EN IEC 63380-2, utg 1:2026",
+  "title": "Gränssnitt för anslutning av laddningsstationer till lokal EMS - Del 2: Specifik mappning av datamodell",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 69",
+  "committee_intl": "TC 69",
+  "determination_date": "2026-06-09",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3792001"
+ },
+ {
+  "id": "3792101",
+  "name": "SS-EN IEC 63380-3, utg 1:2026",
+  "title": "Gränssnitt för anslutning av laddningsstationer till lokal EMS - Del 3: Kommunikationsprotokoll och cybersäkerhet",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 69",
+  "committee_intl": "TC 69",
+  "determination_date": "2026-06-09",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3792101"
  },
  {
   "id": "3748201",
@@ -174,7 +174,7 @@
   "committee_sek": "TK 69",
   "committee_intl": "TC 69",
   "determination_date": "2025-10-21",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2025,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3690301"
@@ -593,7 +593,7 @@
   "status": "publicerad",
   "committee_sek": "TK 69",
   "committee_intl": "TC 69",
-  "determination_date": "2027-01-26",
+  "determination_date": null,
   "annulment_date": null,
   "pub_year": 2026,
   "is_swedish": true,
@@ -626,7 +626,7 @@
   "determination_date": null,
   "annulment_date": null,
   "pub_year": 2026,
-  "is_swedish": false,
+  "is_swedish": true,
   "url": "https://elstandard.se/standard/3827301"
  },
  {
@@ -688,6 +688,36 @@
   "pub_year": 2026,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3784901"
+ },
+ {
+  "id": "3620501",
+  "name": "IEC 63380-1:2025",
+  "title": "Standard interface for connecting charging stations to local energy management systems – Part 1: General requirements, use cases and abstract messages",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 69",
+  "committee_intl": "TC 69",
+  "determination_date": "2026-03-03",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3620501"
+ },
+ {
+  "id": "3634401",
+  "name": "IEC 62840-1:2025",
+  "title": "Electric vehicle battery swap system – Part 1: General and guidance",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 69",
+  "committee_intl": "TC 69",
+  "determination_date": "2025-12-16",
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3634401"
  },
  {
   "id": "3656501",
@@ -778,36 +808,6 @@
   "pub_year": 2026,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3660501"
- },
- {
-  "id": "3620501",
-  "name": "IEC 63380-1:2025",
-  "title": "Standard interface for connecting charging stations to local energy management systems – Part 1: General requirements, use cases and abstract messages",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 69",
-  "committee_intl": "TC 69",
-  "determination_date": "2026-03-03",
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3620501"
- },
- {
-  "id": "3634401",
-  "name": "IEC 62840-1:2025",
-  "title": "Electric vehicle battery swap system – Part 1: General and guidance",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 69",
-  "committee_intl": "TC 69",
-  "determination_date": "2025-12-16",
-  "annulment_date": null,
-  "pub_year": 2025,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3634401"
  },
  {
   "id": "3713801",
@@ -1260,21 +1260,6 @@
   "url": "https://elstandard.se/standard/2831801"
  },
  {
-  "id": "1847001",
-  "name": "IEC 61851-21-1:2017",
-  "title": "Electric vehicle conductive charging system - Part 21-1: Electric vehicle on-board charger EMC requirements for conductive connection to AC/DC supply",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 69",
-  "committee_intl": "TC 69",
-  "determination_date": "2018-01-23",
-  "annulment_date": null,
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1847001"
- },
- {
   "id": "1788601",
   "name": "IEC 61851-1:2017",
   "title": "Electric vehicle conductive charging system - Part 1: General requirements",
@@ -1288,6 +1273,21 @@
   "pub_year": 2019,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1788601"
+ },
+ {
+  "id": "1847001",
+  "name": "IEC 61851-21-1:2017",
+  "title": "Electric vehicle conductive charging system - Part 21-1: Electric vehicle on-board charger EMC requirements for conductive connection to AC/DC supply",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 69",
+  "committee_intl": "TC 69",
+  "determination_date": "2018-01-23",
+  "annulment_date": null,
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1847001"
  },
  {
   "id": "3086901",
@@ -1374,7 +1374,7 @@
   "committee_sek": "TK 69",
   "committee_intl": "TC 69",
   "determination_date": "2025-10-21",
-  "annulment_date": null,
+  "annulment_date": "2029-11-29",
   "pub_year": 2025,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3557301"
@@ -1693,6 +1693,21 @@
   "pub_year": 2002,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1159201"
+ },
+ {
+  "id": "4126301",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "TS",
+  "status": "new_work_proposal",
+  "committee_sek": "TK 69",
+  "committee_intl": "TC 69",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4126301"
  },
  {
   "id": "4118301",

@@ -465,36 +465,6 @@
   "url": "https://elstandard.se/standard/3022801"
  },
  {
-  "id": "2932001",
-  "name": "IEC 62471-6:2022",
-  "title": "Photobiological safety of lamps and lamp systems - Part 6: Ultraviolet lamp products",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 76",
-  "committee_intl": "TC 76",
-  "determination_date": "2024-05-21",
-  "annulment_date": null,
-  "pub_year": 2024,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2932001"
- },
- {
-  "id": "2961201",
-  "name": "IEC 60825-12:2022",
-  "title": "Safety of laser products - Part 12: Safety of free space optical communication systems used for transmission of information",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 76",
-  "committee_intl": "TC 76",
-  "determination_date": "2027-01-26",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2961201"
- },
- {
   "id": "2912201",
   "name": "IEC 60825-4:2022",
   "title": "Safety of laser products - Part 4: Laser guards",
@@ -525,6 +495,36 @@
   "url": "https://elstandard.se/standard/2912301"
  },
  {
+  "id": "2932001",
+  "name": "IEC 62471-6:2022",
+  "title": "Photobiological safety of lamps and lamp systems - Part 6: Ultraviolet lamp products",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 76",
+  "committee_intl": "TC 76",
+  "determination_date": "2024-05-21",
+  "annulment_date": null,
+  "pub_year": 2024,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2932001"
+ },
+ {
+  "id": "2961201",
+  "name": "IEC 60825-12:2022",
+  "title": "Safety of laser products - Part 12: Safety of free space optical communication systems used for transmission of information",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 76",
+  "committee_intl": "TC 76",
+  "determination_date": "2027-01-26",
+  "annulment_date": null,
+  "pub_year": 2027,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2961201"
+ },
+ {
   "id": "3292301",
   "name": "IEC 60825-12:2022/C1:2024",
   "title": "Safety of laser products - Part 12: Safety of free space optical communication systems used for transmission of information",
@@ -538,6 +538,21 @@
   "pub_year": 2022,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/3292301"
+ },
+ {
+  "id": "2910601",
+  "name": "IEC/TR 60825-3:2022",
+  "title": "Safety laser products - Part 3: Guidance for laser displays and shows",
+  "prefix": "IEC/TR",
+  "doc_type": "TR",
+  "status": "publicerad",
+  "committee_sek": "TK 76",
+  "committee_intl": "TC 76",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/2910601"
  },
  {
   "id": "2922001",
@@ -570,21 +585,6 @@
   "url": "https://elstandard.se/standard/2929801"
  },
  {
-  "id": "2910601",
-  "name": "IEC/TR 60825-3:2022",
-  "title": "Safety laser products - Part 3: Guidance for laser displays and shows",
-  "prefix": "IEC/TR",
-  "doc_type": "TR",
-  "status": "publicerad",
-  "committee_sek": "TK 76",
-  "committee_intl": "TC 76",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/2910601"
- },
- {
   "id": "2868401",
   "name": "IEC/TR 60825-14:2022",
   "title": "Safety of laser products - Part 14: A user's guide",
@@ -610,7 +610,7 @@
   "committee_intl": "TC 76",
   "determination_date": "2027-01-26",
   "annulment_date": null,
-  "pub_year": 2021,
+  "pub_year": 2027,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2617901"
  },
@@ -720,6 +720,21 @@
   "url": "https://elstandard.se/standard/1601301"
  },
  {
+  "id": "1400301",
+  "name": "IEC 60825-1:2014",
+  "title": "Safety of laser products - Part 1: Equipment classification and requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 76",
+  "committee_intl": "TC 76",
+  "determination_date": "2014-09-15",
+  "annulment_date": null,
+  "pub_year": 2014,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1400301"
+ },
+ {
   "id": "1910901",
   "name": "IEC 60825-1:2014/IS1:2017",
   "title": "Interpretation sheet 1 - Safety of laser products - Part 1: Equipment classification and requirements",
@@ -748,21 +763,6 @@
   "pub_year": 2014,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/1911101"
- },
- {
-  "id": "1400301",
-  "name": "IEC 60825-1:2014",
-  "title": "Safety of laser products - Part 1: Equipment classification and requirements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 76",
-  "committee_intl": "TC 76",
-  "determination_date": "2014-09-15",
-  "annulment_date": null,
-  "pub_year": 2014,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1400301"
  },
  {
   "id": "1510101",

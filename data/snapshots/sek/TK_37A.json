@@ -1,5 +1,20 @@
 [
  {
+  "id": "4134801",
+  "name": null,
+  "title": "",
+  "prefix": null,
+  "doc_type": "Amendment",
+  "status": "remiss",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37A",
+  "determination_date": null,
+  "annulment_date": null,
+  "pub_year": null,
+  "is_swedish": false,
+  "url": "https://elstandard.se/standard/4134801"
+ },
+ {
   "id": "4124101",
   "name": null,
   "title": "",
@@ -28,6 +43,21 @@
   "pub_year": null,
   "is_swedish": false,
   "url": "https://elstandard.se/standard/4124201"
+ },
+ {
+  "id": "3863201",
+  "name": "SS-EN IEC 61643-11+A11, utg 3:2025/AC1:2026",
+  "title": "Överspänningsskydd för lågspänning - Del 11: Överspänningsskydd anslutna till lågspänningsnät - Prestanda och provningsmetoder",
+  "prefix": "SS-EN IEC",
+  "doc_type": "Corrigendum",
+  "status": "publicerad",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37A",
+  "determination_date": "2026-12-14",
+  "annulment_date": null,
+  "pub_year": 2025,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3863201"
  },
  {
   "id": "3820201",
@@ -360,21 +390,6 @@
   "url": "https://elstandard.se/standard/205101"
  },
  {
-  "id": "795701",
-  "name": "SS-EN 61643-321, utg 1:2002",
-  "title": "Överspänningsskydd för lågspänning - Del 321: Specifikationer för lavindioder (ABD)",
-  "prefix": "SS-EN",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 37A",
-  "committee_intl": "TC 37/SC 37B",
-  "determination_date": "2002-12-03",
-  "annulment_date": null,
-  "pub_year": 2002,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/795701"
- },
- {
   "id": "204901",
   "name": "SS-EN 61643-21, utg 1:2002",
   "title": "Överspänningsskydd för lågspänning - Del 21: Överspänningsskydd anslutna till tele- och signalledningar - Prestanda och provningsmetoder",
@@ -388,6 +403,21 @@
   "pub_year": 2002,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/204901"
+ },
+ {
+  "id": "795701",
+  "name": "SS-EN 61643-321, utg 1:2002",
+  "title": "Överspänningsskydd för lågspänning - Del 321: Specifikationer för lavindioder (ABD)",
+  "prefix": "SS-EN",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37B",
+  "determination_date": "2002-12-03",
+  "annulment_date": null,
+  "pub_year": 2002,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/795701"
  },
  {
   "id": "3780001",
@@ -420,6 +450,21 @@
   "url": "https://elstandard.se/standard/3787901"
  },
  {
+  "id": "3692501",
+  "name": "IEC 61643-21:2025",
+  "title": "Low voltage surge protective devices - Part 21: Surge protective devices connected to telecommunications and signalling networks - Requirements and testing methods",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37A",
+  "determination_date": "2026-09-22",
+  "annulment_date": null,
+  "pub_year": 2026,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/3692501"
+ },
+ {
   "id": "3645101",
   "name": "IEC 61643-41:2025",
   "title": "Low-voltage surge protective devices - Part 41: Surge protective devices connected to DC low-voltage power systems – Requirements and test methods",
@@ -448,21 +493,6 @@
   "pub_year": 2025,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/3651101"
- },
- {
-  "id": "3692501",
-  "name": "IEC 61643-21:2025",
-  "title": "Low voltage surge protective devices - Part 21: Surge protective devices connected to telecommunications and signalling networks - Requirements and testing methods",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 37A",
-  "committee_intl": "TC 37/SC 37A",
-  "determination_date": "2026-09-22",
-  "annulment_date": null,
-  "pub_year": 2026,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/3692501"
  },
  {
   "id": "3835601",
@@ -525,36 +555,6 @@
   "url": "https://elstandard.se/standard/3286101"
  },
  {
-  "id": "2212101",
-  "name": "IEC 61643-331:2020",
-  "title": "Components for low-voltage surge protection - Part 331: Performance requirements and test methods for metal oxide varistors (MOV)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 37A",
-  "committee_intl": "TC 37/SC 37B",
-  "determination_date": "2020-10-20",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2212101"
- },
- {
-  "id": "2212201",
-  "name": "IEC 61643-331:2020 RLV",
-  "title": "Components for low-voltage surge protection - Part 331: Performance requirements and test methods for metal oxide varistors (MOV)",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 37A",
-  "committee_intl": "TC 37/SC 37B",
-  "determination_date": "2020-10-20",
-  "annulment_date": null,
-  "pub_year": 2020,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2212201"
- },
- {
   "id": "2231901",
   "name": "IEC 61643-12:2020",
   "title": "Low-voltage surge protective devices - Part 12: Surge protective devices connected to low-voltage power systems - Selection and application principles",
@@ -583,6 +583,36 @@
   "pub_year": 2020,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2238001"
+ },
+ {
+  "id": "2212101",
+  "name": "IEC 61643-331:2020",
+  "title": "Components for low-voltage surge protection - Part 331: Performance requirements and test methods for metal oxide varistors (MOV)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37B",
+  "determination_date": "2020-10-20",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2212101"
+ },
+ {
+  "id": "2212201",
+  "name": "IEC 61643-331:2020 RLV",
+  "title": "Components for low-voltage surge protection - Part 331: Performance requirements and test methods for metal oxide varistors (MOV)",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 37A",
+  "committee_intl": "TC 37/SC 37B",
+  "determination_date": "2020-10-20",
+  "annulment_date": null,
+  "pub_year": 2020,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2212201"
  },
  {
   "id": "1914301",

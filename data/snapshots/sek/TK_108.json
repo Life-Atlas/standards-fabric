@@ -15,21 +15,6 @@
   "url": "https://elstandard.se/standard/4112701"
  },
  {
-  "id": "4102901",
-  "name": null,
-  "title": "",
-  "prefix": null,
-  "doc_type": "Standard",
-  "status": "remiss",
-  "committee_sek": "TK 108",
-  "committee_intl": "TC 108",
-  "determination_date": null,
-  "annulment_date": null,
-  "pub_year": null,
-  "is_swedish": false,
-  "url": "https://elstandard.se/standard/4102901"
- },
- {
   "id": "3303401",
   "name": "SS-EN IEC 62368-1+A11, utg 3:2024",
   "title": "IT- och multimedia-utrustning - Del 1: Säkerhet",
@@ -585,6 +570,21 @@
   "url": "https://elstandard.se/standard/1663301"
  },
  {
+  "id": "1631801",
+  "name": "IEC 60950-22:2016",
+  "title": "Information technology equipment - Safety - Part 22: Equipment to be installed outdoors",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 108",
+  "determination_date": "2017-05-16",
+  "annulment_date": "2023-01-05",
+  "pub_year": 2017,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1631801"
+ },
+ {
   "id": "1633201",
   "name": "IEC 62911:2016",
   "title": "Audio, video and information technology equipment - Routine electrical safety testing in production",
@@ -613,21 +613,6 @@
   "pub_year": 2017,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1702101"
- },
- {
-  "id": "1631801",
-  "name": "IEC 60950-22:2016",
-  "title": "Information technology equipment - Safety - Part 22: Equipment to be installed outdoors",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 108",
-  "committee_intl": "TC 108",
-  "determination_date": "2017-05-16",
-  "annulment_date": "2023-01-05",
-  "pub_year": 2017,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1631801"
  },
  {
   "id": "1564801",
@@ -690,21 +675,6 @@
   "url": "https://elstandard.se/standard/1482401"
  },
  {
-  "id": "1414101",
-  "name": "IEC 60065:2014",
-  "title": "Audio, video and similar electronic apparatus - Safety requirements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 108",
-  "committee_intl": "TC 108",
-  "determination_date": "2015-01-27",
-  "annulment_date": "2020-12-19",
-  "pub_year": 2015,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1414101"
- },
- {
   "id": "1368201",
   "name": "IEC 62368-1:2014",
   "title": "Audio/video, information and communication technology equipment - Part 1: Safety requirements",
@@ -718,6 +688,21 @@
   "pub_year": 2014,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1368201"
+ },
+ {
+  "id": "1414101",
+  "name": "IEC 60065:2014",
+  "title": "Audio, video and similar electronic apparatus - Safety requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 108",
+  "committee_intl": "TC 108",
+  "determination_date": "2015-01-27",
+  "annulment_date": "2020-12-19",
+  "pub_year": 2015,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1414101"
  },
  {
   "id": "1765501",

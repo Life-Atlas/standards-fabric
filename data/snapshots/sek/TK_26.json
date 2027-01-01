@@ -675,36 +675,6 @@
   "url": "https://elstandard.se/standard/2763101"
  },
  {
-  "id": "2215101",
-  "name": "IEC 62135-2:2020",
-  "title": "Resistance welding equipment - Part 2: Electromagnetic compatibility (EMC) requirements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 26",
-  "committee_intl": "TC 26",
-  "determination_date": "2022-02-15",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2215101"
- },
- {
-  "id": "2215201",
-  "name": "IEC 62135-2:2020 RLV",
-  "title": "Resistance welding equipment - Part 2: Electromagnetic compatibility (EMC) requirements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "publicerad",
-  "committee_sek": "TK 26",
-  "committee_intl": "TC 26",
-  "determination_date": "2022-02-15",
-  "annulment_date": null,
-  "pub_year": 2022,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/2215201"
- },
- {
   "id": "2221401",
   "name": "IEC 60974-10:2020",
   "title": "Arc welding equipment - Part 10: Electromagnetic compatibility (EMC) requirements",
@@ -733,6 +703,36 @@
   "pub_year": 2022,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/2221501"
+ },
+ {
+  "id": "2215101",
+  "name": "IEC 62135-2:2020",
+  "title": "Resistance welding equipment - Part 2: Electromagnetic compatibility (EMC) requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 26",
+  "committee_intl": "TC 26",
+  "determination_date": "2022-02-15",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2215101"
+ },
+ {
+  "id": "2215201",
+  "name": "IEC 62135-2:2020 RLV",
+  "title": "Resistance welding equipment - Part 2: Electromagnetic compatibility (EMC) requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "publicerad",
+  "committee_sek": "TK 26",
+  "committee_intl": "TC 26",
+  "determination_date": "2022-02-15",
+  "annulment_date": null,
+  "pub_year": 2022,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/2215201"
  },
  {
   "id": "3810801",
@@ -1035,21 +1035,6 @@
   "url": "https://elstandard.se/standard/1969901"
  },
  {
-  "id": "1887201",
-  "name": "IEC 62822-3:2017",
-  "title": "Electric welding equipment - Assessment of restrictions related to human exposure to electromagnetic fields (0 Hz to 300 Hz) - Part 3: Resistance welding equipment",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 26",
-  "committee_intl": "TC 26",
-  "determination_date": "2018-05-15",
-  "annulment_date": "2026-07-04",
-  "pub_year": 2018,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/1887201"
- },
- {
   "id": "1789801",
   "name": "IEC 60974-1:2017",
   "title": "Arc welding equipment - Part 1: Welding power sources",
@@ -1063,6 +1048,21 @@
   "pub_year": 2018,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/1789801"
+ },
+ {
+  "id": "1887201",
+  "name": "IEC 62822-3:2017",
+  "title": "Electric welding equipment - Assessment of restrictions related to human exposure to electromagnetic fields (0 Hz to 300 Hz) - Part 3: Resistance welding equipment",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 26",
+  "committee_intl": "TC 26",
+  "determination_date": "2018-05-15",
+  "annulment_date": "2026-07-04",
+  "pub_year": 2018,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/1887201"
  },
  {
   "id": "2044001",
@@ -1260,19 +1260,19 @@
   "url": "https://elstandard.se/standard/1288201"
  },
  {
-  "id": "1276301",
-  "name": "IEC 60974-5:2013",
-  "title": "Arc welding equipment - Part 5: Wire feeders",
+  "id": "1340101",
+  "name": "IEC 60974-3:2013",
+  "title": "Arc welding equipment - Part 3: Arc striking and stabilizing devices",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 26",
   "committee_intl": "TC 26",
-  "determination_date": "2013-10-08",
-  "annulment_date": "2022-03-05",
-  "pub_year": 2013,
+  "determination_date": "2014-04-15",
+  "annulment_date": "2022-11-07",
+  "pub_year": 2014,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1276301"
+  "url": "https://elstandard.se/standard/1340101"
  },
  {
   "id": "1223201",
@@ -1305,19 +1305,19 @@
   "url": "https://elstandard.se/standard/1223301"
  },
  {
-  "id": "1340101",
-  "name": "IEC 60974-3:2013",
-  "title": "Arc welding equipment - Part 3: Arc striking and stabilizing devices",
+  "id": "1276301",
+  "name": "IEC 60974-5:2013",
+  "title": "Arc welding equipment - Part 5: Wire feeders",
   "prefix": "IEC",
   "doc_type": "Standard",
   "status": "upphavd",
   "committee_sek": "TK 26",
   "committee_intl": "TC 26",
-  "determination_date": "2014-04-15",
-  "annulment_date": "2022-11-07",
-  "pub_year": 2014,
+  "determination_date": "2013-10-08",
+  "annulment_date": "2022-03-05",
+  "pub_year": 2013,
   "is_swedish": true,
-  "url": "https://elstandard.se/standard/1340101"
+  "url": "https://elstandard.se/standard/1276301"
  },
  {
   "id": "1094701",
@@ -1650,6 +1650,21 @@
   "url": "https://elstandard.se/standard/222201"
  },
  {
+  "id": "493401",
+  "name": "IEC 62135-2:2007",
+  "title": "Resistance welding equipment - Part 2: Electromagnetic compatibility (EMC) requirements",
+  "prefix": "IEC",
+  "doc_type": "Standard",
+  "status": "upphavd",
+  "committee_sek": "TK 26",
+  "committee_intl": "TC 26",
+  "determination_date": "2008-03-24",
+  "annulment_date": "2018-03-30",
+  "pub_year": 2008,
+  "is_swedish": true,
+  "url": "https://elstandard.se/standard/493401"
+ },
+ {
   "id": "220701",
   "name": "IEC 60974-10:2007",
   "title": "Arc welding equipment - Part 10: Electromagnetic compatibility (EMC) requirements",
@@ -1708,21 +1723,6 @@
   "pub_year": 2008,
   "is_swedish": true,
   "url": "https://elstandard.se/standard/222501"
- },
- {
-  "id": "493401",
-  "name": "IEC 62135-2:2007",
-  "title": "Resistance welding equipment - Part 2: Electromagnetic compatibility (EMC) requirements",
-  "prefix": "IEC",
-  "doc_type": "Standard",
-  "status": "upphavd",
-  "committee_sek": "TK 26",
-  "committee_intl": "TC 26",
-  "determination_date": "2008-03-24",
-  "annulment_date": "2018-03-30",
-  "pub_year": 2008,
-  "is_swedish": true,
-  "url": "https://elstandard.se/standard/493401"
  },
  {
   "id": "222101",
